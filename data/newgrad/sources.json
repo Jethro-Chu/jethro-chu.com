@@ -1025,5 +1025,17 @@
     "status": "active",
     "shared_board": "adventist",
     "notes": null
+  },
+  {
+    "id": "src_80902dac8e",
+    "hospital_id": "hosp_adv_twincities",
+    "label": "Adventist Health Twin Cities careers",
+    "urls": [
+      "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+      "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/"
+    ],
+    "status": "active",
+    "shared_board": "adventist",
+    "notes": null
   }
 ]

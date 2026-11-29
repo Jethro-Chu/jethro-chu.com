@@ -20579,5 +20579,391 @@
         "claim": "opening_date"
       }
     ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0001",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5300617360",
+    "changes": [
+      {
+        "field": "unit",
+        "before": "New Grad RN Residency (Various Acute and Subacute Units)",
+        "after": "Various Acute, Oncology, Stepdown/DOU, and Surgical Units (La Jolla DEU, Encinitas, Mercy San Diego, Mercy Chula Vista)"
+      },
+      {
+        "field": "rn_license_requirement",
+        "before": "Current California RN licensure is required by the program start date; interim permits not accepted.",
+        "after": "Current California RN License by the program start date (March 22, 2027); interim permits not accepted."
+      },
+      {
+        "field": "license_required_by",
+        "before": "start",
+        "after": "2027-03-22"
+      },
+      {
+        "field": "experience_requirement",
+        "before": "Six months or less of RN experience at the date of application.",
+        "after": "Six (6) months or less of licensed RN experience at date of application."
+      },
+      {
+        "field": "application_url",
+        "before": "https://careers.scripps.org/job-search-results/",
+        "after": "https://scripps.taleo.net/careersection/2/jobapply.ftl?job=262006746&lang=en"
+      },
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/job/24254343/rn-new-grad-residency-program-march-2027-san-diego-ca/",
+        "excerpt": "Applications for this program will be accepted by current employees 11/29/26 - 12/5/26. External candidates will have the opportunity to apply 11/29/26 - 12/1/26.",
+        "retrieved_at": "2026-11-29T21:34:51Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.scripps.org/job/24254343/rn-new-grad-residency-program-march-2027-san-diego-ca/",
+        "excerpt": "Program Dates: 3/22/27 - 12/25/27 ... External Candidate Application Period: 11/29/26 - 12/1/26",
+        "retrieved_at": "2026-11-29T21:34:51Z",
+        "claim": "deadline"
+      },
+      {
+        "source_url": "https://careers.scripps.org/job/24254343/rn-new-grad-residency-program-march-2027-san-diego-ca/",
+        "excerpt": "To be eligible to apply, new grads must have: Completed an accredited nursing program within the last 12 months at date of application for this program or will be finished with their nursing program and be fully licensed by the program start date ... Six (6) months or less of licensed RN experience at date of application",
+        "retrieved_at": "2026-11-29T21:34:51Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.scripps.org/wp-content/uploads/sites/3487/2026/08/Calendar-2027-program-dates-for-Careers-Site-Home-Page-Link_Final_8.2026.pdf",
+        "excerpt": "Program Start 3/22/2027 Program End 12/25/2027 Current Scripps employees: 11/29/2026 - 12/5/2026 All others: 11/29/2026 at 12 p.m. PST - 12/1/2026 at 11:59 p.m. PST",
+        "retrieved_at": "2026-11-29T21:16:34.826565Z",
+        "claim": "opening_date"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0002",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_89607de01a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-11-29T21:44:59.926Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276344%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud recruitingCEJobRequisitionDetails ById for requisition 76344 returned count: 0 after the 2026-11-29T02:46:00Z deadline passed, and full search enumeration returned 0 matching Lodi postings.",
+        "retrieved_at": "2026-11-29T21:15:55.990122Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-11-29T21:15:56.365243Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0003",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_89607de01a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-11-29T21:44:59.926Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276344%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud recruitingCEJobRequisitionDetails ById for requisition 76344 returned count: 0 after the 2026-11-29T02:46:00Z deadline passed, and full search enumeration returned 0 matching Lodi postings.",
+        "retrieved_at": "2026-11-29T21:15:55.990122Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-11-29T21:15:56.365243Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0004",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_e3cdecc646",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-11-29T21:44:59.926Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.jobvite.com/washingtonhospital/job/oEiWAfwc",
+        "excerpt": "Washington Hospital Careers The job listing no longer exists.",
+        "retrieved_at": "2026-11-29T21:15:54.517205Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.jobvite.com/washingtonhospital/",
+        "excerpt": "Full enumeration of Washington Hospital Jobvite board returned 28 active postings with no new graduate RN or Staff Nurse I openings.",
+        "retrieved_at": "2026-11-29T21:15:54.517205Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0005",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_e3cdecc646",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-11-29T21:44:59.926Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.jobvite.com/washingtonhospital/job/oEiWAfwc",
+        "excerpt": "Washington Hospital Careers The job listing no longer exists.",
+        "retrieved_at": "2026-11-29T21:15:54.517205Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.jobvite.com/washingtonhospital/",
+        "excerpt": "Full enumeration of Washington Hospital Jobvite board returned 28 active postings with no new graduate RN or Staff Nurse I openings.",
+        "retrieved_at": "2026-11-29T21:15:54.517205Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0006",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_8471d40c17",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "excerpt": "Title: RN Resident, Full-time, Night shift | PrimaryLocation: Templeton, CA, United States | PostedDate: 2026-11-27 | Adventist Health Twin Cities 122-bed acute care facility.",
+        "retrieved_at": "2026-11-29T21:15:55.990122Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse... Less than six months direct patient care experience.",
+        "retrieved_at": "2026-11-29T21:15:56.365243Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0007",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_00b33ef9fd",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Found 3 Nursing New Grad RN jobs at Johns Hopkins Medicine: New Grad RN - Observation (West Annex) Days (HCMC) Requisition #: 683337",
+        "retrieved_at": "2026-11-29T21:15:56.684517Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104878/new-grad-rn-observation-west-annex-days-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Requisition #: 683337 Location: Johns Hopkins Howard County Medical Center, Columbia, MD 21044 Category: Nursing New Grad RN ... RN New Grad Residency Program- Observation Unit - 1 Pavilion ... Prior work experience not required.",
+        "retrieved_at": "2026-11-29T21:36:59Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0008",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_7014e046a6",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/264553/new-grad-registered-nurse-rn-cardiology-stepdown-7300",
+        "excerpt": "Active Duke Health job posting [264553]: New Grad Registered Nurse (RN) Cardiology Stepdown 7300 in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/264553/new-grad-registered-nurse-rn-cardiology-stepdown-7300",
+        "excerpt": "New Grad Registered Nurse (RN) Cardiology Stepdown 7300 ... Previous work experience (1+ years) as a clinical nurse is required for CNII's. Graduation from an accredited BSN, ADN, or Nursing Diploma program is required.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0009",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Active Duke Health job posting [274634]: New Grad or Experienced Registered Nurse (RN) - Cardiology Stepdown 7700 in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Duke University Health System - Duke University Hospital seeks to hire a New Graduate or Experienced Registered Nurse ... No experience required for new grad RNs.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0010",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Active Duke Health job posting [276002]: Registered Nurse (New Grad) Intermediate/Med Surg Stepdown Units - Float Pool in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad RN)-Open to December, January and February New Grads ... Paid Training: On average 14 weeks for New Grads of paid orientation depending on level of experience.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0011",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_1a92dc62d9",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276370/registered-nurse-may-2027-grad-pcicu",
+        "excerpt": "Active Duke Health job posting [276370]: Registered Nurse (May 2027 Grad) - PCICU in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276370/registered-nurse-may-2027-grad-pcicu",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program (Duke Health New Graduate Nurse Programs, applicable to May 2027 Grad PCICU req 276370).",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0012",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_6d885cd02e",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274449/registered-nurse-may-2027-grad-picu",
+        "excerpt": "Active Duke Health job posting [274449]: Registered Nurse (May 2027 Grad) - PICU in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274449/registered-nurse-may-2027-grad-picu",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program (Duke Health New Graduate Nurse Programs, applicable to May 2027 Grad PICU req 274449; ICU clinical rotations in any setting).",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-11-29-daily_0013",
+    "run_id": "2026-11-29-daily",
+    "at": "2026-11-29T21:44:59.926Z",
+    "type": "NEW",
+    "opportunity_id": "opp_f1d4bf2da3",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/272956/registered-nurse-december-2026-grad-peds-cardiac-stepdown",
+        "excerpt": "Active Duke Health job posting [272956]: Registered Nurse (December 2026 Grad) - Peds Cardiac Stepdown in Durham, NC.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/272956/registered-nurse-december-2026-grad-peds-cardiac-stepdown",
+        "excerpt": "Registered Nurse (December 2026 Grad) - Peds Cardiac Stepdown ... New graduate nurses will complete a 16-week paid orientation, monthly Nurse Residency classes, and completion of a unit-focused project.",
+        "retrieved_at": "2026-11-29T21:41:14Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]

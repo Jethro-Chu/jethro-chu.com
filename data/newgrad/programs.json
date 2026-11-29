@@ -694,5 +694,11 @@
     "hospital_id": "hosp_mayo",
     "name": "Mayo Clinic Rochester Nurse Residency Program",
     "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms#rochester-dec-2026"
+  },
+  {
+    "id": "prog_27442603e6",
+    "hospital_id": "hosp_adv_twincities",
+    "name": "Adventist Health Nurse Residency Program",
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76571"
   }
 ]

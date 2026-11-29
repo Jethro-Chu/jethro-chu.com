@@ -11081,5 +11081,246 @@
         "error": "HTTP 403 Akamai Access Denied"
       }
     ]
+  },
+  {
+    "run_id": "2026-11-29-daily",
+    "research_started_at": "2026-11-29T21:13:00.000Z",
+    "research_completed_at": "2026-11-29T21:44:53.000Z",
+    "ingested_at": "2026-11-29T21:44:59.926Z",
+    "sources_checked": 175,
+    "sources_ok": 150,
+    "findings_received": 133,
+    "published": 8,
+    "updated": 3,
+    "closed": 2,
+    "pending_review": 68,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_washington",
+        "url": "https://jobs.jobvite.com/washingtonhospital/job/oEiWAfwc",
+        "attempted_at": "2026-11-29T21:15:54.159736Z",
+        "retrieved_at": "2026-11-29T21:15:54.872594Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "The job listing no longer exists."
+      },
+      {
+        "source_id": "src_7d12a2112b",
+        "url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276344%22,siteNumber=CX_1",
+        "attempted_at": "2026-11-29T21:15:55.565820Z",
+        "retrieved_at": "2026-11-29T21:15:55.871200Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Oracle Cloud ById returned count: 0 (requisition closed/removed)."
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-11-29T21:40:19.922715Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_marinhealth",
+        "url": "https://www.mymarinhealth.org/careers/",
+        "attempted_at": "2026-11-29T21:40:19.921953Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/",
+        "attempted_at": "2026-11-29T21:40:19.922593Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_washington",
+        "url": "https://www.washingtonhealth.com/careers/",
+        "attempted_at": "2026-11-29T21:40:19.921806Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-11-29T21:40:19.922343Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_washington",
+        "url": "https://www.whhs.com/careers/",
+        "attempted_at": "2026-11-29T21:40:19.921664Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_enloe",
+        "url": "https://www.enloe.org/careers/",
+        "attempted_at": "2026-11-29T21:40:19.922193Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_cedars",
+        "url": "https://www.cedars-sinai.edu/education/graduate-medical-education/nursing-residency.html",
+        "attempted_at": "2026-11-29T21:40:19.921358Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 404 Not Found"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://www.goodsamsanjose.com/careers",
+        "attempted_at": "2026-11-29T21:40:19.922471Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_alameda",
+        "url": "https://www.alamedahealthsystem.org/careers/",
+        "attempted_at": "2026-11-29T21:40:20.161828Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/nursing/rn-residency-pediatrics",
+        "attempted_at": "2026-11-29T21:40:20.108527Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/education/nursing-education/nurse-residency-program",
+        "attempted_at": "2026-11-29T21:40:20.129932Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-11-29T21:40:20.106833Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.hhcareers.com/career-search?category=nursing",
+        "attempted_at": "2026-11-29T21:40:20.131215Z",
+        "retrieved_at": "2026-11-29T21:40:20.320111Z",
+        "outcome": "needs_reverification",
+        "coverage_complete": false,
+        "error": "Job search table rendered dynamically; live jobs not enumerable via static fetch."
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/search/nursing/jobs?q=Nurse+Residency",
+        "attempted_at": "2026-11-29T21:40:20.245670Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://www.hopkinsmedicine.org/nursing",
+        "attempted_at": "2026-11-29T21:40:20.190691Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-11-29T21:40:20.203623Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-11-29T21:40:20.129326Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_uw",
+        "url": "https://www.uwmedicine.org/careers",
+        "attempted_at": "2026-11-29T21:40:20.280903Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_mountsinai",
+        "url": "https://www.mountsinai.org/care/nursing-at-mount-sinai/education/fellowship",
+        "attempted_at": "2026-11-29T21:40:20.298796Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_uw",
+        "url": "https://www.uwmedicine.org/jobs/nursing",
+        "attempted_at": "2026-11-29T21:40:20.280186Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://health.ucdavis.edu/careers/",
+        "attempted_at": "2026-11-29T21:40:20.095471Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 404 Page Not Found"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://kp.taleo.net/careersection/external/jobsearch.ftl?lang=en",
+        "attempted_at": "2026-11-29T21:40:20.406988Z",
+        "retrieved_at": null,
+        "outcome": "redirected_generic",
+        "coverage_complete": false,
+        "error": "Redirected to mysubmissions.ftl requiring sign-in; public search is served via kaiserpermanentejobs.org."
+      }
+    ]
   }
 ]
