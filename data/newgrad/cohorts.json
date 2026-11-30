@@ -811,5 +811,47 @@
     "program_id": "prog_86b444b1c5",
     "label": "Rochester Dec 2026 Window",
     "program_start": null
+  },
+  {
+    "id": "cohort_967de11672",
+    "program_id": "prog_47a3cab997",
+    "label": "March 2027",
+    "program_start": {
+      "kind": "text",
+      "value": "March 2027"
+    }
+  },
+  {
+    "id": "cohort_2f18ba1c74",
+    "program_id": "prog_ef9cf93035",
+    "label": "Cohort 61",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-05-10"
+    }
+  },
+  {
+    "id": "cohort_d4f8f0cbde",
+    "program_id": "prog_86b444b1c5",
+    "label": "December 2026 Window",
+    "program_start": null
+  },
+  {
+    "id": "cohort_61dfda758a",
+    "program_id": "prog_f490d31800",
+    "label": "Cohort 1 (Spring 2027)",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-04-05"
+    }
+  },
+  {
+    "id": "cohort_20413c19f8",
+    "program_id": "prog_d95266d6cf",
+    "label": "Summer 2027",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-06-28"
+    }
   }
 ]

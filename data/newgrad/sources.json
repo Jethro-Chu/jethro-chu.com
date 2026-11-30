@@ -52,6 +52,7 @@
     "hospital_id": "hosp_ucdavis",
     "label": "UC Davis Health careers",
     "urls": [
+      "https://hr.ucdavis.edu/jobs/nursing/residency",
       "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
       "https://health.ucdavis.edu/careers/"
     ],
@@ -113,6 +114,7 @@
     "hospital_id": "hosp_cityofhope",
     "label": "City of Hope careers",
     "urls": [
+      "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
       "https://www.cityofhopejobs.org/"
     ],
     "status": "active",
@@ -680,10 +682,12 @@
     "id": "src_goodsam_sj",
     "hospital_id": "hosp_goodsam_sj",
     "label": "Good Samaritan San Jose careers",
-    "urls": [],
+    "urls": [
+      "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260"
+    ],
     "status": "candidate",
     "shared_board": null,
-    "notes": "Verify official careers/ATS URLs before activating."
+    "notes": "Verified official HCA Healthcare Good Samaritan Hospital San Jose careers URL 2026-11-30; confirm full StaRN/new-grad coverage before activating."
   },
   {
     "id": "src_scvmc",

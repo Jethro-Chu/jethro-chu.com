@@ -11322,5 +11322,102 @@
         "error": "Redirected to mysubmissions.ftl requiring sign-in; public search is served via kaiserpermanentejobs.org."
       }
     ]
+  },
+  {
+    "run_id": "2026-11-30-daily",
+    "research_started_at": "2026-11-30T17:58:43.000Z",
+    "research_completed_at": "2026-11-30T18:17:04.780Z",
+    "ingested_at": "2026-11-30T18:17:14.654Z",
+    "sources_checked": 171,
+    "sources_ok": 162,
+    "findings_received": 67,
+    "published": 2,
+    "updated": 17,
+    "closed": 2,
+    "pending_review": 16,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_7d12a2112b",
+        "url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276344%22,siteNumber=CX_1",
+        "attempted_at": "2026-11-30T18:02:19.554Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Oracle Cloud ById returned count: 0 (requisition closed/removed)."
+      },
+      {
+        "source_id": "src_uw",
+        "url": "https://www.uwmedicine.org/jobs/nursing",
+        "attempted_at": "2026-11-30T18:01:33.166Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-11-30T18:06:47.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 404 Not Found (page moved to /jobs/nursing/residency)"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/education/nursing-education/nurse-residency-program",
+        "attempted_at": "2026-11-30T18:06:47.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 404 Page Not Found (page moved to alan-marlene-norton)"
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://jobs.bilh.org/job/boston/bidmc-nurse-residency-klarman-10-complex-and-vascular-surgery-36hr-rotating/169/88062535728",
+        "attempted_at": "2026-11-30T18:12:30.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Posting removed; redirected to /jobs/?QS and 0 BIDMC Nurse Residency/New Grad openings found."
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/BIDMC-Nurse-Residency--Klarman-10--Complex-and-Vascular-Surgery--36hr-Rotating-_JR106460",
+        "attempted_at": "2026-11-30T18:03:20.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Workday CXS returned HTTP 403 errorCode S22 permission denied; JR106460 replaced by Experienced RN JR107345."
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://www.governmentjobs.com/careers/santaclara?keywords=Nurse",
+        "attempted_at": "2026-11-30T18:12:30.000Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "net::ERR_HTTP2_PROTOCOL_ERROR in browser; static HTML rendered 0 JS results."
+      },
+      {
+        "source_id": "src_bmc",
+        "url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-RN-Residency--Cardiac--Medical-IMCU--Day--Nights---March-2027-_51757",
+        "attempted_at": "2026-11-30T18:12:55.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Workday CXS returned HTTP 403 errorCode S22 permission denied; searchText=51757 returned total 0."
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "attempted_at": "2026-11-30T18:03:20.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 Gone"
+      }
+    ]
   }
 ]

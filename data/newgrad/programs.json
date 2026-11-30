@@ -700,5 +700,11 @@
     "hospital_id": "hosp_adv_twincities",
     "name": "Adventist Health Nurse Residency Program",
     "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76571"
+  },
+  {
+    "id": "prog_ef9cf93035",
+    "hospital_id": "hosp_ucdavis",
+    "name": "New Graduate Nurse Residency Program (NRP)",
+    "source_url": "https://hr.ucdavis.edu/jobs/nursing/residency"
   }
 ]

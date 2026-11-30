@@ -17855,5 +17855,893 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_001",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Boston Medical Center",
+        "hospital_id": "hosp_bmc"
+      },
+      "identifiers": {
+        "program": "New Graduate RN Residency Program",
+        "requisition_id": "52192",
+        "ats_provider": "workday",
+        "ats_tenant": "bmc",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights)",
+        "locations": [
+          {
+            "city": "Boston",
+            "state": "MA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+        "application_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+        "bsn_required": false
+      },
+      "evidence": [
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights) active on BMC Workday (Req 52192, posted 2026-11-25).",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "New graduate nurses in all other BMC practice areas are expected to remain in their roles...",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_002",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027 Cohort",
+        "ats_provider": "oracle",
+        "ats_tenant": "iazuqy",
+        "opportunity_id": null
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP) - Spring 2027 Cohort",
+        "locations": [
+          {
+            "city": "San Francisco",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_url": "https://www.ucsfhealth.org/careers",
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-11-30T18:01:29.655Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree... must have less than six months of RN employment experience at the time of the program start date.",
+          "retrieved_at": "2026-11-30T18:01:29.655Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_003",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "requisition_id": "682699",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - General Surgery - Marburg 2",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "Oncology"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition #: 682699 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN Schedule: Rotating Shift.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+          "excerpt": "Team members in these Nursing New Grad Roles will be automatically enrolled in our yearlong Nurse Residency Program.",
+          "retrieved_at": "2026-11-30T18:01:31.587Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_004",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "requisition_id": "683341",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Observation (West Annex) Nights (HCMC)",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104877/new-grad-rn-observation-west-annex-nights-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104877/new-grad-rn-observation-west-annex-nights-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104877/new-grad-rn-observation-west-annex-nights-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Requisition #: 683341 Location: Johns Hopkins Howard County Medical Center, Columbia, MD Category: Nursing New Grad RN Schedule: Night Shift.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+          "excerpt": "Team members in these Nursing New Grad Roles will be automatically enrolled in our yearlong Nurse Residency Program.",
+          "retrieved_at": "2026-11-30T18:01:31.587Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_005",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Good Samaritan Hospital San Jose; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Good Samaritan Hospital San Jose",
+        "hospital_id": "hosp_goodsam_sj"
+      },
+      "identifiers": {
+        "program": "HCA Healthcare Nurse Residency Program",
+        "requisition_id": "5179046",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN Residency Program- Mother Baby",
+        "locations": [
+          {
+            "city": "San Jose",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Mother Baby"
+        ],
+        "source_url": "https://careers.hcahealthcare.com/jobs/18526988-new-grad-rn-residency-program-mother-baby",
+        "application_url": "https://careers.hcahealthcare.com/jobs/18526988-new-grad-rn-residency-program-mother-baby"
+      },
+      "evidence": [
+        {
+          "source_url": "https://careers.hcahealthcare.com/jobs/18526988-new-grad-rn-residency-program-mother-baby",
+          "excerpt": "Good Samaritan Hospital · San Jose, CA · Full-time • Nights (Rotating Weekends) · Job ID: 5179046 (posted 2026-11-30).",
+          "retrieved_at": "2026-11-30T18:12:30.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://careers.hcahealthcare.com/jobs/18526988-new-grad-rn-residency-program-mother-baby",
+          "excerpt": "No previous experience needed ... As a Resident I Graduate Nurse you will be surrounded by a supportive community... shepherding you through the transition from student nurse to registered nurse.",
+          "retrieved_at": "2026-11-30T18:12:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_006",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Penn Medicine; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Penn Medicine",
+        "hospital_id": "hosp_penn"
+      },
+      "identifiers": {
+        "program": "Penn Medicine Nurse Residency Program",
+        "requisition_id": "355233",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Clinical Nurse 1 (RN) - Med-Surg Neuroscience Residency - Hospital of the University of Pennsylvania",
+        "locations": [
+          {
+            "city": "Philadelphia",
+            "state": "PA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://careers.pennmedicine.org/jobs/18518585-clinical-nurse-1-rn-med-surg-neuroscience-residency-hospital-of-the-university-of-pennsylvania",
+        "application_url": "https://careers.pennmedicine.org/jobs/18518585-clinical-nurse-1-rn-med-surg-neuroscience-residency-hospital-of-the-university-of-pennsylvania",
+        "bsn_required": true
+      },
+      "evidence": [
+        {
+          "source_url": "https://careers.pennmedicine.org/jobs/18518585-clinical-nurse-1-rn-med-surg-neuroscience-residency-hospital-of-the-university-of-pennsylvania",
+          "excerpt": "Clinical Nurse 1 (RN) - Med-Surg Neuroscience Residency - Hospital of the University of Pennsylvania (Job ID 355233) active on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:06:47.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://careers.pennmedicine.org/jobs/18518585-clinical-nurse-1-rn-med-surg-neuroscience-residency-hospital-of-the-university-of-pennsylvania",
+          "excerpt": "The Clinical Nurse 1 (CN1) New to Practice/Apprentice role is designed for newly licensed Registered Nurses and nurses with less than 15 months of RN experience.",
+          "retrieved_at": "2026-11-30T18:06:47.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_007",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Penn Medicine; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Penn Medicine",
+        "hospital_id": "hosp_penn"
+      },
+      "identifiers": {
+        "program": "Penn Medicine Nurse Residency Program",
+        "requisition_id": "355077",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Clinical Nurse 1 (RN) - Medical Surgical Neuroscience Unit",
+        "locations": [
+          {
+            "city": "Philadelphia",
+            "state": "PA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://careers.pennmedicine.org/jobs/18519219-clinical-nurse-1-rn-medical-surgical-neuroscience-unit",
+        "application_url": "https://careers.pennmedicine.org/jobs/18519219-clinical-nurse-1-rn-medical-surgical-neuroscience-unit",
+        "bsn_required": true
+      },
+      "evidence": [
+        {
+          "source_url": "https://careers.pennmedicine.org/jobs/18519219-clinical-nurse-1-rn-medical-surgical-neuroscience-unit",
+          "excerpt": "Clinical Nurse 1 (RN) - Medical Surgical Neuroscience Unit (Job ID 355077) active on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:06:47.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://careers.pennmedicine.org/jobs/18519219-clinical-nurse-1-rn-medical-surgical-neuroscience-unit",
+          "excerpt": "Penn Medicine is seeking compassionate and motivated New Graduate Registered Nurses to join our Medical Surgical Neuroscience Unit.",
+          "retrieved_at": "2026-11-30T18:06:47.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_008",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for NYU Langone Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "NYU Langone Health",
+        "hospital_id": "hosp_nyulangone"
+      },
+      "identifiers": {
+        "program": "NYU Langone Nurse Residency Program",
+        "cohort": "Fall/Winter 2026",
+        "requisition_id": "HOS-Fall/Winter 2026",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "2026 Fall/Winter New Graduate RN Posting – Tisch/Kimmel",
+        "locations": [
+          {
+            "city": "New York",
+            "state": "NY"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://jobs.nyulangone.org/job/24056456/",
+        "application_url": "https://jobs.nyulangone.org/job/24056456/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "2026 Fall/Winter New Graduate RN Posting – Tisch/Kimmel (ref HOS-Fall/Winter 2026) active on NYU Langone careers API on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "This position is for 2026 Fall/Winter RN Graduates... Nurse Residency Program participation required for all baccalaureate new graduate nurses.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_009",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for NYU Langone Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "NYU Langone Health",
+        "hospital_id": "hosp_nyulangone"
+      },
+      "identifiers": {
+        "program": "NYU Langone Nurse Residency Program",
+        "cohort": "Fall/Winter 2026",
+        "requisition_id": "WUH-Fall/Winter 2026",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "2026 Fall/Winter New Graduate RN Posting – Long Island",
+        "locations": [
+          {
+            "city": "Mineola",
+            "state": "NY"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://jobs.nyulangone.org/job/24049186/",
+        "application_url": "https://jobs.nyulangone.org/job/24049186/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "2026 Fall/Winter New Graduate RN Posting – Long Island (ref WUH-Fall/Winter 2026) active on NYU Langone careers API on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "This position is for 2026 Fall/Winter RN Graduates... Nurse Residency Program participation required for all baccalaureate new graduate nurses.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_010",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for NYU Langone Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "NYU Langone Health",
+        "hospital_id": "hosp_nyulangone"
+      },
+      "identifiers": {
+        "program": "NYU Langone Nurse Residency Program",
+        "cohort": "Fall/Winter 2026",
+        "requisition_id": "LOH-Fall/Winter 2026",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "2026 Fall/Winter New Graduate RN Posting - Orthopedic Hospital",
+        "locations": [
+          {
+            "city": "New York",
+            "state": "NY"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://jobs.nyulangone.org/job/24081238/",
+        "application_url": "https://jobs.nyulangone.org/job/24081238/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "2026 Fall/Winter New Graduate RN Posting - Orthopedic Hospital (ref LOH-Fall/Winter 2026) active on NYU Langone careers API on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "This position is for 2026 Fall/Winter RN Graduates... Nurse Residency Program participation required for all baccalaureate new graduate nurses.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_011",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for NYU Langone Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "NYU Langone Health",
+        "hospital_id": "hosp_nyulangone"
+      },
+      "identifiers": {
+        "program": "NYU Langone Nurse Residency Program",
+        "cohort": "Fall/Winter 2026",
+        "requisition_id": "LMC—Fall/Winter 2026",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "2026 Fall/Winter New Graduate RN Posting – NYU Langone Hospital-Brooklyn",
+        "locations": [
+          {
+            "city": "Brooklyn",
+            "state": "NY"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://jobs.nyulangone.org/job/24056457/",
+        "application_url": "https://jobs.nyulangone.org/job/24056457/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "2026 Fall/Winter New Graduate RN Posting – NYU Langone Hospital-Brooklyn (ref LMC—Fall/Winter 2026) active on NYU Langone careers API on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "This position is for 2026 Fall/Winter RN Graduates... Nurse Residency Program participation required for all baccalaureate new graduate nurses.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_012",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for NYU Langone Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "NYU Langone Health",
+        "hospital_id": "hosp_nyulangone"
+      },
+      "identifiers": {
+        "program": "NYU Langone Nurse Residency Program",
+        "cohort": "Fall/Winter 2026",
+        "requisition_id": "126949-370",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "2026 Fall/Winter New Graduate RN Posting – NYU Langone Hospital - Suffolk",
+        "locations": [
+          {
+            "city": "Patchogue",
+            "state": "NY"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://jobs.nyulangone.org/job/24050814/",
+        "application_url": "https://jobs.nyulangone.org/job/24050814/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "2026 Fall/Winter New Graduate RN Posting – NYU Langone Hospital - Suffolk (ref 126949-370) active on NYU Langone careers API on 2026-11-30.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&facet=parent_category:Nursing&Limit=100&offset=1",
+          "excerpt": "This position is for 2026 Fall/Winter RN Graduates... Nurse Residency Program participation required for all baccalaureate new graduate nurses.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_013",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Cleveland Clinic; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Cleveland Clinic",
+        "hospital_id": "hosp_clevelandclinic"
+      },
+      "identifiers": {
+        "program": "Cleveland Clinic Nurse Residency Program",
+        "requisition_id": "333549",
+        "ats_provider": "workday",
+        "ats_tenant": "ccf",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN Resident – Med/Surg & Observation Unit",
+        "locations": [
+          {
+            "city": "Warrensville Heights",
+            "state": "OH"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/South-Pointe-Hospital/New-Grad-RN-Resident---Med-Surg---Observation-Unit_333549",
+        "application_url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/South-Pointe-Hospital/New-Grad-RN-Resident---Med-Surg---Observation-Unit_333549"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ccf.wd1.myworkdayjobs.com/wday/cxs/ccf/ClevelandClinicCareers/jobs",
+          "excerpt": "80 New Grad RN Resident / Nurse Residency requisitions active on Cleveland Clinic Workday on 2026-11-30 (e.g. Req 333549 posted Today).",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.clevelandclinic.org/nursing-home/",
+          "excerpt": "New Grad RN Resident nursing roles for new graduate nurses entering Cleveland Clinic Nurse Residency.",
+          "retrieved_at": "2026-11-30T18:01:36.030Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_014",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Intermountain Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Intermountain Health",
+        "hospital_id": "hosp_intermountain"
+      },
+      "identifiers": {
+        "program": "Intermountain Nurse Residency Program",
+        "requisition_id": "R190119",
+        "ats_provider": "workday",
+        "ats_tenant": "imh",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad Registered Nurse NICU",
+        "locations": [
+          {
+            "city": "Salt Lake City",
+            "state": "UT"
+          }
+        ],
+        "specialties": [
+          "NICU"
+        ],
+        "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Primary-Childrens-Hospital/New-Grad-Registered-Nurse-NICU_R190119",
+        "application_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Primary-Childrens-Hospital/New-Grad-Registered-Nurse-NICU_R190119",
+        "application_open": {
+          "kind": "date",
+          "value": "2026-11-30"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2026-12-03"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/wday/cxs/imh/IntermountainCareers/job/Intermountain-Health-Primary-Childrens-Hospital/New-Grad-Registered-Nurse-NICU_R190119",
+          "excerpt": "New Grad Registered Nurse NICU (Req R190119, Primary Children's Hospital) posted 2026-11-30, endDate 2026-12-03.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/wday/cxs/imh/IntermountainCareers/job/Intermountain-Health-Primary-Childrens-Hospital/New-Grad-Registered-Nurse-NICU_R190119",
+          "excerpt": "New Grad Registered Nurse NICU role for registered nurse graduates enrolled in the Intermountain Nurse Residency program.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_015",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for UPMC; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "UPMC",
+        "hospital_id": "hosp_upmc"
+      },
+      "identifiers": {
+        "program": "UPMC My Nursing Residency",
+        "cohort": "Summer 2027 Graduates",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)",
+        "locations": [
+          {
+            "city": "Altoona",
+            "state": "PA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://careers.upmc.com/nursing/",
+        "application_url": "https://careers.upmc.com/nursing/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobsapi-google.m-cloud.io/api/job/search?CompanyName=companies%2F4c0b87d3-a9b3-4243-b9c7-2ad12c533ab3&query=%22Graduate%20Nurse%22&limit=50",
+          "excerpt": "128 Graduate Nurse postings returned by UPMC careers search on 2026-11-30 (including Fall/Winter 2026, Spring 2027, and Summer 2027 cohorts).",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobsapi-google.m-cloud.io/api/job/search?CompanyName=companies%2F4c0b87d3-a9b3-4243-b9c7-2ad12c533ab3&query=%22Graduate%20Nurse%22&limit=50",
+          "excerpt": "Graduate Nurse positions at UPMC for new graduate RNs entering My Nursing Residency.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-11-30-daily_016",
+    "run_id": "2026-11-30-daily",
+    "created_at": "2026-11-30T18:17:14.654Z",
+    "state": "PENDING",
+    "reason": "No evidence URL matches an active official source for this employer.",
+    "finding": {
+      "employer": {
+        "name": "Hoag",
+        "hospital_id": "hosp_hoag"
+      },
+      "identifiers": {
+        "requisition_id": "130674",
+        "ats_provider": "oracle",
+        "ats_tenant": "iaucqy",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Clinical Nurse I title and preferred experience only, without explicit new-grad acceptance wording."
+      },
+      "facts": {
+        "position_title": "Clinical Nurse I: Surgical 4 East (Gynecology/Urology",
+        "locations": [
+          {
+            "city": "Newport Beach",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://iaucqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/130674",
+        "application_url": "https://iaucqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/130674"
+      },
+      "evidence": [
+        {
+          "source_url": "https://iaucqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22130674%22,siteNumber=CX_1",
+          "excerpt": "Oracle Cloud requisition 130674 active on 2026-11-30; lists Medical/Surgical, Gyn/Urology experience preferred.",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://iaucqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22130674%22,siteNumber=CX_1",
+          "excerpt": "Surgical- 4 East (Gyn/Uro): Medical/Surgical, Gyn/Urology experience preferred. (No explicit new-grad acceptance language in requisition.)",
+          "retrieved_at": "2026-11-30T18:03:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Hoag Req 130674 Clinical Nurse I lists experience as preferred without explicit new-grad wording."
+      ]
+    },
+    "decision": null
   }
 ]
