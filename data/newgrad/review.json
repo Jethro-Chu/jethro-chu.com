@@ -18743,5 +18743,549 @@
       ]
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_001",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare Nurse Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199662",
+        "ats_provider": "icims",
+        "ats_tenant": "ehccareers-emory",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "May 2027 BSN graduates; less than 12 months post-graduation."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Oncology",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "Oncology"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "program_start": {
+          "kind": "text",
+          "value": "Summer 2027"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Valid, active unencumbered Nursing license or temporary permit approved by the Georgia Licensing Board.",
+        "experience_requirement": "New graduate with no experience.",
+        "source_url": "https://ehccareers-emory.icims.com/jobs/199662/job",
+        "application_url": "https://ehccareers-emory.icims.com/jobs/199662/job"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ehccareers-emory.icims.com/jobs/search?ss=1&searchCategory=2140&in_iframe=1",
+          "excerpt": "Job Number 199662: RN Nurse Residency Program, Summer 2027 - Oncology. Attention all May 2027 Graduates! Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199662/rn-nurse-residency-program%2c-summer-2027---oncology/job?hub=14&in_iframe=1",
+          "excerpt": "Experience: 1. New graduate with no experience. Entry-level nurses serving in their first nursing role are required to participate in the NRP. Graduate of an accredited prelicensure Bachelor of Science in Nursing (BSN) program.",
+          "retrieved_at": "2026-12-01T17:49:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_002",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare Nurse Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199431",
+        "ats_provider": "icims",
+        "ats_tenant": "ehccareers-emory",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "May 2027 BSN graduates; less than 12 months post-graduation."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Operating Room",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "Operating Room"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "program_start": {
+          "kind": "text",
+          "value": "Summer 2027"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Valid, active unencumbered Nursing license or temporary permit approved by the Georgia Licensing Board.",
+        "experience_requirement": "New graduate with no experience.",
+        "source_url": "https://ehccareers-emory.icims.com/jobs/199431/job",
+        "application_url": "https://ehccareers-emory.icims.com/jobs/199431/job"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ehccareers-emory.icims.com/jobs/search?ss=1&searchCategory=2140&in_iframe=1",
+          "excerpt": "Job Number 199431: RN Nurse Residency Program, Summer 2027 - Operating Room. Attention all May 2027 Graduates! Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199662/rn-nurse-residency-program%2c-summer-2027---oncology/job?hub=14&in_iframe=1",
+          "excerpt": "Experience: 1. New graduate with no experience. Entry-level nurses serving in their first nursing role are required to participate in the NRP. Graduate of an accredited prelicensure Bachelor of Science in Nursing (BSN) program.",
+          "retrieved_at": "2026-12-01T17:49:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_003",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare Nurse Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199299",
+        "ats_provider": "icims",
+        "ats_tenant": "ehccareers-emory",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "May 2027 BSN graduates; less than 12 months post-graduation."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Critical Care",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "Critical Care",
+          "ICU"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "program_start": {
+          "kind": "text",
+          "value": "Summer 2027"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Valid, active unencumbered Nursing license or temporary permit approved by the Georgia Licensing Board.",
+        "experience_requirement": "New graduate with no experience.",
+        "source_url": "https://ehccareers-emory.icims.com/jobs/199299/job",
+        "application_url": "https://ehccareers-emory.icims.com/jobs/199299/job"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ehccareers-emory.icims.com/jobs/search?ss=1&searchCategory=2140&in_iframe=1",
+          "excerpt": "Job Number 199299: RN Nurse Residency Program, Summer 2027 - Critical Care. Attention all May 2027 Graduates! Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199662/rn-nurse-residency-program%2c-summer-2027---oncology/job?hub=14&in_iframe=1",
+          "excerpt": "Experience: 1. New graduate with no experience. Entry-level nurses serving in their first nursing role are required to participate in the NRP. Graduate of an accredited prelicensure Bachelor of Science in Nursing (BSN) program.",
+          "retrieved_at": "2026-12-01T17:49:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_004",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare Nurse Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199266",
+        "ats_provider": "icims",
+        "ats_tenant": "ehccareers-emory",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "May 2027 BSN graduates; less than 12 months post-graduation."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Emergency Services",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "Emergency Department"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "program_start": {
+          "kind": "text",
+          "value": "Summer 2027"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Valid, active unencumbered Nursing license or temporary permit approved by the Georgia Licensing Board.",
+        "experience_requirement": "New graduate with no experience.",
+        "source_url": "https://ehccareers-emory.icims.com/jobs/199266/job",
+        "application_url": "https://ehccareers-emory.icims.com/jobs/199266/job"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ehccareers-emory.icims.com/jobs/search?ss=1&searchCategory=2140&in_iframe=1",
+          "excerpt": "Job Number 199266: RN Nurse Residency Program, Summer 2027 - Emergency Services. Attention all May 2027 Graduates! Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199662/rn-nurse-residency-program%2c-summer-2027---oncology/job?hub=14&in_iframe=1",
+          "excerpt": "Experience: 1. New graduate with no experience. Entry-level nurses serving in their first nursing role are required to participate in the NRP. Graduate of an accredited prelicensure Bachelor of Science in Nursing (BSN) program.",
+          "retrieved_at": "2026-12-01T17:49:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_005",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare Nurse Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199233",
+        "ats_provider": "icims",
+        "ats_tenant": "ehccareers-emory",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "May 2027 BSN graduates; less than 12 months post-graduation."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Acute Care",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "program_start": {
+          "kind": "text",
+          "value": "Summer 2027"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Valid, active unencumbered Nursing license or temporary permit approved by the Georgia Licensing Board.",
+        "experience_requirement": "New graduate with no experience.",
+        "source_url": "https://ehccareers-emory.icims.com/jobs/199233/job",
+        "application_url": "https://ehccareers-emory.icims.com/jobs/199233/job"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ehccareers-emory.icims.com/jobs/search?ss=1&searchCategory=2140&in_iframe=1",
+          "excerpt": "Job Number 199233: RN Nurse Residency Program, Summer 2027 - Acute Care. Attention all May 2027 Graduates! Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199662/rn-nurse-residency-program%2c-summer-2027---oncology/job?hub=14&in_iframe=1",
+          "excerpt": "Experience: 1. New graduate with no experience. Entry-level nurses serving in their first nursing role are required to participate in the NRP. Graduate of an accredited prelicensure Bachelor of Science in Nursing (BSN) program.",
+          "retrieved_at": "2026-12-01T17:49:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_006",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "OPENING_SOON asserted but the opening date already passed; a current check is required before publishing.",
+    "finding": {
+      "employer": {
+        "name": "Palomar Health",
+        "hospital_id": "hosp_palomar"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "cohort": "Spring 2027",
+        "opportunity_id": "opp_b7945f70da"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Palomar Health Nurse Residency Program - Spring 2027",
+        "locations": [
+          {
+            "city": "Escondido",
+            "state": "CA"
+          },
+          {
+            "city": "Poway",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-22"
+        },
+        "application_url": "https://palomarhealth.wd5.myworkdayjobs.com/PH"
+      },
+      "evidence": [
+        {
+          "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+          "excerpt": "Next program start date is February 22, 2027. Nurse Resident positions will be posted beginning December 1, 2026.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+          "excerpt": "New graduate RNs who have graduated from an accredited nursing program within the past 12 months and have less than 6 months of experience working as an RN.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Official Palomar schedule states Nurse Resident positions will be posted beginning December 1, 2026, but Workday PH returned 3 total jobs and 0 Nurse Resident postings at 2026-12-01T18:16Z."
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_007",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027 Cohort",
+        "ats_provider": "oracle",
+        "ats_tenant": "iazuqy"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Website uses phrasing 'newly and soon to be graduated RNs'; held for review per exact-phrase rule."
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP) - Spring 2027 Cohort",
+        "locations": [
+          {
+            "city": "San Francisco",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "Active CA RN license four weeks prior to the start of the program.",
+        "license_required_by": "4 weeks before start",
+        "experience_requirement": "Less than six months of RN employment experience at the time of the program start date.",
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_url": "https://www.ucsfhealth.org/careers"
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree.",
+          "retrieved_at": "2026-12-01T15:03:45.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-01-daily_008",
+    "run_id": "2026-12-01-daily",
+    "created_at": "2026-12-01T20:23:08.221Z",
+    "state": "PENDING",
+    "reason": "Eligibility assessed UNCERTAIN; explicit new-grad evidence required for auto-publish.",
+    "finding": {
+      "employer": {
+        "name": "Boston Medical Center",
+        "hospital_id": "hosp_bmc"
+      },
+      "identifiers": {
+        "program": "New Graduate RN Residency Program",
+        "requisition_id": "52192",
+        "ats_provider": "workday",
+        "ats_tenant": "bmc",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Title states New Graduate Registered Nurse; full qualifications truncated due to Workday 429 on detail retry."
+      },
+      "facts": {
+        "position_title": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights)",
+        "locations": [
+          {
+            "city": "Boston",
+            "state": "MA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+        "application_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192"
+      },
+      "evidence": [
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/jobs",
+          "excerpt": "Req 52192 (New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights), startDate 2026-11-25) active on BMC Workday CXS on 2026-12-01.",
+          "retrieved_at": "2026-12-01T14:45:55.000Z",
+          "claim": "status"
+        }
+      ],
+      "uncertainties": [
+        "Full job qualifications could not be retrieved cleanly due to Workday HTTP 429 on second detail retry; held for review."
+      ]
+    },
+    "decision": null
   }
 ]

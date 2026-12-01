@@ -21767,5 +21767,509 @@
         "claim": "eligibility"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0001",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_e0e1e93065",
+    "changes": [
+      {
+        "field": "bsn_required",
+        "before": null,
+        "after": false
+      },
+      {
+        "field": "application_url",
+        "before": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US",
+        "after": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/396457"
+      },
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "Starting August 2026 applications will be open the 1 - 8 of each month.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "The Rochester, Minnesota Nurse Residency Program: New graduate RNs are automatically enrolled in the Nurse Residency Program upon accepting a nursing position.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0002",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_1ea4728b2f",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://employment.ucsd.edu/rn-new-grad-registered-nurse-medicine-imu-pcu-142267/job/42E495D643B0FB7554677017A5CD6727",
+        "excerpt": "Requisition 142267 returned HTTP 404 Not Found on 2026-12-01 after its confirmed November 30, 2026 application deadline passed.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://employment.ucsd.edu/new-grad",
+        "excerpt": "Available New Grad Jobs Category Entry Level/New Graduate - Health shows 5 non-RN positions and 0 New Grad RN requisitions on 2026-12-01.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0003",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_1ea4728b2f",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://employment.ucsd.edu/rn-new-grad-registered-nurse-medicine-imu-pcu-142267/job/42E495D643B0FB7554677017A5CD6727",
+        "excerpt": "Requisition 142267 returned HTTP 404 Not Found on 2026-12-01 after its confirmed November 30, 2026 application deadline passed.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://employment.ucsd.edu/new-grad",
+        "excerpt": "Available New Grad Jobs Category Entry Level/New Graduate - Health shows 5 non-RN positions and 0 New Grad RN requisitions on 2026-12-01.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0004",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_0e820f7e4e",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276074%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 76074 returned count: 0 on 2026-12-01 after ExternalPostedEndDate 2026-12-01T06:52:00Z passed.",
+        "retrieved_at": "2026-12-01T15:02:40.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed for new graduate nurses.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0005",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_0e820f7e4e",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276074%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 76074 returned count: 0 on 2026-12-01 after ExternalPostedEndDate 2026-12-01T06:52:00Z passed.",
+        "retrieved_at": "2026-12-01T15:02:40.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed for new graduate nurses.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0006",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_8471d40c17",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 76571 returned count: 0 on 2026-12-01 and Twin Cities shows 0 active RN Resident requisitions.",
+        "retrieved_at": "2026-12-01T15:02:40.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed for new graduate nurses.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0007",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_8471d40c17",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 76571 returned count: 0 on 2026-12-01 and Twin Cities shows 0 active RN Resident requisitions.",
+        "retrieved_at": "2026-12-01T15:02:40.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed for new graduate nurses.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0008",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_7014e046a6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/264553/new-grad-registered-nurse-rn-cardiology-stepdown-7300",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled. (HTTP 410 returned on 2026-12-01).",
+        "retrieved_at": "2026-12-01T16:45:08.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0009",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_7014e046a6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/264553/new-grad-registered-nurse-rn-cardiology-stepdown-7300",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled. (HTTP 410 returned on 2026-12-01).",
+        "retrieved_at": "2026-12-01T16:45:08.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0010",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_00b33ef9fd",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104878/new-grad-rn-observation-west-annex-days-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "HTTP 410 Gone: This job is no longer available. Please try another search. Removed from Nursing New Grad RN job category on 2026-12-01.",
+        "retrieved_at": "2026-12-01T16:45:08.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Found 3 Nursing New Grad RN jobs at Johns Hopkins Medicine (Marburg 2, PCCU, Solid Tumor Oncology Unit); HCMC Observation Days is no longer posted.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0011",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_00b33ef9fd",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-01T20:23:08.221Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104878/new-grad-rn-observation-west-annex-days-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "HTTP 410 Gone: This job is no longer available. Please try another search. Removed from Nursing New Grad RN job category on 2026-12-01.",
+        "retrieved_at": "2026-12-01T16:45:08.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Found 3 Nursing New Grad RN jobs at Johns Hopkins Medicine (Marburg 2, PCCU, Solid Tumor Oncology Unit); HCMC Observation Days is no longer posted.",
+        "retrieved_at": "2026-12-01T15:03:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0012",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "specialties",
+        "before": [
+          "Multiple Specialties",
+          "Med-Surg"
+        ],
+        "after": [
+          "Oncology",
+          "Med-Surg"
+        ]
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Requisition #: 683972 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN Schedule: Rotating Shift Employment Type: Full Time.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "We offer comprehensive training and orientation to help new grads learn oncology nursing... No RN work experience required.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0013",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "specialties",
+        "before": [
+          "Multiple Specialties",
+          "Med-Surg"
+        ],
+        "after": [
+          "Oncology",
+          "Med-Surg"
+        ]
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Requisition #: 683972 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN Schedule: Rotating Shift Employment Type: Full Time.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "We offer comprehensive training and orientation to help new grads learn oncology nursing... No RN work experience required.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0014",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "NEW",
+    "opportunity_id": "opp_f048d6f136",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Requisition #: 685241 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN Schedule: Rotating Shift Employment Type: Full Time.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Feb/March start date for new grad RN's. Active Maryland or Compact RN license is required at time of hire. Associate's Degree in nursing (ADN) (Required) BSN (preferred).",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Associate's Degree in nursing (ADN) (Required) BSN (preferred)... must matriculate into a BSN or MSN program w/in 1 year of hire and complete the program w/in 4 years of hire.",
+        "retrieved_at": "2026-12-01T17:49:30.000Z",
+        "claim": "education"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-01-daily_0015",
+    "run_id": "2026-12-01-daily",
+    "at": "2026-12-01T20:23:08.221Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_ac372d47a9",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]
