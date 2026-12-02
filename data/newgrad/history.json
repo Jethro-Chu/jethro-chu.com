@@ -22271,5 +22271,719 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-02-daily_0001",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_5300617360",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/job/24254343/rn-new-grad-residency-program-march-2027-san-diego-ca/",
+        "excerpt": "External candidates will have the opportunity to apply 11/29/26 - 12/1/26.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps' system-wide New Graduate RN Training Program is a 40-week training and development program for recent RN graduates.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0002",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5300617360",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/job/24254343/rn-new-grad-residency-program-march-2027-san-diego-ca/",
+        "excerpt": "External candidates will have the opportunity to apply 11/29/26 - 12/1/26.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps' system-wide New Graduate RN Training Program is a 40-week training and development program for recent RN graduates.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0003",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_7506a58edd",
+    "changes": null,
+    "reason": "First published from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "New Graduate RN Residency Program 2027 Program Calendar: June 1, 2027 start; external applications Feb 7, 2027 at 12 p.m. PST - Feb 9, 2027 at 11:59 p.m. PST.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps' system-wide New Graduate RN Training Program is a 40-week training and development program for recent RN graduates.",
+        "retrieved_at": "2026-12-02T16:23:24.622Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0004",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_b0ba73b5cf",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR145214EXTERNALENUS/staff-nurse-i-new-grad-emergency-services",
+        "excerpt": "Requisition R-145214 returned HTTP 410 (jobDetail hits: 0, totalHits: 0) and Workday CXS search returned total: 0.",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/clinical-career-development",
+        "excerpt": "Recent nursing graduates with less than one year of experience will automatically be enrolled into the residency as part of their employment.",
+        "retrieved_at": "2026-12-02T16:24:13.198Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0005",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b0ba73b5cf",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR145214EXTERNALENUS/staff-nurse-i-new-grad-emergency-services",
+        "excerpt": "Requisition R-145214 returned HTTP 410 (jobDetail hits: 0, totalHits: 0) and Workday CXS search returned total: 0.",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/clinical-career-development",
+        "excerpt": "Recent nursing graduates with less than one year of experience will automatically be enrolled into the residency as part of their employment.",
+        "retrieved_at": "2026-12-02T16:24:13.198Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0006",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_47ead23510",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2273786%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 73786 returned count: 0 and Sonora search returned 0 RN Resident requisitions.",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0007",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_47ead23510",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2273786%22,siteNumber=CX_1",
+        "excerpt": "Oracle Cloud ById for requisition 73786 returned count: 0 and Sonora search returned 0 RN Resident requisitions.",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0008",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_b045e8e0d4",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=50,offset=0,keyword=RN%20Resident",
+        "excerpt": "Oracle Cloud ecvz search returned 0 active California RN Resident requisitions; ById checks for 76074, 76571, and 73786 all returned count: 0.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0009",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b045e8e0d4",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-02T20:32:41.511Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=50,offset=0,keyword=RN%20Resident",
+        "excerpt": "Oracle Cloud ecvz search returned 0 active California RN Resident requisitions; ById checks for 76074, 76571, and 73786 all returned count: 0.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-02T16:22:34.526Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0010",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b7945f70da",
+    "changes": [
+      {
+        "field": "specialties",
+        "before": [
+          "Multiple Specialties"
+        ],
+        "after": [
+          "Multiple Specialties",
+          "Cardiology",
+          "Oncology",
+          "Med-Surg",
+          "Telemetry",
+          "L&D"
+        ]
+      },
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Next program start date is February 22, 2027. Nurse Resident positions will be posted beginning December 1, 2026 (21 Nurse Resident reqs JR100785-JR100811 now live on Workday).",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0011",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_ace8e61098",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100792 (Nurse Resident - IMC) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:30.675Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0012",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_e9e5e60949",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100785 (Nurse Resident - Medical Oncology) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:31.344Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0013",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_77f78a99db",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100789 (Nurse Resident - Cardiovascular Acute) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:31.999Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0014",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_39a485bba8",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100787 (Nurse Resident - Trauma Stepdown) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:33.661Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0015",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_d974367316",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100794 (Nurse Resident - Neuro Acute) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:34.411Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0016",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_daaf72a45f",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100806 (Nurse Resident - Ortho Acute) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:35.996Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0017",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_befb191176",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100808 (Nurse Resident - Surgical Acute) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:36.741Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0018",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_d7bd57d3e1",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100790 (Nurse Resident - Med Surg Tele (Escondido & Poway)) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:40.512Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0019",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_b0109f3f5a",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Workday req JR100798 (Nurse Resident - Labor-Delivery-Recovery) posted 12/01/2026 for February 22, 2027 Nurse Resident cohort. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-02T16:40:42.137Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Thank you for your interest in our Nurse Residency Program, a program focused on the New Graduate Nurse. New graduate RN positions are full time.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "*You must have your CA RN license by the program start date.",
+        "retrieved_at": "2026-12-02T16:36:41.881Z",
+        "claim": "license_timing"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0020",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_cbeaa5165d",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Requisition #: 684275. New Grad RN - Bridge Program Med/Surg to ED listed under Category: Nursing New Grad RN.",
+        "retrieved_at": "2026-12-02T16:42:01.426Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Category: Nursing New Grad RN. New Grad Residency Program Start Dates: February 8th & March 8th. Prior work experience not required.",
+        "retrieved_at": "2026-12-02T16:42:01.426Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0021",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_5ea40cad7e",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104617/new-grad-rn-bridge-program-med-surg-to-peri-op-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Requisition #: 683345. New Grad RN - Bridge Program Med/Surg Ortho to Peri-Op listed under Category: Nursing New Grad RN.",
+        "retrieved_at": "2026-12-02T16:42:01.464Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104617/new-grad-rn-bridge-program-med-surg-to-peri-op-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Category: Nursing New Grad RN. New Grad Residency Program Start Dates: February 8th & March 8th (Bridge Program Med/Surg Ortho to Peri op).",
+        "retrieved_at": "2026-12-02T16:42:01.464Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0022",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_6649345d2e",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104713/new-grad-rn-maternal-child-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Requisition #: 684786. New Grad RN - Maternal/Child listed under Category: Nursing New Grad RN.",
+        "retrieved_at": "2026-12-02T16:42:01.422Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104713/new-grad-rn-maternal-child-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Category: Nursing New Grad RN. Nurse Residency Cohort start dates: February 8th and March 8th. Prior work experience not required.",
+        "retrieved_at": "2026-12-02T16:42:01.422Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0023",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_71a1616ca1",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104971/new-grad-rn-acute-medical-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+        "excerpt": "Requisition #: 682269. New Grad RN - Acute Medical (Suburban Hospital) listed under Category: Nursing New Grad RN.",
+        "retrieved_at": "2026-12-02T16:42:02.112Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104971/new-grad-rn-acute-medical-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+        "excerpt": "The New Grad Registered Nurse / RN I is responsible for independently planning, coordinating, and directing... Prior work experience not required.",
+        "retrieved_at": "2026-12-02T16:42:02.112Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-02-daily_0024",
+    "run_id": "2026-12-02-daily",
+    "at": "2026-12-02T20:32:41.511Z",
+    "type": "NEW",
+    "opportunity_id": "opp_bae527c14d",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105013/new-grad-rn-adult-surgical-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+        "excerpt": "Requisition #: 684041. New Grad RN - Adult Surgical (Suburban Hospital) listed under Category: Nursing New Grad RN.",
+        "retrieved_at": "2026-12-02T16:42:01.420Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105013/new-grad-rn-adult-surgical-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+        "excerpt": "The New Grad Registered Nurse / RN I is responsible for independently planning, coordinating, and directing... New Grad Residency Program Start Date: March 8, 2027.",
+        "retrieved_at": "2026-12-02T16:42:01.420Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]

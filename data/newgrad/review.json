@@ -19287,5 +19287,312 @@
       ]
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-02-daily_001",
+    "run_id": "2026-12-02-daily",
+    "created_at": "2026-12-02T20:32:41.511Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "683344",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Verified active on Johns Hopkins Nursing New Grad RN portal (Requisition # 683344)."
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg Ortho to ICU",
+        "unit": "Med/Surg Ortho to ICU Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "ICU"
+        ],
+        "program_start": {
+          "kind": "text",
+          "value": "February/March 2027"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "RN - Registered Nurse Upon Hire (Required); ADN considered with BSN matriculation.",
+        "license_required_by": "start",
+        "experience_requirement": "Prior work experience not required.",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Requisition #: 683344. New Grad RN - Bridge Program Med/Surg Ortho to ICU listed under Category: Nursing New Grad RN.",
+          "retrieved_at": "2026-12-02T16:42:01.436Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Category: Nursing New Grad RN. New Grad Residency Program Start Dates: February 8th & March 8th (Bridge Program Med/Surg Ortho to ICU).",
+          "retrieved_at": "2026-12-02T16:42:01.436Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-02-daily_002",
+    "run_id": "2026-12-02-daily",
+    "created_at": "2026-12-02T20:32:41.511Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684050",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Verified active on Johns Hopkins Nursing New Grad RN portal (Requisition # 684050)."
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg Oncology to ED",
+        "unit": "Med/Surg Oncology to ED Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Oncology",
+          "Emergency Department"
+        ],
+        "program_start": {
+          "kind": "text",
+          "value": "February/March 2027"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "RN - Registered Nurse Upon Hire (Required); ADN considered with BSN matriculation.",
+        "license_required_by": "start",
+        "experience_requirement": "Prior work experience not required.",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Requisition #: 684050. New Grad RN - Bridge Program Med/Surg Oncology to ED listed under Category: Nursing New Grad RN.",
+          "retrieved_at": "2026-12-02T16:42:01.430Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Category: Nursing New Grad RN. New Grad Residency Program Start Dates: February 8th & March 8th (Bridge Program Med/Surg Oncology to ED).",
+          "retrieved_at": "2026-12-02T16:42:01.430Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-02-daily_003",
+    "run_id": "2026-12-02-daily",
+    "created_at": "2026-12-02T20:32:41.511Z",
+    "state": "PENDING",
+    "reason": "Eligibility assessed UNCERTAIN; explicit new-grad evidence required for auto-publish.",
+    "finding": {
+      "employer": {
+        "name": "Duke University Health System",
+        "hospital_id": "hosp_duke"
+      },
+      "identifiers": {
+        "program": "Duke Health Nurse Residency Program",
+        "requisition_id": "274827",
+        "ats_provider": "phenom",
+        "ats_tenant": "dukehealth"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Title says Registered Nurse New Graduate, but Experience section states 'Twelve months of appropriate clinical experience is required.'"
+      },
+      "facts": {
+        "position_title": "Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology",
+        "locations": [
+          {
+            "city": "Durham",
+            "state": "NC"
+          }
+        ],
+        "specialties": [
+          "Oncology",
+          "Med-Surg"
+        ],
+        "experience_requirement": "Twelve months of appropriate clinical experience is required (contradicts New Graduate title).",
+        "source_url": "https://careers.dukehealth.org/us/en/job/274827/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc",
+        "application_url": "https://careers.dukehealth.org/us/en/job/274827/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc"
+      },
+      "evidence": [
+        {
+          "source_url": "https://careers.dukehealth.org/us/en/job/274827/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc",
+          "excerpt": "Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology (req 274827) active on careers.dukehealth.org.",
+          "retrieved_at": "2026-12-02T19:56:19.580Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://careers.dukehealth.org/us/en/job/274827/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc",
+          "excerpt": "Experience: Twelve months of appropriate clinical experience is required.",
+          "retrieved_at": "2026-12-02T19:56:19.580Z",
+          "claim": "experience"
+        }
+      ],
+      "uncertainties": [
+        "Contradictory eligibility on Duke req 274827: title says 'Registered Nurse New Graduate' while Experience section states 'Twelve months of appropriate clinical experience is required.'"
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-02-daily_004",
+    "run_id": "2026-12-02-daily",
+    "created_at": "2026-12-02T20:32:41.511Z",
+    "state": "PENDING",
+    "reason": "Eligibility assessed UNCERTAIN; explicit new-grad evidence required for auto-publish.",
+    "finding": {
+      "employer": {
+        "name": "Duke University Health System",
+        "hospital_id": "hosp_duke"
+      },
+      "identifiers": {
+        "program": "Duke Health Nurse Residency Program",
+        "requisition_id": "273277",
+        "ats_provider": "phenom",
+        "ats_tenant": "dukehealth"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Title says Registered Nurse New Graduate, but Experience section states 'Twelve months of appropriate clinical experience is required.'"
+      },
+      "facts": {
+        "position_title": "Registered Nurse New Graduate - Inpatient Oncology Overflow",
+        "locations": [
+          {
+            "city": "Durham",
+            "state": "NC"
+          }
+        ],
+        "specialties": [
+          "Oncology"
+        ],
+        "experience_requirement": "Twelve months of appropriate clinical experience is required (contradicts New Graduate title).",
+        "source_url": "https://careers.dukehealth.org/us/en/job/273277/registered-nurse-new-graduate-inpatient-oncology-overflow-durham-nc",
+        "application_url": "https://careers.dukehealth.org/us/en/job/273277/registered-nurse-new-graduate-inpatient-oncology-overflow-durham-nc"
+      },
+      "evidence": [
+        {
+          "source_url": "https://careers.dukehealth.org/us/en/job/273277/registered-nurse-new-graduate-inpatient-oncology-overflow-durham-nc",
+          "excerpt": "Registered Nurse New Graduate - Inpatient Oncology Overflow (req 273277) active on careers.dukehealth.org.",
+          "retrieved_at": "2026-12-02T19:56:19.580Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://careers.dukehealth.org/us/en/job/273277/registered-nurse-new-graduate-inpatient-oncology-overflow-durham-nc",
+          "excerpt": "Experience: Twelve months of appropriate clinical experience is required.",
+          "retrieved_at": "2026-12-02T19:56:19.580Z",
+          "claim": "experience"
+        }
+      ],
+      "uncertainties": [
+        "Contradictory eligibility on Duke req 273277: title says 'Registered Nurse New Graduate' while Experience section states 'Twelve months of appropriate clinical experience is required.'"
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-02-daily_005",
+    "run_id": "2026-12-02-daily",
+    "created_at": "2026-12-02T20:32:41.511Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Emory Healthcare; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Emory Healthcare",
+        "hospital_id": "hosp_emory"
+      },
+      "identifiers": {
+        "program": "Emory Healthcare New Graduate RN Residency Program",
+        "cohort": "Summer 2027",
+        "requisition_id": "199464",
+        "ats_provider": "icims",
+        "ats_tenant": "emory"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Candidate source: Emory iCIMS Summer 2027 New Graduate RN Residency Program - Women's Services (Dec 1, 2026 - Jan 15, 2027)."
+      },
+      "facts": {
+        "position_title": "RN Nurse Residency Program, Summer 2027 - Women's Services",
+        "locations": [
+          {
+            "city": "Atlanta",
+            "state": "GA"
+          }
+        ],
+        "specialties": [
+          "L&D",
+          "Mother Baby"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-01"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-15"
+        },
+        "source_url": "https://nursing-emory.icims.com/jobs/199464/rn-nurse-residency-program%2c-summer-2027---women%27s-services/job?hub=14",
+        "application_url": "https://nursing-emory.icims.com/jobs/199464/rn-nurse-residency-program%2c-summer-2027---women%27s-services/job?hub=14"
+      },
+      "evidence": [
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199464/rn-nurse-residency-program%2c-summer-2027---women%27s-services/job?hub=14",
+          "excerpt": "Applications will be accepted for the RN New Grad Residency Program from December 1st, 2026 to January 15th, 2027.",
+          "retrieved_at": "2026-12-02T16:42:02.621Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://nursing-emory.icims.com/jobs/199464/rn-nurse-residency-program%2c-summer-2027---women%27s-services/job?hub=14",
+          "excerpt": "Summer 2027 New Graduate RN Residency Program. Attention all May 2027 Graduates!",
+          "retrieved_at": "2026-12-02T16:42:02.621Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]

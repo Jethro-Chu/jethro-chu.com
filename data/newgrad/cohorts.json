@@ -853,5 +853,23 @@
       "kind": "date",
       "value": "2027-06-28"
     }
+  },
+  {
+    "id": "cohort_799497e928",
+    "program_id": "prog_31931a78d6",
+    "label": "June 2027 Cohort",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-06-01"
+    }
+  },
+  {
+    "id": "cohort_a82bbad3a5",
+    "program_id": "prog_3ffafd825b",
+    "label": "Spring 2027",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-02-22"
+    }
   }
 ]

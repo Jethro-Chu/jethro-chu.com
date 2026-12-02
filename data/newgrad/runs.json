@@ -11669,5 +11669,174 @@
         "error": "HTTP 410: the job you are trying to apply for has been filled"
       }
     ]
+  },
+  {
+    "run_id": "2026-12-02-daily",
+    "research_started_at": "2026-12-02T16:20:00.000Z",
+    "research_completed_at": "2026-12-02T19:56:19.580Z",
+    "ingested_at": "2026-12-02T20:32:41.511Z",
+    "sources_checked": 166,
+    "sources_ok": 149,
+    "findings_received": 61,
+    "published": 15,
+    "updated": 5,
+    "closed": 4,
+    "pending_review": 5,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.huntingtonhealth.org/education/residency-programs/nursing-residency/",
+        "attempted_at": "2026-12-02T16:23:28.545Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 on static residency page (Workday CXS verified ok)."
+      },
+      {
+        "source_id": "src_banner",
+        "url": "https://www.bannerhealth.com/careers",
+        "attempted_at": "2026-12-02T16:23:46.706Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "fetch failed"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.hhcareers.com/",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "needs_reverification",
+        "coverage_complete": false,
+        "error": "JS-rendered job search shell; Workday CXS HuntingtonHospitalCareers verified ok."
+      },
+      {
+        "source_id": "src_2421912fbd",
+        "url": "https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR145214EXTERNALENUS/staff-nurse-i-new-grad-emergency-services",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 (requisition closed/removed)"
+      },
+      {
+        "source_id": "src_9c7c9694a2",
+        "url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2273786%22,siteNumber=CX_1",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Oracle Cloud ById returned count: 0 (requisition removed)."
+      },
+      {
+        "source_id": "src_05a9c45605",
+        "url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276074%22,siteNumber=CX_1",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Oracle Cloud ById returned count: 0."
+      },
+      {
+        "source_id": "src_80902dac8e",
+        "url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": "2026-12-02T19:56:19.580Z",
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "Oracle Cloud ById returned count: 0."
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "Cloudflare HTTP 403; built-in browser unavailable in headless session"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "Cloudflare HTTP 403; built-in browser unavailable in headless session"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/jobs/nursing/residency",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "Cloudflare HTTP 403"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://scvmc.scvh.org/careers/nursing/nurse-current-openings",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://www.governmentjobs.com/careers/santaclara/jobs?keywords=Nurse",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "needs_reverification",
+        "coverage_complete": false,
+        "error": "NEOGOV JS-rendered job list; static fetch returned error page"
+      },
+      {
+        "source_id": "src_regional_sj",
+        "url": "https://rmc.scvh.org/careers/nursing",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 on static residency page (cityofhopejobs.org verified ok)"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-12-02T19:56:19.580Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 on static careers page (UltiPro ATS verified ok)"
+      }
+    ]
   }
 ]
