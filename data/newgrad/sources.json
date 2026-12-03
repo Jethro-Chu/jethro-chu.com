@@ -1041,5 +1041,17 @@
     "status": "active",
     "shared_board": "adventist",
     "notes": null
+  },
+  {
+    "id": "src_bedda1ac6b",
+    "hospital_id": "hosp_adv_sierravista",
+    "label": "Adventist Health Sierra Vista careers",
+    "urls": [
+      "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+      "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/"
+    ],
+    "status": "active",
+    "shared_board": "adventist",
+    "notes": null
   }
 ]

@@ -19594,5 +19594,311 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-03-daily_001",
+    "run_id": "2026-12-03-daily",
+    "created_at": "2026-12-03T20:05:55.059Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Boston Medical Center",
+        "hospital_id": "hosp_bmc"
+      },
+      "identifiers": {
+        "program": "New Graduate RN Residency Program",
+        "requisition_id": "52192",
+        "ats_provider": "workday",
+        "ats_tenant": "bmc",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights)",
+        "unit": "5W Teaching & Innovation Unit",
+        "locations": [
+          {
+            "city": "Boston",
+            "state": "MA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-11-25T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Registration and current RN licensure in the state of MA in good standing preferred prior to start date.",
+        "license_required_by": "start",
+        "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+        "application_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192"
+      },
+      "evidence": [
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "Req 52192 (New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights), startDate 2026-11-25) active on BMC Workday CXS.",
+          "retrieved_at": "2026-12-03T19:58:55.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "New graduate nurses in all other BMC practice areas are expected to remain in their roles for a minimum of 1 year from the completion of their orientation.",
+          "retrieved_at": "2026-12-03T19:58:55.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-03-daily_002",
+    "run_id": "2026-12-03-daily",
+    "created_at": "2026-12-03T20:05:55.059Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684719",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Cardiovascular Progressive Care Unit",
+        "unit": "Cardiovascular Progressive Care Unit",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Cardiology",
+          "Telemetry",
+          "Critical Care"
+        ],
+        "bsn_required": false,
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition # 684719 (New Grad RN - Cardiovascular Progressive Care Unit) active HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-03.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "No RN work experience required! Training will be provided - All New Grad RNs are automatically enrolled in our Nurse Residency Program.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-03-daily_003",
+    "run_id": "2026-12-03-daily",
+    "created_at": "2026-12-03T20:05:55.059Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "682699",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - General Surgery - Marburg 2",
+        "unit": "General Surgery - Marburg 2",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "bsn_required": false,
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition # 682699 (New Grad RN - General Surgery - Marburg 2) active HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-03.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Category: Nursing New Grad RN — New Grad RN - General Surgery - Marburg 2 at Johns Hopkins Hospital.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-03-daily_004",
+    "run_id": "2026-12-03-daily",
+    "created_at": "2026-12-03T20:05:55.059Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "679045",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Med/Surg Tele",
+        "unit": "Med/Surg Cardiac Telemetry (Suburban Hospital)",
+        "locations": [
+          {
+            "city": "Bethesda",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "Telemetry"
+        ],
+        "bsn_required": false,
+        "license_required_by": "hire",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104589/new-grad-rn-med-surg-tele-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104589/new-grad-rn-med-surg-tele-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104589/new-grad-rn-med-surg-tele-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+          "excerpt": "Requisition # 679045 (New Grad RN - Med/Surg Tele) active HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-03.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104589/new-grad-rn-med-surg-tele-nursing-new-grad-rn-us-md-bethesda-suburban-hospital/",
+          "excerpt": "The New Grad Registered Nurse / RN I is responsible for independently planning, coordinating, and directing... Prior work experience not required.",
+          "retrieved_at": "2026-12-03T19:59:20.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-03-daily_005",
+    "run_id": "2026-12-03-daily",
+    "created_at": "2026-12-03T20:05:55.059Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027",
+        "opportunity_id": "opp_b4a5537b8b"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Verbatim HR text states 'newly and soon to be graduated RNs with an ASN, BSN or MSN degree' and 'less than six months of RN employment experience'."
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP) - Spring 2027 Cohort",
+        "locations": [
+          {
+            "city": "San Francisco",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "Applicants must also have an active CA RN license four weeks prior to the start of the program.",
+        "license_required_by": "start",
+        "experience_requirement": "Must have less than six months of RN employment experience at the time of the program start date.",
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_url": "https://www.ucsfhealth.org/careers"
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-12-03T19:52:30.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree. Candidates selected for the NNRTP will be classified as a Clinical Nurse 1 and must have less than six months of RN employment experience at the time of the program start date.",
+          "retrieved_at": "2026-12-03T19:52:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]
