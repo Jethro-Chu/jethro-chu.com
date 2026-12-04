@@ -19900,5 +19900,66 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-04-daily_001",
+    "run_id": "2026-12-04-daily",
+    "created_at": "2026-12-04T13:11:48.921Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "hosp_bidmc",
+        "hospital_id": "hosp_bidmc"
+      },
+      "identifiers": {
+        "program": "Transition to Practice: Nurse Residency Program",
+        "requisition_id": "JR108338",
+        "ats_provider": "workday",
+        "ats_tenant": "bilh",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Nurse Resident- Farr 10- Medicine Telemetry- 36hr Rotating",
+        "unit": "Farr 10 - Medicine Telemetry",
+        "locations": [
+          {
+            "city": "Boston",
+            "state": "MA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "Telemetry"
+        ],
+        "source_posted_at": "2026-12-03T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "License Registered Nurse required and American Heart Association Basic Life Support Certificate required.",
+        "experience_requirement": "0-1 years related work experience required. Entry-level nursing position for new graduate nurses.",
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Farr-10--Medicine-Telemetry--36hr-Rotating_JR108338",
+        "application_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Farr-10--Medicine-Telemetry--36hr-Rotating_JR108338"
+      },
+      "evidence": [
+        {
+          "source_url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Farr-10--Medicine-Telemetry--36hr-Rotating_JR108338",
+          "excerpt": "Requisition JR108338 active on BILH Workday CXS (canApply=True, startDate=2026-12-03) for Beth Israel Deaconess Medical Center.",
+          "retrieved_at": "2026-12-04T13:04:30.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Farr-10--Medicine-Telemetry--36hr-Rotating_JR108338",
+          "excerpt": "This is an entry-level nursing position for new graduate nurses. As a Nurse Resident, you will automatically enroll in our Transition to Practice: Nurse Residency Program.",
+          "retrieved_at": "2026-12-04T13:04:30.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]

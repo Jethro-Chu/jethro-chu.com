@@ -24109,5 +24109,669 @@
         "claim": "eligibility"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0001",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Official Duke Health posting page for req 274634 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0002",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Official Duke Health posting page for req 274634 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0003",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Official Duke Health posting page for req 276002 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0004",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Official Duke Health posting page for req 276002 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0005",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_6d885cd02e",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274449/registered-nurse-may-2027-grad-picu",
+        "excerpt": "Official Duke Health posting page for req 274449 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0006",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_6d885cd02e",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274449/registered-nurse-may-2027-grad-picu",
+        "excerpt": "Official Duke Health posting page for req 274449 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0007",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_f1d4bf2da3",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/272956/registered-nurse-december-2026-grad-peds-cardiac-stepdown",
+        "excerpt": "Official Duke Health posting page for req 272956 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0008",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_f1d4bf2da3",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/272956/registered-nurse-december-2026-grad-peds-cardiac-stepdown",
+        "excerpt": "Official Duke Health posting page for req 272956 states: \"We're sorry... the job you are trying to apply for has been filled.\"",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0009",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b90ce57ca2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "EXPECTED"
+      }
+    ],
+    "reason": "Updated from run evidence (EXPECTED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Duke Health New Graduate Nurse Programs page states 'Duke Health is always hiring... Explore our open opportunities anytime', while all 6 inspected New Grad RN requisitions (274634, 276002, 274449, 272956, 274827, 273277) currently show filled.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0010",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_3c562230cf",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting job/105027 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0011",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_3c562230cf",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting job/105027 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0012",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting job/105057 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0013",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting job/105057 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0014",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_fec9493a4d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105018/new-grad-rn-icu-nursing-new-grad-rn-us-dc-washington-sibley-memorial-hospital/",
+        "excerpt": "Official Johns Hopkins posting job/105018 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0015",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fec9493a4d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-04T13:11:48.921Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105018/new-grad-rn-icu-nursing-new-grad-rn-us-dc-washington-sibley-memorial-hospital/",
+        "excerpt": "Official Johns Hopkins posting job/105018 returned HTTP 410 Gone and is absent from the complete 11-job Nursing New Grad RN board enumeration on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN category listing confirms new grad RN eligibility for active postings.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0016",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_eeb933a8b9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Johns Hopkins job/103755 (Requisition #676301) is live (HTTP 200) and listed in the Nursing New Grad RN directory on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "All New Graduate RNs will be automatically enrolled in our yearlong accredited Nurse Residency Program. Qualifications: No RN work experience needed!",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0017",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_eeb933a8b9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Johns Hopkins job/103755 (Requisition #676301) is live (HTTP 200) and listed in the Nursing New Grad RN directory on 2026-12-04.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "All New Graduate RNs will be automatically enrolled in our yearlong accredited Nurse Residency Program. Qualifications: No RN work experience needed!",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0018",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "NEW",
+    "opportunity_id": "opp_ad1fb6abbb",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Residency--Farr-9--Medicine-Telemetry--36hr-Rotating_JR107354",
+        "excerpt": "Requisition JR107354 active on BILH Workday CXS (canApply=True, startDate=2026-12-03) for Beth Israel Deaconess Medical Center.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Residency--Farr-9--Medicine-Telemetry--36hr-Rotating_JR107354",
+        "excerpt": "This is an entry-level nursing position for new graduate nurses. As a Nurse Resident, you will be automatically enrolled in our Transition to Practice: Nurse Residency Program.",
+        "retrieved_at": "2026-12-04T13:04:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0019",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "NEW",
+    "opportunity_id": "opp_cd11117fc0",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Requisition #684780 live on Johns Hopkins Nursing New Grad RN board on 2026-12-04. *Nurse Residency Cohort start dates: February 8th and March 8th.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Nursing New Grad RN Job: New Grad RN - Labor and Delivery. Qualifications: Associate's Degree in nursing (ADN) (Required), BSN (Preferred). Prior work experience not required.",
+        "retrieved_at": "2026-12-04T13:05:43.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0020",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "NEW",
+    "opportunity_id": "opp_86b4d4e242",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.mountsinai.org/api/jobs?keywords=New%20Grad&limit=50",
+        "excerpt": "Requisition 3044032 (posted 2026-12-01) active on Mount Sinai Careers & Oracle Cloud CX: 2027 Emergency Department New Grad RN Fellowship, Available to start March 2027.",
+        "retrieved_at": "2026-12-04T13:07:45.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.mountsinai.org/api/jobs?keywords=New%20Grad&limit=50",
+        "excerpt": "2027 Emergency Department New Grad RN Fellowship: This residency program is designed to enhance the clinical competency and professional development of graduate nurses from novice to clinical competency.",
+        "retrieved_at": "2026-12-04T13:07:45.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-04-daily_0021",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_bc9f9dd408",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-04-daily_0022",
+    "run_id": "2026-12-04-daily",
+    "at": "2026-12-04T13:11:48.921Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_d2d5ed5c2a",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]
