@@ -898,5 +898,23 @@
       "kind": "text",
       "value": "March 2027"
     }
+  },
+  {
+    "id": "cohort_a2c3032439",
+    "program_id": "prog_27442603e6",
+    "label": "February 2027",
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    }
+  },
+  {
+    "id": "cohort_0b9cbbecb6",
+    "program_id": "prog_6c740ec324",
+    "label": "February 2027",
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    }
   }
 ]

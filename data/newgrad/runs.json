@@ -12176,5 +12176,228 @@
         "error": "HTTP 403 Forbidden (Workday CXS S22 permission denied)"
       }
     ]
+  },
+  {
+    "run_id": "2026-12-05-daily",
+    "research_started_at": "2026-12-05T14:04:57.000Z",
+    "research_completed_at": "2026-12-05T19:38:16.428Z",
+    "ingested_at": "2026-12-05T19:38:17.073Z",
+    "sources_checked": 188,
+    "sources_ok": 165,
+    "findings_received": 68,
+    "published": 5,
+    "updated": 5,
+    "closed": 5,
+    "pending_review": 1,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/jobs/nursing/residency",
+        "attempted_at": "2026-12-05T15:20:25.833Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-12-05T15:20:26.149Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
+        "attempted_at": "2026-12-05T15:20:26.420Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.huntingtonhealth.org/education/residency-programs/nursing-residency/",
+        "attempted_at": "2026-12-05T15:20:26.493Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-12-05T15:20:26.637Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-12-05T15:20:26.655Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_providence",
+        "url": "https://providence.jobs/rn-residency-faq/",
+        "attempted_at": "2026-12-05T15:20:26.995Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Timeout"
+      },
+      {
+        "source_id": "src_adventist",
+        "url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "attempted_at": "2026-12-05T15:20:27.178Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Timeout"
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "attempted_at": "2026-12-05T15:20:27.367Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Timeout"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-12-05T15:25:17.284Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_chop",
+        "url": "https://careers.chop.edu/us/en/job/1029653/Nurse-Resident-Includes-Philadelphia-Float",
+        "attempted_at": "2026-12-05T15:25:17.388Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 Gone (requisition removed after Dec 4, 2026 deadline)"
+      },
+      {
+        "source_id": "src_chop",
+        "url": "https://careers.chop.edu/us/en/job/1029657/Dual-Campus-Float-Nurse-Resident",
+        "attempted_at": "2026-12-05T15:25:17.413Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 Gone (requisition removed after Dec 4, 2026 deadline)"
+      },
+      {
+        "source_id": "src_banner",
+        "url": "https://www.bannerhealth.com/careers",
+        "attempted_at": "2026-12-05T15:25:18.645Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "fetch failed"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260",
+        "attempted_at": "2026-12-05T15:25:19.056Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://scvmc.scvh.org/careers/nursing/nurse-current-openings",
+        "attempted_at": "2026-12-05T15:25:19.112Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://www.governmentjobs.com/careers/santaclara",
+        "attempted_at": "2026-12-05T15:25:19.137Z",
+        "retrieved_at": null,
+        "outcome": "needs_reverification",
+        "coverage_complete": false,
+        "error": "NEOGOV JS-rendered job list; built-in browser unavailable in headless session"
+      },
+      {
+        "source_id": "src_regional_sj",
+        "url": "https://rmc.scvh.org/careers/nursing",
+        "attempted_at": "2026-12-05T15:25:19.202Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-12-05T15:25:19.370Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_enloe",
+        "url": "https://www.enloe.org/careers/",
+        "attempted_at": "2026-12-05T15:25:19.560Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden"
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/New-Graduate-Nurse-Residency---Cardiology--Klarman-9_JR108247",
+        "attempted_at": "2026-12-05T15:25:20.226Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 Forbidden (Workday CXS S22 permission denied)"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/105060/new-grad-rn-operating-room-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "attempted_at": "2026-12-05T17:14:04.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 Gone (This job is no longer available)"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "attempted_at": "2026-12-05T17:14:04.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 Gone (This job is no longer available)"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://health.ucdavis.edu/careers/",
+        "attempted_at": "2026-12-05T18:02:20.000Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 404 Not Found"
+      }
+    ]
   }
 ]

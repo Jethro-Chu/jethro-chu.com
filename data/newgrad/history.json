@@ -24773,5 +24773,484 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-05-daily_0001",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_473d98f794",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Applications will be open from Nov. 30 through Dec. 4, 2026 for students graduating in December 2026 or earlier. Workday CHOPExternalCareers confirmed 0 Nurse Resident postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0002",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_473d98f794",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Applications will be open from Nov. 30 through Dec. 4, 2026 for students graduating in December 2026 or earlier. Workday CHOPExternalCareers confirmed 0 Nurse Resident postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0003",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_079a9231d6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029653/Nurse-Resident-Includes-Philadelphia-Float returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0004",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_079a9231d6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029653/Nurse-Resident-Includes-Philadelphia-Float returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0005",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_4f16e8d5d1",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029657/Dual-Campus-Float-Nurse-Resident returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0006",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_4f16e8d5d1",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029657/Dual-Campus-Float-Nurse-Resident returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0007",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_fe6fbe94aa",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105060/new-grad-rn-operating-room-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0008",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe6fbe94aa",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105060/new-grad-rn-operating-room-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0009",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_cd11117fc0",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0010",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_cd11117fc0",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-05T19:38:17.073Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0011",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "NEW",
+    "opportunity_id": "opp_2845be88ed",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "New Graduate Residency Program Information: Next program start date is February 22, 2027. Workday CXS verified JR100841 (Posting Date: 12/04/2026, Internal Closing Date: 12/10/2026) live on 2026-12-05.",
+        "retrieved_at": "2026-12-05T17:49:34.081Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T17:49:34.081Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0012",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "NEW",
+    "opportunity_id": "opp_5b5f7bfb5c",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76681 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T19:25:24+00:00, ExternalPostedEndDate 2026-12-11T19:25:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0013",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "NEW",
+    "opportunity_id": "opp_406d4211ed",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76680 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T17:56:48+00:00, ExternalPostedEndDate 2026-12-11T17:56:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0014",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "NEW",
+    "opportunity_id": "opp_79d9672e6a",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76679 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T14:13:59+00:00, ExternalPostedEndDate 2026-12-11T14:13:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-05-daily_0015",
+    "run_id": "2026-12-05-daily",
+    "at": "2026-12-05T19:38:17.073Z",
+    "type": "NEW",
+    "opportunity_id": "opp_8cfdc7fc5c",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76687 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T14:10:14+00:00, ExternalPostedEndDate 2026-12-11T14:10:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ]
   }
 ]

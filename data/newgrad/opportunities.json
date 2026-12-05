@@ -698,9 +698,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-18T23:38:07.076Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": "2026-11-24T13:15:17.100Z",
     "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
@@ -1130,11 +1130,23 @@
         "excerpt": "UCLA Health Nurse Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.uclahealthcareers.org/nursing-new-graduates/",
+        "excerpt": "The application window for the Spring 2027 Nurse Residency & OR Training Programs has now closed. Recruitment for Fall 2027 cohort begins March 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.uclahealthcareers.org/nursing-new-graduates/",
+        "excerpt": "UCLA Health Nurse Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-18T23:38:07.076Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_5254939ba4",
@@ -1467,9 +1479,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T00:01:48.014Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": "2026-11-24T13:15:17.100Z",
     "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
@@ -2077,7 +2089,7 @@
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T00:01:48.014Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_73bcc0ea08",
@@ -4810,9 +4822,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T00:12:25.308Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -5194,11 +5206,23 @@
         "excerpt": "Keck Medicine of USC RN Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/careers/",
+        "excerpt": "USC Workday CXS ExternalUSCCareers verified 0 open RN residency postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/careers/",
+        "excerpt": "Keck Medicine of USC RN Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T00:12:25.308Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_2a200928c1",
@@ -5242,9 +5266,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T00:12:25.308Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -5644,11 +5668,23 @@
         "excerpt": "Kaiser Permanente Nurse Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Northern California Cohort 1 Application Dates: January 3 - 5, 2027 (Applications close at 8:59 PM PT).",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+        "excerpt": "Kaiser Permanente Nurse Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T00:12:25.308Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_62a8c76769",
@@ -6608,9 +6644,9 @@
     "dedup_key": "workday|osu|r153527",
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T04:51:39.787Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -7218,7 +7254,7 @@
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T04:51:39.787Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_6d53fceca4",
@@ -8351,9 +8387,9 @@
     "dedup_key": "icims||mshs-ngrp-2026",
     "source_external_id": "MSHS-NGRP-2026",
     "first_discovered_at": "2026-09-19T05:55:07.276Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -8609,11 +8645,23 @@
         "excerpt": "We offer comprehensive New Graduate Fellowships, designed to accelerate your career journey for new graduates.",
         "retrieved_at": "2026-12-04T13:07:45.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.mountsinai.org/special-programs",
+        "excerpt": "Mount Sinai 2027 Emergency Department New Grad RN Fellowship (req 3044032) active on careers.mountsinai.org on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.mountsinai.org/special-programs",
+        "excerpt": "We offer comprehensive New Graduate Fellowships, designed to accelerate your career journey for new graduates.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T05:55:07.276Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_bc9f9dd408",
@@ -8651,7 +8699,7 @@
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T05:58:14.206Z",
     "last_seen_at": "2026-12-01T20:23:08.221Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
     "last_verified_at": "2026-12-01T20:23:08.221Z",
     "closed_at": null,
     "closure_reason": null,
@@ -9168,9 +9216,9 @@
     "dedup_key": "successfactors||cn1-duhs-2026",
     "source_external_id": "CN1-DUHS-2026",
     "first_discovered_at": "2026-09-19T06:07:18.159Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -9714,11 +9762,23 @@
         "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Duke Health New Graduate Nurse Programs page states 'Duke Health is always hiring... Explore our open opportunities anytime', while all 6 inspected New Grad RN requisitions (274634, 276002, 274449, 272956, 274827, 273277) currently show filled.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T06:07:18.159Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_717a814cb5",
@@ -9767,9 +9827,9 @@
     "dedup_key": "workday|vumc|r-62350",
     "source_external_id": "R-62350",
     "first_discovered_at": "2026-09-19T12:21:38.157Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -10355,11 +10415,23 @@
         "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/",
+        "excerpt": "Winter 2027: Application open for remaining needs (Workday R-62350-2 canApply=True on 2026-12-05). Start dates: Feb. 22 and March 1, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/application-requirements-track-options",
+        "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-19T12:21:38.157Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_473d98f794",
@@ -10397,7 +10469,7 @@
       "value": "2027-03-01"
     },
     "source_posted_at": null,
-    "application_status": "OPEN",
+    "application_status": "CLOSED",
     "verification_health": "VERIFIED",
     "eligibility": "ELIGIBLE",
     "bsn_required": false,
@@ -10409,11 +10481,11 @@
     "dedup_key": "workday|chop|1028236",
     "source_external_id": null,
     "first_discovered_at": "2026-09-19T17:01:32.388Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
-    "closed_at": null,
-    "closure_reason": null,
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": "2026-12-05T19:38:17.073Z",
+    "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
     "evidence": [
       {
@@ -10985,6 +11057,18 @@
         "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Applications will be open from Nov. 30 through Dec. 4, 2026 for students graduating in December 2026 or earlier. Workday CHOPExternalCareers confirmed 0 Nurse Resident postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {
@@ -11008,7 +11092,7 @@
       }
     },
     "created_at": "2026-09-19T17:01:32.388Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_04a44aa517",
@@ -11442,9 +11526,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-20T19:01:35.368Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -11970,11 +12054,23 @@
         "excerpt": "PIH Health New Graduate RN Residency Program.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.pihhealth.org/us/en/search-results?keywords=New%20Grad",
+        "excerpt": "PIH Health careers search verified 0 open New Grad RN residency postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.pihhealth.org/",
+        "excerpt": "PIH Health New Graduate RN Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-20T19:01:35.368Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_e3cdecc646",
@@ -12800,9 +12896,9 @@
     "dedup_key": "workday|bmc|51757",
     "source_external_id": null,
     "first_discovered_at": "2026-09-21T03:36:38.835Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -13274,11 +13370,23 @@
         "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "Requisition 51757 verified active (canApply=True) on Boston Medical Center Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-21T03:36:38.835Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_4dbe7c89e1",
@@ -13314,9 +13422,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-21T03:36:38.835Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -13788,11 +13896,23 @@
         "excerpt": "Nora McDonough Nurse Residency Program for newly licensed registered nurses at Brigham and Women's Hospital.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.massgeneralbrigham.org/en/about/careers",
+        "excerpt": "MGB Workday CXS verified 0 open Brigham and Women's Hospital New Grad RN residency postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.brighamandwomens.org/nursing-and-patient-care-services/nursing-careers",
+        "excerpt": "Nora McDonough Nurse Residency Program for newly licensed registered nurses at Brigham and Women's Hospital.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-21T03:36:38.835Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_34dee97be9",
@@ -13837,9 +13957,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-09-21T12:32:20.546Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -14407,11 +14527,23 @@
         "excerpt": "The Nurse Residency Program is open to new graduate BSN nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.utsouthwestern.edu/nursing-residency/",
+        "excerpt": "Nurse Residency Program Cohort starts: July 12, 2027; Application dates: Jan. 25 - Feb. 5, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.utsouthwestern.edu/nursing-residency/",
+        "excerpt": "The Nurse Residency Program is open to new graduate BSN nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-09-21T12:32:20.546Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_5775823a98",
@@ -20898,9 +21030,9 @@
     "dedup_key": "workday|osu|r153524",
     "source_external_id": "R153524",
     "first_discovered_at": "2026-10-18T12:15:31.322Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -21288,11 +21420,23 @@
         "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Requisition R153524 verified active (canApply=True) on OSU Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-18T12:15:31.322Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_0dfd7b3e34",
@@ -21329,9 +21473,9 @@
     "dedup_key": "workday|osu|r153540",
     "source_external_id": "R153540",
     "first_discovered_at": "2026-10-18T12:15:31.322Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -21701,11 +21845,23 @@
         "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Requisition R153540 verified active (canApply=True) on OSU Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-18T12:15:31.322Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_f1ac939d80",
@@ -21743,9 +21899,9 @@
     "dedup_key": "workday|osu|r153518",
     "source_external_id": "R153518",
     "first_discovered_at": "2026-10-24T12:18:39.243Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -22085,11 +22241,23 @@
         "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Requisition R153518 verified active (canApply=True) on OSU Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-24T12:18:39.243Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_de06f36726",
@@ -22127,9 +22295,9 @@
     "dedup_key": "workday|osu|r153520",
     "source_external_id": "R153520",
     "first_discovered_at": "2026-10-24T12:18:39.243Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -22469,11 +22637,23 @@
         "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Requisition R153520 verified active (canApply=True) on OSU Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://wexnermedical.osu.edu/careers/current-openings/nursing",
+        "excerpt": "Buckeye Nurse Residency Program for new graduate registered nurses at The Ohio State University Wexner Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-24T12:18:39.243Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_cc016fcbd1",
@@ -23165,9 +23345,9 @@
     "dedup_key": "jhmi|hopkins|672498",
     "source_external_id": "672498",
     "first_discovered_at": "2026-10-24T12:18:39.243Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -23447,11 +23627,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/100396/new-grad-rn-inpatient-psych-psych-ed-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Johns Hopkins job/100396 verified live (HTTP 200) in Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-24T12:18:39.243Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_962eb87d2e",
@@ -24278,9 +24470,9 @@
     "dedup_key": "talemetry|hopkins|103755",
     "source_external_id": "103755",
     "first_discovered_at": "2026-10-28T01:45:36.274Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -24554,11 +24746,23 @@
         "excerpt": "All New Graduate RNs will be automatically enrolled in our yearlong accredited Nurse Residency Program. Qualifications: No RN work experience needed!",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Johns Hopkins job/103755 (Requisition #676301) is live (HTTP 200) and listed in the Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "All New Graduate RNs will be automatically enrolled in our yearlong accredited Nurse Residency Program. Qualifications: No RN work experience needed!",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-10-28T01:45:36.274Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_89297a92f7",
@@ -26330,9 +26534,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-24T06:53:43.323Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -26444,11 +26648,23 @@
         "excerpt": "New Grad RN Residency Program for new graduate nurses at Lucile Packard Children's Hospital Stanford.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.stanfordchildrens.org/rn-residency-program",
+        "excerpt": "Stanford Medicine Children's Health Fall 2027 Cohort verified on careers.stanfordchildrens.org (March 10-17, 2027 window; Aug 16, 2027 start).",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.stanfordchildrens.org/rn-residency-program",
+        "excerpt": "New Grad RN Residency Program for new graduate nurses at Lucile Packard Children's Hospital Stanford.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-24T06:53:43.323Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_01d5c2d264",
@@ -26488,9 +26704,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-24T06:53:43.323Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -26602,11 +26818,23 @@
         "excerpt": "San Francisco VA Post-Baccalaureate Registered Nurse Residency (PB-RNR) for new graduate BSN/MSN nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.va.gov/san-francisco-health-care/work-with-us/internships-and-fellowships/post-baccalaureate-registered-nurse-residency-program-pb-rnr/",
+        "excerpt": "Next application period: May/June 2027; Tentative program start date: October 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.va.gov/san-francisco-health-care/work-with-us/internships-and-fellowships/post-baccalaureate-registered-nurse-residency-program-pb-rnr/",
+        "excerpt": "San Francisco VA Post-Baccalaureate Registered Nurse Residency (PB-RNR) for new graduate BSN/MSN nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-24T06:53:43.323Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_42e1f3dc6b",
@@ -26648,9 +26876,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-24T06:53:43.323Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -26744,11 +26972,23 @@
         "excerpt": "Sutter Health Nurse Residency Program for new graduate RNs.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/clinical-career-development",
+        "excerpt": "Sutter Health Workday CXS and Phenom search verified 0 open New Grad RN residency postings on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.sutterhealth.org/us/en/clinical-career-development",
+        "excerpt": "Sutter Health Nurse Residency Program for new graduate RNs.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-24T06:53:43.323Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_b54e8945e7",
@@ -26880,9 +27120,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-24T06:53:43.323Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -27018,11 +27258,23 @@
         "excerpt": "Baylor Scott & White Health Graduate Nurse Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.bswhealth.com/us/en/students-graduates",
+        "excerpt": "Graduate Nurse Summer 2027 Residency Program: External applications open February 1, 2027; close February 21, 2027; start June 28, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.bswhealth.com/us/en/students-graduates",
+        "excerpt": "Baylor Scott & White Health Graduate Nurse Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-24T06:53:43.323Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_ac372d47a9",
@@ -27070,7 +27322,7 @@
     "source_external_id": null,
     "first_discovered_at": "2026-11-24T13:15:17.100Z",
     "last_seen_at": "2026-11-30T18:17:14.654Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
     "last_verified_at": "2026-11-30T18:17:14.654Z",
     "closed_at": null,
     "closure_reason": null,
@@ -27170,9 +27422,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -27260,11 +27512,23 @@
         "excerpt": "New graduate nurse residency: must have graduated within 18 months and not exceed 1040 hours paid RN work experience.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.stanfordhealthcare.org/us/en/nurse-residency-program",
+        "excerpt": "Cohort 47 Applications Open: April 26th, 2027 - May 2nd, 2027; Cohort 47 starts September 27th, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.stanfordhealthcare.org/us/en/nurse-residency-program",
+        "excerpt": "New graduate nurse residency: must have graduated within 18 months and not exceed 1040 hours paid RN work experience.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_1ea4728b2f",
@@ -27418,9 +27682,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -27508,11 +27772,23 @@
         "excerpt": "Loma Linda University Children's Health RN Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply",
+        "excerpt": "56th Cohort: application window Jan 25, 2027 at 8:00 AM through Jan 29, 2027 at 12:01 AM; June 7, 2027 start.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply",
+        "excerpt": "Loma Linda University Children's Health RN Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_68b0b8d170",
@@ -27559,9 +27835,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -27685,11 +27961,23 @@
         "excerpt": "Kaiser Permanente Nurse Residency Program for new graduate nurses.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+        "excerpt": "Southern California Cohort 1: Internal Applications December 3 - 9, 2026; External Applications December 7 - 9, 2026 (close 8:59 PM PT).",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+        "excerpt": "Kaiser Permanente Nurse Residency Program for new graduate nurses.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_dc14bde4b5",
@@ -27745,9 +28033,9 @@
     "dedup_key": null,
     "source_external_id": null,
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -27859,11 +28147,23 @@
         "excerpt": "Providence RN Residency for new graduate registered nurses with less than 12 months post-graduate experience.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://providence.jobs/rn-residency/",
+        "excerpt": "Cohort Hiring Schedule: California applications open December 14, 2026; Cohort starts February 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://providence.jobs/rn-residency-faq/",
+        "excerpt": "Providence RN Residency for new graduate registered nurses with less than 12 months post-graduate experience.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_b0ba73b5cf",
@@ -28403,9 +28703,9 @@
     "dedup_key": "workday|bmc|52194",
     "source_external_id": "52194",
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -28493,11 +28793,23 @@
         "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "Requisition 52194 verified active (canApply=True) on Boston Medical Center Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_5459b34090",
@@ -28531,9 +28843,9 @@
     "dedup_key": "workday|bmc|39049",
     "source_external_id": "39049",
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -28621,11 +28933,23 @@
         "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "Requisition 39049 verified active (canApply=True) on Boston Medical Center Workday CXS on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.bmc.org/",
+        "excerpt": "New Graduate RN Residency position open to newly licensed / new graduate registered nurses at Boston Medical Center.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_e0e1e93065",
@@ -28670,9 +28994,9 @@
     "dedup_key": "oracle|mayoclinic|roch-2026-12",
     "source_external_id": "ROCH-2026-12",
     "first_discovered_at": "2026-11-26T16:31:39.015Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -28760,11 +29084,23 @@
         "excerpt": "The Rochester, Minnesota Nurse Residency Program: New graduate RNs are automatically enrolled in the Nurse Residency Program upon accepting a nursing position.",
         "retrieved_at": "2026-12-04T13:05:02.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "The Rochester, Minnesota Nurse Residency Program: Oracle Cloud req 396457 active on 2026-12-05 (ExternalPostedEndDate 2026-12-09T06:00:00+00:00; open the 1-8 of each month).",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "The Rochester, Minnesota Nurse Residency Program: New graduate RNs are automatically enrolled in the Nurse Residency Program upon accepting a nursing position.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-26T16:31:39.015Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_8471d40c17",
@@ -28801,9 +29137,9 @@
     "dedup_key": "oraclecloud|ecvz|76571",
     "source_external_id": "76571",
     "first_discovered_at": "2026-11-29T21:44:59.926Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -28867,11 +29203,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76571",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76571 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76571",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-29T21:44:59.926Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_00b33ef9fd",
@@ -29640,7 +29988,7 @@
       "value": "2027-03-01"
     },
     "source_posted_at": null,
-    "application_status": "OPEN",
+    "application_status": "CLOSED",
     "verification_health": "VERIFIED",
     "eligibility": "ELIGIBLE",
     "bsn_required": null,
@@ -29652,11 +30000,11 @@
     "dedup_key": "workday|chop|1029653",
     "source_external_id": "1029653",
     "first_discovered_at": "2026-11-30T18:17:14.654Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
-    "closed_at": null,
-    "closure_reason": null,
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": "2026-12-05T19:38:17.073Z",
+    "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
     "evidence": [
       {
@@ -29718,11 +30066,23 @@
         "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029653/Nurse-Resident-Includes-Philadelphia-Float returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-30T18:17:14.654Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_4f16e8d5d1",
@@ -29760,7 +30120,7 @@
       "value": "2027-03-01"
     },
     "source_posted_at": null,
-    "application_status": "OPEN",
+    "application_status": "CLOSED",
     "verification_health": "VERIFIED",
     "eligibility": "ELIGIBLE",
     "bsn_required": null,
@@ -29772,11 +30132,11 @@
     "dedup_key": "workday|chop|1029657",
     "source_external_id": "1029657",
     "first_discovered_at": "2026-11-30T18:17:14.654Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
-    "closed_at": null,
-    "closure_reason": null,
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": "2026-12-05T19:38:17.073Z",
+    "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
     "evidence": [
       {
@@ -29838,11 +30198,23 @@
         "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "Official CHOP posting https://careers.chop.edu/us/en/job/1029657/Dual-Campus-Float-Nurse-Resident returned HTTP 410 Gone on 2026-12-05; Workday CHOPExternalCareers returned 0 Nurse Resident postings after the Dec. 4, 2026 deadline.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.chop.edu/us/en/NurseResidency",
+        "excerpt": "CHOP's 12-month Nurse Residency helps new graduate nurses transition into their first professional roles.",
+        "retrieved_at": "2026-12-05T15:12:51.490Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-11-30T18:17:14.654Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_f048d6f136",
@@ -29881,9 +30253,9 @@
     "dedup_key": "jhmi|hopkins|685241",
     "source_external_id": "685241",
     "first_discovered_at": "2026-12-01T20:23:08.221Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -29941,11 +30313,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Johns Hopkins job/104925 verified live (HTTP 200) in Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-01T20:23:08.221Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_7506a58edd",
@@ -30000,9 +30384,9 @@
     "dedup_key": "taleo||scripps-2027-06",
     "source_external_id": "SCRIPPS-2027-06",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30042,11 +30426,23 @@
         "excerpt": "Scripps Health New Graduate RN Residency Program for new graduate RNs.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "June 2027 Cohort confirmed on Scripps 2027 Program Calendar (opens Feb 7, 2027; closes Feb 9, 2027; starts June 1, 2027).",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps Health New Graduate RN Residency Program for new graduate RNs.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_ace8e61098",
@@ -30086,9 +30482,9 @@
     "dedup_key": "workday|palomarhealth|jr100792",
     "source_external_id": "JR100792",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30134,11 +30530,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100792 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_e9e5e60949",
@@ -30178,9 +30586,9 @@
     "dedup_key": "workday|palomarhealth|jr100785",
     "source_external_id": "JR100785",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30226,11 +30634,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100785 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_77f78a99db",
@@ -30270,9 +30690,9 @@
     "dedup_key": "workday|palomarhealth|jr100789",
     "source_external_id": "JR100789",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30318,11 +30738,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100789 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_39a485bba8",
@@ -30362,9 +30794,9 @@
     "dedup_key": "workday|palomarhealth|jr100787",
     "source_external_id": "JR100787",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30410,11 +30842,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100787 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_d974367316",
@@ -30454,9 +30898,9 @@
     "dedup_key": "workday|palomarhealth|jr100794",
     "source_external_id": "JR100794",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30502,11 +30946,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100794 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_daaf72a45f",
@@ -30546,9 +31002,9 @@
     "dedup_key": "workday|palomarhealth|jr100806",
     "source_external_id": "JR100806",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30594,11 +31050,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100806 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_befb191176",
@@ -30638,9 +31106,9 @@
     "dedup_key": "workday|palomarhealth|jr100808",
     "source_external_id": "JR100808",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30686,11 +31154,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100808 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_d7bd57d3e1",
@@ -30735,9 +31215,9 @@
     "dedup_key": "workday|palomarhealth|jr100790",
     "source_external_id": "JR100790",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30783,11 +31263,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100790 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_b0109f3f5a",
@@ -30827,9 +31319,9 @@
     "dedup_key": "workday|palomarhealth|jr100798",
     "source_external_id": "JR100798",
     "first_discovered_at": "2026-12-02T20:32:41.511Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -30875,11 +31367,23 @@
         "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Requisition JR100798 verified active (canApply=True) on Palomar Health Workday CXS on 2026-12-05 (21 Nurse Resident postings live); Spring 2027 start Feb 22, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-02T20:32:41.511Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_cbeaa5165d",
@@ -31273,7 +31777,7 @@
     "source_external_id": "JR108247",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
     "last_seen_at": "2026-12-03T20:05:55.059Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
     "last_verified_at": "2026-12-03T20:05:55.059Z",
     "closed_at": null,
     "closure_reason": null,
@@ -31337,9 +31841,9 @@
     "dedup_key": "vumc|vumc|vumc-nrp-summer-2027",
     "source_external_id": "VUMC-NRP-SUMMER-2027",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -31367,11 +31871,23 @@
         "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/application-requirements-track-options",
+        "excerpt": "Summer 2027 Cohort: Non-VUMC staff application opens Jan. 13, 2027; Initial deadline Feb. 15, 2027; Start dates July 19 and July 26, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/application-requirements-track-options",
+        "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_4ff5aa5960",
@@ -31414,9 +31930,9 @@
     "dedup_key": "vumc|vumc|vumc-nrp-fall-2027",
     "source_external_id": "VUMC-NRP-FALL-2027",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -31444,11 +31960,23 @@
         "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:02:55.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/application-requirements-track-options",
+        "excerpt": "Fall 2027 Cohort: Non-VUMC staff application opens May 11, 2027; Initial deadline June 7, 2027; Start date Nov. 1, 2027.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.vumc.org/nurse-residency-program/application-requirements-track-options",
+        "excerpt": "New graduate RNs with less than one year of experience are eligible for VUMC Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_3c562230cf",
@@ -31626,9 +32154,9 @@
     "dedup_key": "jhmi|hopkins|672426",
     "source_external_id": "672426",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -31656,11 +32184,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105017/new-grad-rn-ed-rotating-shift-nursing-new-grad-rn-us-dc-washington-sibley-memorial-hospital/",
+        "excerpt": "Johns Hopkins job/105017 verified live (HTTP 200) in Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_fec9493a4d",
@@ -31766,9 +32306,9 @@
     "dedup_key": "jhmi|hopkins|684135",
     "source_external_id": "684135",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -31796,11 +32336,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105070/new-grad-rn-med-surg-float-pool-johns-hopkins-hospital-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Johns Hopkins job/105070 verified live (HTTP 200) in Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_b64b419821",
@@ -31839,9 +32391,9 @@
     "dedup_key": "jhmi|hopkins|684138",
     "source_external_id": "684138",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -31869,11 +32421,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105061/new-grad-rn-m-s-to-icu-float-pool-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Johns Hopkins job/105061 verified live (HTTP 200) in Nursing New Grad RN directory on 2026-12-05.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T19:38:16.428Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_fe6fbe94aa",
@@ -31895,7 +32459,7 @@
     "application_close": null,
     "program_start": null,
     "source_posted_at": null,
-    "application_status": "OPEN",
+    "application_status": "CLOSED",
     "verification_health": "VERIFIED",
     "eligibility": "ELIGIBLE",
     "bsn_required": false,
@@ -31907,11 +32471,11 @@
     "dedup_key": "jhmi|hopkins|684815",
     "source_external_id": "684815",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
-    "closed_at": null,
-    "closure_reason": null,
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": "2026-12-05T19:38:17.073Z",
+    "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
     "evidence": [
       {
@@ -31937,11 +32501,23 @@
         "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105060/new-grad-rn-operating-room-hcmc-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_076844f71d",
@@ -31978,9 +32554,9 @@
     "dedup_key": "oraclecloud|ecvz|76566",
     "source_external_id": "76566",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32008,11 +32584,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76566",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76566 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76566",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_1a72f22e65",
@@ -32049,9 +32637,9 @@
     "dedup_key": "oraclecloud|ecvz|76573",
     "source_external_id": "76573",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32079,11 +32667,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76573",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76573 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76573",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_c3d5d7900a",
@@ -32121,9 +32721,9 @@
     "dedup_key": "oraclecloud|ecvz|76574",
     "source_external_id": "76574",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32151,11 +32751,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76574",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76574 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76574",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_77170ad97a",
@@ -32192,9 +32804,9 @@
     "dedup_key": "oraclecloud|ecvz|76686",
     "source_external_id": "76686",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32222,11 +32834,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76686",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76686 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76686",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_008c0fa6c0",
@@ -32263,9 +32887,9 @@
     "dedup_key": "oraclecloud|ecvz|76576",
     "source_external_id": "76576",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32293,11 +32917,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76576",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76576 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76576",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_ed3416f776",
@@ -32334,9 +32970,9 @@
     "dedup_key": "oraclecloud|ecvz|76572",
     "source_external_id": "76572",
     "first_discovered_at": "2026-12-03T20:05:55.059Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32364,11 +33000,23 @@
         "excerpt": "Adventist Health Nurse Residency Program for new graduate registered nurses.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76572",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76572 verified live on 2026-12-05 (ExternalPostedEndDate 2026-12-10T00:00:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76572",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-03T20:05:55.059Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_ad1fb6abbb",
@@ -32403,9 +33051,9 @@
     "dedup_key": "workday|bilh|jr107354",
     "source_external_id": "JR107354",
     "first_discovered_at": "2026-12-04T13:11:48.921Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32421,11 +33069,23 @@
         "excerpt": "This is an entry-level nursing position for new graduate nurses. As a Nurse Resident, you will be automatically enrolled in our Transition to Practice: Nurse Residency Program.",
         "retrieved_at": "2026-12-04T13:04:30.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Residency--Farr-9--Medicine-Telemetry--36hr-Rotating_JR107354",
+        "excerpt": "Workday CXS detail endpoint for JR107354 returned HTTP 200 live on 2026-12-05: Nurse Residency- Farr 9- Medicine Telemetry- 36hr Rotating.",
+        "retrieved_at": "2026-12-05T17:57:25.065Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "12-month Transition to Practice Nurse Residency Program for newly licensed graduate nurses at BIDMC.",
+        "retrieved_at": "2026-12-05T17:57:25.065Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-04T13:11:48.921Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_cd11117fc0",
@@ -32450,7 +33110,7 @@
       "value": "February/March 2027"
     },
     "source_posted_at": null,
-    "application_status": "OPEN",
+    "application_status": "CLOSED",
     "verification_health": "VERIFIED",
     "eligibility": "ELIGIBLE",
     "bsn_required": false,
@@ -32462,11 +33122,11 @@
     "dedup_key": "successfactors||684780",
     "source_external_id": "684780",
     "first_discovered_at": "2026-12-04T13:11:48.921Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
-    "closed_at": null,
-    "closure_reason": null,
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": "2026-12-05T19:38:17.073Z",
+    "closure_reason": "verified_closed",
     "publication_state": "PUBLISHED",
     "evidence": [
       {
@@ -32480,11 +33140,23 @@
         "excerpt": "Nursing New Grad RN Job: New Grad RN - Labor and Delivery. Qualifications: Associate's Degree in nursing (ADN) (Required), BSN (Preferred). Prior work experience not required.",
         "retrieved_at": "2026-12-04T13:05:43.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104715/new-grad-rn-labor-and-delivery-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins posting returned HTTP 410 Gone: 'This job is no longer available. Please try another search.' and is absent from Nursing New Grad RN directory.",
+        "retrieved_at": "2026-12-05T17:14:09.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "All New Graduate RNs are enrolled in our accredited Nurse Residency Program.",
+        "retrieved_at": "2026-12-05T15:25:17.076Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-04T13:11:48.921Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
   },
   {
     "id": "opp_86b4d4e242",
@@ -32521,9 +33193,9 @@
     "dedup_key": "oraclecloud|ejis|3044032",
     "source_external_id": "3044032",
     "first_discovered_at": "2026-12-04T13:11:48.921Z",
-    "last_seen_at": "2026-12-04T13:11:48.921Z",
-    "last_attempted_at": "2026-12-04T13:11:48.921Z",
-    "last_verified_at": "2026-12-04T13:11:48.921Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
     "closed_at": null,
     "closure_reason": null,
     "publication_state": "PUBLISHED",
@@ -32539,10 +33211,368 @@
         "excerpt": "2027 Emergency Department New Grad RN Fellowship: This residency program is designed to enhance the clinical competency and professional development of graduate nurses from novice to clinical competency.",
         "retrieved_at": "2026-12-04T13:07:45.000Z",
         "claim": "eligibility"
+      },
+      {
+        "source_url": "https://careers.mountsinai.org/jobs/3044032?lang=en-us",
+        "excerpt": "Mount Sinai Careers API verified requisition 3044032 (2027 Emergency Department New Grad RN Fellowship) live on 2026-12-05.",
+        "retrieved_at": "2026-12-05T15:20:18.560Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.mountsinai.org/jobs/3044032?lang=en-us",
+        "excerpt": "2027 Emergency Department New Grad RN Fellowship accepting new graduate RN applications.",
+        "retrieved_at": "2026-12-05T15:20:18.560Z",
+        "claim": "eligibility"
       }
     ],
     "manual_overrides": {},
     "created_at": "2026-12-04T13:11:48.921Z",
-    "updated_at": "2026-12-04T13:11:48.921Z"
+    "updated_at": "2026-12-05T19:38:17.073Z"
+  },
+  {
+    "id": "opp_2845be88ed",
+    "hospital_id": "hosp_palomar",
+    "program_id": "prog_3ffafd825b",
+    "cohort_id": "cohort_a82bbad3a5",
+    "position_title": "Nurse Resident - Intensive Care Unit",
+    "unit": "5W Critical Care (12-hour Night shift)",
+    "locations": [
+      {
+        "city": "Escondido",
+        "state": "CA"
+      }
+    ],
+    "specialties": [
+      "ICU"
+    ],
+    "application_open": {
+      "kind": "date",
+      "value": "2026-12-04"
+    },
+    "application_close": null,
+    "program_start": {
+      "kind": "date",
+      "value": "2027-02-22"
+    },
+    "source_posted_at": null,
+    "application_status": "OPEN",
+    "verification_health": "VERIFIED",
+    "eligibility": "ELIGIBLE",
+    "bsn_required": false,
+    "rn_license_requirement": "Current CA RN License; AHA BLS and ACLS required.",
+    "license_required_by": null,
+    "experience_requirement": "Minimum Experience: 0 - 6 months in similar work.",
+    "source_url": "https://palomarhealth.wd5.myworkdayjobs.com/PH/job/Escondido-CA/Nurse-Resident--Intensive-Care-Unit_JR100841",
+    "application_url": "https://palomarhealth.wd5.myworkdayjobs.com/PH/job/Escondido-CA/Nurse-Resident--Intensive-Care-Unit_JR100841",
+    "dedup_key": "workday|palomarhealth|jr100841",
+    "source_external_id": "JR100841",
+    "first_discovered_at": "2026-12-05T19:38:17.073Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": null,
+    "closure_reason": null,
+    "publication_state": "PUBLISHED",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "New Graduate Residency Program Information: Next program start date is February 22, 2027. Workday CXS verified JR100841 (Posting Date: 12/04/2026, Internal Closing Date: 12/10/2026) live on 2026-12-05.",
+        "retrieved_at": "2026-12-05T17:49:34.081Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs are eligible for our Nurse Residency Program, with postings starting approximately 2.5 months prior to the cohort.",
+        "retrieved_at": "2026-12-05T17:49:34.081Z",
+        "claim": "eligibility"
+      }
+    ],
+    "manual_overrides": {},
+    "created_at": "2026-12-05T19:38:17.073Z",
+    "updated_at": "2026-12-05T19:38:17.073Z"
+  },
+  {
+    "id": "opp_5b5f7bfb5c",
+    "hospital_id": "hosp_adv_twincities",
+    "program_id": "prog_27442603e6",
+    "cohort_id": "cohort_a2c3032439",
+    "position_title": "RN Resident, Med/Surg, Full-Time, Night",
+    "unit": "Med/Surg",
+    "locations": [
+      {
+        "city": "Templeton",
+        "state": "CA"
+      }
+    ],
+    "specialties": [
+      "Med-Surg"
+    ],
+    "application_open": {
+      "kind": "datetime",
+      "value": "2026-12-04T19:25:24+00:00"
+    },
+    "application_close": {
+      "kind": "datetime",
+      "value": "2026-12-11T19:25:00+00:00"
+    },
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    },
+    "source_posted_at": "2026-12-04T19:25:24+00:00",
+    "application_status": "OPEN",
+    "verification_health": "VERIFIED",
+    "eligibility": "ELIGIBLE",
+    "bsn_required": false,
+    "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required; AHA BLS required.",
+    "license_required_by": null,
+    "experience_requirement": null,
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+    "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+    "dedup_key": "oraclecloud|ecvz|76681",
+    "source_external_id": "76681",
+    "first_discovered_at": "2026-12-05T19:38:17.073Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": null,
+    "closure_reason": null,
+    "publication_state": "PUBLISHED",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76681 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T19:25:24+00:00, ExternalPostedEndDate 2026-12-11T19:25:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76681",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ],
+    "manual_overrides": {},
+    "created_at": "2026-12-05T19:38:17.073Z",
+    "updated_at": "2026-12-05T19:38:17.073Z"
+  },
+  {
+    "id": "opp_406d4211ed",
+    "hospital_id": "hosp_adv_twincities",
+    "program_id": "prog_27442603e6",
+    "cohort_id": "cohort_a2c3032439",
+    "position_title": "RN Resident, L&D, Full-Time, Night",
+    "unit": "Labor & Delivery",
+    "locations": [
+      {
+        "city": "Templeton",
+        "state": "CA"
+      }
+    ],
+    "specialties": [
+      "L&D"
+    ],
+    "application_open": {
+      "kind": "datetime",
+      "value": "2026-12-04T17:56:48+00:00"
+    },
+    "application_close": {
+      "kind": "datetime",
+      "value": "2026-12-11T17:56:00+00:00"
+    },
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    },
+    "source_posted_at": "2026-12-04T17:56:48+00:00",
+    "application_status": "OPEN",
+    "verification_health": "VERIFIED",
+    "eligibility": "ELIGIBLE",
+    "bsn_required": false,
+    "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required; AHA BLS required.",
+    "license_required_by": null,
+    "experience_requirement": null,
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+    "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+    "dedup_key": "oraclecloud|ecvz|76680",
+    "source_external_id": "76680",
+    "first_discovered_at": "2026-12-05T19:38:17.073Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": null,
+    "closure_reason": null,
+    "publication_state": "PUBLISHED",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76680 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T17:56:48+00:00, ExternalPostedEndDate 2026-12-11T17:56:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76680",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ],
+    "manual_overrides": {},
+    "created_at": "2026-12-05T19:38:17.073Z",
+    "updated_at": "2026-12-05T19:38:17.073Z"
+  },
+  {
+    "id": "opp_79d9672e6a",
+    "hospital_id": "hosp_adv_sierravista",
+    "program_id": "prog_6c740ec324",
+    "cohort_id": "cohort_0b9cbbecb6",
+    "position_title": "RN Resident, Surgery, Full-Time, Day",
+    "unit": "Surgery",
+    "locations": [
+      {
+        "city": "San Luis Obispo",
+        "state": "CA"
+      }
+    ],
+    "specialties": [
+      "Operating Room"
+    ],
+    "application_open": {
+      "kind": "datetime",
+      "value": "2026-12-04T14:13:59+00:00"
+    },
+    "application_close": {
+      "kind": "datetime",
+      "value": "2026-12-11T14:13:00+00:00"
+    },
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    },
+    "source_posted_at": "2026-12-04T14:13:59+00:00",
+    "application_status": "OPEN",
+    "verification_health": "VERIFIED",
+    "eligibility": "ELIGIBLE",
+    "bsn_required": false,
+    "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required; AHA BLS required.",
+    "license_required_by": null,
+    "experience_requirement": null,
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+    "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+    "dedup_key": "oraclecloud|ecvz|76679",
+    "source_external_id": "76679",
+    "first_discovered_at": "2026-12-05T19:38:17.073Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": null,
+    "closure_reason": null,
+    "publication_state": "PUBLISHED",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76679 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T14:13:59+00:00, ExternalPostedEndDate 2026-12-11T14:13:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76679",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ],
+    "manual_overrides": {},
+    "created_at": "2026-12-05T19:38:17.073Z",
+    "updated_at": "2026-12-05T19:38:17.073Z"
+  },
+  {
+    "id": "opp_8cfdc7fc5c",
+    "hospital_id": "hosp_adv_sierravista",
+    "program_id": "prog_6c740ec324",
+    "cohort_id": "cohort_0b9cbbecb6",
+    "position_title": "RN Resident, ICU, Full-Time, Night",
+    "unit": "ICU",
+    "locations": [
+      {
+        "city": "San Luis Obispo",
+        "state": "CA"
+      }
+    ],
+    "specialties": [
+      "ICU"
+    ],
+    "application_open": {
+      "kind": "datetime",
+      "value": "2026-12-04T14:10:14+00:00"
+    },
+    "application_close": {
+      "kind": "datetime",
+      "value": "2026-12-11T14:10:00+00:00"
+    },
+    "program_start": {
+      "kind": "text",
+      "value": "February 2027"
+    },
+    "source_posted_at": "2026-12-04T14:10:14+00:00",
+    "application_status": "OPEN",
+    "verification_health": "VERIFIED",
+    "eligibility": "ELIGIBLE",
+    "bsn_required": false,
+    "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required; AHA BLS required.",
+    "license_required_by": null,
+    "experience_requirement": null,
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+    "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+    "dedup_key": "oraclecloud|ecvz|76687",
+    "source_external_id": "76687",
+    "first_discovered_at": "2026-12-05T19:38:17.073Z",
+    "last_seen_at": "2026-12-05T19:38:17.073Z",
+    "last_attempted_at": "2026-12-05T19:38:17.073Z",
+    "last_verified_at": "2026-12-05T19:38:17.073Z",
+    "closed_at": null,
+    "closure_reason": null,
+    "publication_state": "PUBLISHED",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "Adventist Health Oracle Cloud requisition 76687 verified live on 2026-12-05 (ExternalPostedStartDate 2026-12-04T14:10:14+00:00, ExternalPostedEndDate 2026-12-11T14:10:00+00:00).",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "This position is part of our February New Graduate RN Cohort. Candidates selected to move forward in the process must be available for an onsite interview on December 15.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76687",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred. Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-05T15:20:15.371Z",
+        "claim": "license"
+      }
+    ],
+    "manual_overrides": {},
+    "created_at": "2026-12-05T19:38:17.073Z",
+    "updated_at": "2026-12-05T19:38:17.073Z"
   }
 ]
