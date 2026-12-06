@@ -20028,5 +20028,136 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-06-daily_001",
+    "run_id": "2026-12-06-daily",
+    "created_at": "2026-12-06T19:40:58.236Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "requisition_id": "673303",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins"
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Neuroscience",
+        "unit": "Neuroscience Unit (NSU)",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Critical Care",
+          "Med-Surg"
+        ],
+        "bsn_required": false,
+        "experience_requirement": "1 year of RN work experience preferred; open to new graduate RNs.",
+        "rn_license_requirement": "Active Maryland or Compact RN license is required.",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "excerpt": "Listed under Category: Nursing New Grad RN on jobs.hopkinsmedicine.org on 2026-12-06 (Requisition #: 673303, Night Shift, Johns Hopkins Bayview Medical Center).",
+          "retrieved_at": "2026-12-06T15:39:07.586Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "excerpt": "As a new graduate RN, you can start your training in our NSU unit with a pathway to get to the NCCU. 1 year of RN work experience preferred.",
+          "retrieved_at": "2026-12-06T15:39:07.586Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-06-daily_002",
+    "run_id": "2026-12-06-daily",
+    "created_at": "2026-12-06T19:40:58.236Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Loma Linda University Health",
+        "hospital_id": "hosp_lluh"
+      },
+      "identifiers": {
+        "program": "LLUCH RN Residency Program",
+        "cohort": "57th Cohort (October 2027)"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Loma Linda University Children's Health RN Residency - 57th Cohort (October 2027)",
+        "locations": [
+          {
+            "city": "Loma Linda",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Pediatrics",
+          "NICU",
+          "PICU",
+          "Emergency Department",
+          "Operating Room"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2027-05-24T08:00:00-07:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2027-05-28T00:01:00-07:00"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-10-04"
+        },
+        "bsn_required": true,
+        "experience_requirement": "Less than 12 months of nursing experience in any area by program start.",
+        "rn_license_requirement": "CA RN license posted on BRN website by September 13, 2027.",
+        "license_required_by": "2027-09-13",
+        "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply#cohort-57",
+        "application_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply"
+      },
+      "evidence": [
+        {
+          "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply",
+          "excerpt": "57th Cohort Hiring Timeline: Application Opens Monday, May 24, 2027, at 0800; Application Closes Friday, May 28, 2027, at 0001; Program Start Date October 4-8, 2027 (Hire Week).",
+          "retrieved_at": "2026-12-06T15:39:09.484Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://lluch.org/health-professionals/residency/rn-residency",
+          "excerpt": "The LLU Children's Hospital RN Residency is designed for the new graduate nurse who wants to develop and build a strong foundation in clinical practice.",
+          "retrieved_at": "2026-12-06T15:39:09.484Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]

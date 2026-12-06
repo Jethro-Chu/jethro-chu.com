@@ -25252,5 +25252,236 @@
         "claim": "license"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0001",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b90ce57ca2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "EXPECTED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Duke Health is always hiring and excited to support you as you transition into professional practice; live New Grad RN requisitions 274634 and 276002 verified HTTP 200 on 2026-12-06.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0002",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "rn_license_requirement",
+        "before": "Current North Carolina or compact RN licensure required; ADN/Diploma hires must enroll in BSN within 2 years.",
+        "after": "Current or compact RN licensure in North Carolina required."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "No experience required for new grad RNs.",
+        "after": "No experience required for new grad RNs; at least 1 year RN experience for experienced RNs."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Requisition 274634 returned HTTP 200 with active phApp.ddo.jobDetail payload and appears in live Phenom search results on 2026-12-06 (unlike filled/closed reqs 274449/272956 which return HTTP 410).",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "No experience required for new grad RNs. Duke University Hospital seeks to hire a New Graduate or Experienced Registered Nurse.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0003",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "rn_license_requirement",
+        "before": "Current North Carolina or compact RN licensure required; ADN/Diploma hires must enroll in BSN within 2 years.",
+        "after": "Current or compact RN licensure in North Carolina required."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "No experience required for new grad RNs.",
+        "after": "No experience required for new grad RNs; at least 1 year RN experience for experienced RNs."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Requisition 274634 returned HTTP 200 with active phApp.ddo.jobDetail payload and appears in live Phenom search results on 2026-12-06 (unlike filled/closed reqs 274449/272956 which return HTTP 410).",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "No experience required for new grad RNs. Duke University Hospital seeks to hire a New Graduate or Experienced Registered Nurse.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0004",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "rn_license_requirement",
+        "before": "Current North Carolina or compact RN licensure required; ADN/Diploma hires must enroll in BSN within 2 years.",
+        "after": "Current North Carolina or compact RN licensure required."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "Open to December, January, and February New Grad RNs.",
+        "after": "Open to December, January, and February New Grads; average 14 weeks paid orientation for New Grads."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Requisition 276002 returned HTTP 200 with active phApp.ddo.jobDetail payload and appears in live Phenom search results on 2026-12-06 (unlike filled/closed reqs 274449/272956 which return HTTP 410).",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad RN)-Open to December, January and February New Grads. Paid Training: on average 14 weeks for New Grads.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0005",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "rn_license_requirement",
+        "before": "Current North Carolina or compact RN licensure required; ADN/Diploma hires must enroll in BSN within 2 years.",
+        "after": "Current North Carolina or compact RN licensure required."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "Open to December, January, and February New Grad RNs.",
+        "after": "Open to December, January, and February New Grads; average 14 weeks paid orientation for New Grads."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Requisition 276002 returned HTTP 200 with active phApp.ddo.jobDetail payload and appears in live Phenom search results on 2026-12-06 (unlike filled/closed reqs 274449/272956 which return HTTP 410).",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad RN)-Open to December, January and February New Grads. Paid Training: on average 14 weeks for New Grads.",
+        "retrieved_at": "2026-12-06T15:39:07.806Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0006",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "NEW",
+    "opportunity_id": "opp_7a58003b8c",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Rosenberg-7--Neurosciences--36hr-Rotating_JR108339",
+        "excerpt": "Workday CXS detail endpoint returned HTTP 200 on 2026-12-06 (startDate 2026-12-04, posted 2 days ago) for Beth Israel Deaconess Medical Center.",
+        "retrieved_at": "2026-12-06T16:57:33.475Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Rosenberg-7--Neurosciences--36hr-Rotating_JR108339",
+        "excerpt": "Required Qualifications: Graduate of an accredited Nursing Program required. Bachelor's Degree in Nursing strongly preferred. License Registered Nurse required. 0-1 years related work experience required.",
+        "retrieved_at": "2026-12-06T16:57:33.475Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-06-daily_0007",
+    "run_id": "2026-12-06-daily",
+    "at": "2026-12-06T19:40:58.236Z",
+    "type": "NEW",
+    "opportunity_id": "opp_b51f1a5f30",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Klarman-8--Cardiac-Intermediate-Care--36hr-Rotating_JR108200",
+        "excerpt": "Workday CXS detail endpoint returned HTTP 200 on 2026-12-06 (startDate 2026-12-04, posted 2 days ago) for Beth Israel Deaconess Medical Center.",
+        "retrieved_at": "2026-12-06T16:57:33.475Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Klarman-8--Cardiac-Intermediate-Care--36hr-Rotating_JR108200",
+        "excerpt": "Required Qualifications: Bachelor's degree in Nursing required. License Registered Nurse required., and Certificate 1 Basic Life Support required. 0-1 years related work experience required.",
+        "retrieved_at": "2026-12-06T16:57:33.475Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]
