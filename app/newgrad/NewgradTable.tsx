@@ -593,40 +593,42 @@ function Inner(props: DatasetProps) {
 
   return (
     <div className="ng-shell">
-      <div className="ng-top-bar">
-        <div className="ng-header-main">
-          <p className="ng-kicker">New Grad RN Tracker</p>
-          <h1 className="ng-title">New graduate RN openings</h1>
+      <header className="ng-header">
+        <div className="ng-top-bar">
+          <div className="ng-header-main">
+            <p className="ng-kicker">New Grad RN Tracker</p>
+            <h1 className="ng-title">New graduate RN openings</h1>
+          </div>
+          <SuggestionBox />
         </div>
-        <SuggestionBox />
-      </div>
-      <p className="ng-sub">
-        Verified residency and new-grad openings from official hospital sources.
-        Unlisted page: share the URL directly. Showing {filtered.length} of{" "}
-        {opportunities.length} tracked opportunities · {openCount} open ·{" "}
-        {closingCount} closing soon.
-      </p>
+        <p className="ng-sub">
+          Verified residency and new-grad openings from official hospital sources.
+          Unlisted page: share the URL directly. Showing {filtered.length} of{" "}
+          {opportunities.length} tracked opportunities · {openCount} open ·{" "}
+          {closingCount} closing soon.
+        </p>
 
-      <dl className="ng-fresh">
-        <div>
-          <dt>Last research:</dt> <dd>{formatStamp(meta.last_research_attempt_at)}</dd>
-        </div>
-        <div>
-          <dt>Last verified:</dt>{" "}
-          <dd>
-            {formatStamp(meta.last_successful_verification_at)}{" "}
-            {stale && <span className="ng-stale-flag">(stale)</span>}
-          </dd>
-        </div>
-        <div>
-          <dt>Last published:</dt> <dd>{formatStamp(meta.last_published_at)}</dd>
-        </div>
-        {meta.coverage_note && <div className="ng-fresh-note">{meta.coverage_note}</div>}
-      </dl>
+        <dl className="ng-fresh">
+          <div>
+            <dt>Last research:</dt> <dd>{formatStamp(meta.last_research_attempt_at)}</dd>
+          </div>
+          <div>
+            <dt>Last verified:</dt>{" "}
+            <dd>
+              {formatStamp(meta.last_successful_verification_at)}{" "}
+              {stale && <span className="ng-stale-flag">(stale)</span>}
+            </dd>
+          </div>
+          <div>
+            <dt>Last published:</dt> <dd>{formatStamp(meta.last_published_at)}</dd>
+          </div>
+          {meta.coverage_note && <div className="ng-fresh-note">{meta.coverage_note}</div>}
+        </dl>
+      </header>
 
       <div className="ng-controls">
         <div className="ng-filters">
-          <label className="ng-field">
+          <label className="ng-field ng-field-search">
             <span>Search</span>
             <input
               type="search"
@@ -755,7 +757,7 @@ function Inner(props: DatasetProps) {
                     <th
                       key={col}
                       scope="col"
-                      className={isOpt ? "ng-col-opt" : undefined}
+                      className={isOpt ? `ng-col-opt ng-col-${col}` : `ng-col-${col}`}
                       aria-sort={
                         sortKey && sort?.key === sortKey
                           ? sort.dir === 1
@@ -784,11 +786,17 @@ function Inner(props: DatasetProps) {
             <tbody>
               {pageRows.map(({ opp, derived: d }) => (
                 <Fragment key={opp.id}>
-                  <tr data-open="true">
+                  <tr
+                    data-open="true"
+                    data-expanded={expandedId === opp.id ? "true" : undefined}
+                  >
                     {visibleCols.map((col) => {
                       const isOpt = (OPTIONAL_COLS as readonly string[]).includes(col);
                       return (
-                        <td key={col} className={isOpt ? "ng-col-opt" : undefined}>
+                        <td
+                          key={col}
+                          className={isOpt ? `ng-col-opt ng-col-${col}` : `ng-col-${col}`}
+                        >
                           {renderCell(col, opp, d)}
                         </td>
                       );
@@ -945,14 +953,14 @@ function DetailPanel({
         </div>
       </dl>
       {shownExcerpt && (
-        <div>
-          <p className="ng-muted" style={{ margin: "0 0 2px" }}>
+        <div className="ng-excerpt-block">
+          <p className="ng-excerpt-label">
             Supporting excerpt ({shownExcerpt.claim}, retrieved {formatStamp(shownExcerpt.retrieved_at)}):
           </p>
           <p className="ng-excerpt">“{shownExcerpt.excerpt}”</p>
         </div>
       )}
-      <p className="ng-muted ng-mono" style={{ overflowWrap: "anywhere" }}>
+      <p className="ng-source-line ng-mono">
         Source: {opp.source_url}
         {opp.application_url ? ` · Apply: ${opp.application_url}` : ""}
       </p>
