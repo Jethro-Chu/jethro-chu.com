@@ -12559,5 +12559,192 @@
         "error": "HTTP 403 Forbidden (Workday CXS detail endpoint)"
       }
     ]
+  },
+  {
+    "run_id": "2026-12-07-daily",
+    "research_started_at": "2026-12-07T13:12:07.000Z",
+    "research_completed_at": "2026-12-07T13:28:19.952Z",
+    "ingested_at": "2026-12-07T13:28:28.032Z",
+    "sources_checked": 225,
+    "sources_ok": 206,
+    "findings_received": 68,
+    "published": 0,
+    "updated": 2,
+    "closed": 2,
+    "pending_review": 3,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_ohsu",
+        "url": "https://externalcareers-ohsu.icims.com/jobs/search?ss=1&searchCategory=24533&searchKeyword=new+grad&in_iframe=1",
+        "attempted_at": "2026-12-07T13:14:09.233Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "iCIMS login prompt ('Log back in!')"
+      },
+      {
+        "source_id": "src_shasta",
+        "url": "https://careers-primehealthcare.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCompany=31&in_iframe=1",
+        "attempted_at": "2026-12-07T13:14:09.237Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "iCIMS login prompt ('Log back in!')"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/jobs/nursing/residency",
+        "attempted_at": "2026-12-07T13:14:09.853Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-12-07T13:14:09.916Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
+        "attempted_at": "2026-12-07T13:14:10.356Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.huntingtonhealth.org/education/residency-programs/nursing-residency/",
+        "attempted_at": "2026-12-07T13:14:10.387Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-12-07T13:14:10.506Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-12-07T13:14:10.613Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-12-07T13:14:12.678Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_banner",
+        "url": "https://www.bannerhealth.com/careers",
+        "attempted_at": "2026-12-07T13:14:13.348Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "fetch failed"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260",
+        "attempted_at": "2026-12-07T13:14:14.043Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://scvmc.scvh.org/careers/nursing/nurse-current-openings",
+        "attempted_at": "2026-12-07T13:14:14.189Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_regional_sj",
+        "url": "https://rmc.scvh.org/careers/nursing",
+        "attempted_at": "2026-12-07T13:14:14.261Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-12-07T13:14:14.528Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_enloe",
+        "url": "https://www.enloe.org/careers/",
+        "attempted_at": "2026-12-07T13:14:14.532Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_duke",
+        "url": "https://careers.dukehealth.org/us/en/job/274449/registered-nurse-may-2027-grad-picu",
+        "attempted_at": "2026-12-07T13:14:15.809Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 410"
+      },
+      {
+        "source_id": "src_duke",
+        "url": "https://careers.dukehealth.org/us/en/job/272956/registered-nurse-december-2026-grad-peds-cardiac-stepdown",
+        "attempted_at": "2026-12-07T13:14:15.824Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 410"
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/New-Graduate-Nurse-Residency---Cardiology--Klarman-9_JR108247",
+        "attempted_at": "2026-12-07T13:24:32.000Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 S22 permission denied (Workday CXS detail endpoint)"
+      },
+      {
+        "source_id": "src_bidmc",
+        "url": "https://bilh.wd1.myworkdayjobs.com/wday/cxs/bilh/External/job/Beth-Israel-Deaconess-Medical-Center/Nurse-Resident--Rosenberg-7--Neurosciences--36hr-Rotating_JR108339",
+        "attempted_at": "2026-12-07T13:24:33.100Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 S22 permission denied (Workday CXS detail endpoint)"
+      }
+    ]
   }
 ]

@@ -25483,5 +25483,157 @@
         "claim": "eligibility"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-07-daily_0001",
+    "run_id": "2026-12-07-daily",
+    "at": "2026-12-07T13:28:28.032Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-07T13:28:28.032Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "New Grad or Experienced Registered Nurse (RN) - Cardiology Stepdown 7700 (req 274634) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-07-daily_0002",
+    "run_id": "2026-12-07-daily",
+    "at": "2026-12-07T13:28:28.032Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-07T13:28:28.032Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "New Grad or Experienced Registered Nurse (RN) - Cardiology Stepdown 7700 (req 274634) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-07-daily_0003",
+    "run_id": "2026-12-07-daily",
+    "at": "2026-12-07T13:28:28.032Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-07T13:28:28.032Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad) Intermediate/Med Surg Stepdown Units - Float Pool (req 276002) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-07-daily_0004",
+    "run_id": "2026-12-07-daily",
+    "at": "2026-12-07T13:28:28.032Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-07T13:28:28.032Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad) Intermediate/Med Surg Stepdown Units - Float Pool (req 276002) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-07T13:15:30.000Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-07-daily_0005",
+    "run_id": "2026-12-07-daily",
+    "at": "2026-12-07T13:28:28.032Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_7a58003b8c",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]

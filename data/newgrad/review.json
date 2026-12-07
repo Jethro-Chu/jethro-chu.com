@@ -20159,5 +20159,200 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-07-daily_001",
+    "run_id": "2026-12-07-daily",
+    "created_at": "2026-12-07T13:28:28.032Z",
+    "state": "PENDING",
+    "reason": "OPENING_SOON asserted but the opening date already passed; a current check is required before publishing.",
+    "finding": {
+      "employer": {
+        "name": "Kaiser Permanente",
+        "hospital_id": "hosp_kaiser"
+      },
+      "identifiers": {
+        "opportunity_id": "opp_68b0b8d170"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Kaiser Permanente Southern California Nurse Residency Program - Cohort 1 (Spring 2027)",
+        "unit": "Med-Surg, DOU, ICU, Labor & Delivery, Operating Room",
+        "locations": [
+          {
+            "city": "Pasadena",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "Telemetry",
+          "ICU",
+          "L&D",
+          "Operating Room"
+        ],
+        "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+        "application_url": "https://www.kaiserpermanentejobs.org/nurseresidency-scal",
+        "application_open": {
+          "kind": "date",
+          "value": "2026-12-07"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-09T20:59:00-08:00"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-03-29"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "An active California RN license (interim permits cannot be accepted) required by March 5, 2027, prior to the March 29, 2027 start date.",
+        "license_required_by": "start",
+        "experience_requirement": "Less than 6 months paid RN work experience; clinical hours requirement varies by site (917 hours CNA / 768 hours UNAC)."
+      },
+      "evidence": [
+        {
+          "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+          "excerpt": "nursescholars.kp.org lists SoCal Cohort 1 External Applications Dec 7-9, 2026 (close 8:59 PM PT), while kaiserpermanentejobs.org displays a site maintenance banner and 0 results on /nurseresidency-scal as of 2026-12-07T13:25Z.",
+          "retrieved_at": "2026-12-07T13:25:37.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+          "excerpt": "Kaiser Permanente National RN Residency Program is designed to support newly licensed Registered Nurses (RNs).",
+          "retrieved_at": "2026-12-07T13:25:37.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Scheduled Dec 7, 2026 external opening date has arrived, but kaiserpermanentejobs.org displays a site maintenance banner and 0 live CA Nurse Resident results as of 13:25Z (05:25 AM PT)."
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-07-daily_002",
+    "run_id": "2026-12-07-daily",
+    "created_at": "2026-12-07T13:28:28.032Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684719",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Cardiovascular Progressive Care Unit",
+        "unit": "Cardiovascular Progressive Care Unit (CVPCU)",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Cardiology",
+          "Telemetry"
+        ],
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license is required",
+        "license_required_by": "application",
+        "experience_requirement": "No RN work experience required! Training will be provided - All New Grad RNs are automatically enrolled in our Nurse Residency Program.",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition #: 684719 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN",
+          "retrieved_at": "2026-12-07T13:20:32.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104718/new-grad-rn-cardiovascular-progressive-care-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "No RN work experience required! Training will be provided - All New Grad RNs are automatically enrolled in our Nurse Residency Program ranked #3 in the nation!",
+          "retrieved_at": "2026-12-07T13:20:40.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-07-daily_003",
+    "run_id": "2026-12-07-daily",
+    "created_at": "2026-12-07T13:28:28.032Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "682699",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - General Surgery - Marburg 2",
+        "unit": "Marburg 2 - Medical / Surgical",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license is required",
+        "license_required_by": "application",
+        "experience_requirement": "Category: Nursing New Grad RN; BSN or MSN preferred, Associate's considered provided enrolled in BSN/MSN within 1 year of hire.",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition #: 682699 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN",
+          "retrieved_at": "2026-12-07T13:20:32.000Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Category: Nursing New Grad RN — New Grad RN - General Surgery - Marburg 2 (BSN or MSN preferred; Associate's degree considered with BSN/MSN enrollment within 1 year).",
+          "retrieved_at": "2026-12-07T13:20:40.000Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]
