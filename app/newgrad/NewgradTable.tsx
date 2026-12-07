@@ -83,16 +83,16 @@ type ColId = (typeof PRIMARY_COLS)[number] | (typeof OPTIONAL_COLS)[number];
 
 const COL_LABELS: Record<ColId, string> = {
   hospital: "Hospital",
-  position: "Program / Position",
+  position: "Role & Unit",
   city: "City",
   state: "State",
   specialty: "Specialty",
   cohort: "Cohort",
-  opens: "Application Opens",
-  closes: "Application Closes",
-  start: "Start Date",
+  opens: "Opens",
+  closes: "Closes",
+  start: "Start",
   status: "Status",
-  verified: "Last Verified",
+  verified: "Verified",
   unit: "Unit",
   system: "Health System",
   bsn: "BSN Required",
@@ -296,7 +296,7 @@ const DEFAULT_FILTERS: Filters = {
 };
 
 function Inner(props: DatasetProps) {
-  const { meta, hospitals, opportunities, programs, cohorts } = props;
+  const { meta, hospitals, opportunities, programs, cohorts, lastRun } = props;
   const router = useRouter();
   const pathname = usePathname();
   const [nowMs] = useState(() => Date.now());
@@ -538,9 +538,11 @@ function Inner(props: DatasetProps) {
       case "specialty":
         return opp.specialties.join("; ");
       case "cohort":
-        return cohort?.label ?? "—";
-      case "opens":
-        return formatFlexDate(opp.application_open);
+        return cohort?.label ?? <span className="ng-dash">—</span>;
+      case "opens": {
+        const label = formatFlexDate(opp.application_open);
+        return label === "—" ? <span className="ng-dash">—</span> : label;
+      }
       case "closes": {
         const days = daysUntilDeadline(opp.application_close, nowMs);
         const label = formatFlexDate(opp.application_close);
@@ -549,10 +551,12 @@ function Inner(props: DatasetProps) {
             return `${label} (${days}d)`;
           }
         }
-        return label;
+        return label === "—" ? <span className="ng-dash">—</span> : label;
       }
-      case "start":
-        return formatFlexDate(opp.program_start);
+      case "start": {
+        const label = formatFlexDate(opp.program_start);
+        return label === "—" ? <span className="ng-dash">—</span> : label;
+      }
       case "status":
         return (
           <span>
@@ -591,6 +595,16 @@ function Inner(props: DatasetProps) {
     }
   };
 
+  const updatedLabel =
+    meta.last_successful_verification_at && !Number.isNaN(Date.parse(meta.last_successful_verification_at))
+      ? new Date(meta.last_successful_verification_at).toLocaleDateString("en-US", {
+          month: "short",
+          day: "numeric",
+          year: "numeric",
+          timeZone: "UTC",
+        })
+      : "never";
+
   return (
     <div className="ng-shell">
       <header className="ng-header">
@@ -602,28 +616,35 @@ function Inner(props: DatasetProps) {
           <SuggestionBox />
         </div>
         <p className="ng-sub">
-          Verified residency and new-grad openings from official hospital sources.
-          Unlisted page: share the URL directly. Showing {filtered.length} of{" "}
-          {opportunities.length} tracked opportunities · {openCount} open ·{" "}
-          {closingCount} closing soon.
+          Verified nurse residency and new-grad positions sourced directly from hospital career portals.
         </p>
 
-        <dl className="ng-fresh">
-          <div>
-            <dt>Last research:</dt> <dd>{formatStamp(meta.last_research_attempt_at)}</dd>
-          </div>
-          <div>
-            <dt>Last verified:</dt>{" "}
-            <dd>
-              {formatStamp(meta.last_successful_verification_at)}{" "}
-              {stale && <span className="ng-stale-flag">(stale)</span>}
-            </dd>
-          </div>
-          <div>
-            <dt>Last published:</dt> <dd>{formatStamp(meta.last_published_at)}</dd>
-          </div>
-          {meta.coverage_note && <div className="ng-fresh-note">{meta.coverage_note}</div>}
-        </dl>
+        <div className="ng-fresh">
+          <span className="ng-fresh-stat">
+            <strong>{opportunities.length}</strong> tracked
+          </span>
+          <span className="ng-fresh-sep" aria-hidden="true">·</span>
+          <span className="ng-fresh-stat">
+            <strong>{openCount}</strong> open
+          </span>
+          <span className="ng-fresh-sep" aria-hidden="true">·</span>
+          <span className="ng-fresh-stat">
+            <strong>{closingCount}</strong> closing soon
+          </span>
+          <span className="ng-fresh-sep" aria-hidden="true">·</span>
+          <span
+            className="ng-fresh-meta"
+            title={`Last research: ${formatStamp(meta.last_research_attempt_at)} · Last published: ${formatStamp(meta.last_published_at)}${meta.coverage_note ? ` · ${meta.coverage_note}` : ""}`}
+          >
+            Updated {updatedLabel}
+            {lastRun && lastRun.sources_checked > 0
+              ? ` (${lastRun.sources_ok}/${lastRun.sources_checked} sources verified)`
+              : meta.coverage_note
+                ? ` (${meta.coverage_note})`
+                : ""}
+            {stale && <span className="ng-stale-flag">(stale)</span>}
+          </span>
+        </div>
       </header>
 
       <div className="ng-controls">

@@ -109,7 +109,7 @@ export function SuggestionBox() {
           >
             <div className="ng-modal-header">
               <div>
-                <p className="ng-modal-eyebrow">COMMUNITY WATCHLIST</p>
+                <p className="ng-modal-eyebrow">Community watchlist</p>
                 <h2 id="ng-modal-title" className="ng-modal-title">
                   Add a Hospital
                 </h2>
