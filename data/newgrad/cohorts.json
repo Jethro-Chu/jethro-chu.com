@@ -916,5 +916,11 @@
       "kind": "text",
       "value": "February 2027"
     }
+  },
+  {
+    "id": "cohort_df62b483ca",
+    "program_id": "prog_2e94847aae",
+    "label": "February Cohort",
+    "program_start": null
   }
 ]

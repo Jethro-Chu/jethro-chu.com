@@ -718,5 +718,11 @@
     "hospital_id": "hosp_mountsinai",
     "name": "New Grad RN Fellowship",
     "source_url": "https://careers.mountsinai.org/jobs/3044032?lang=en-us"
+  },
+  {
+    "id": "prog_7a26eafea5",
+    "hospital_id": "hosp_adv_bakersfield",
+    "name": "Adventist Health Nurse Residency Program",
+    "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76862"
   }
 ]

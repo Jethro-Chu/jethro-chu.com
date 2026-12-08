@@ -25635,5 +25635,755 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-08-daily_0001",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "unit",
+        "before": "7700 Cardiothoracic Stepdown Unit",
+        "after": "7700 Cardiology Stepdown Unit"
+      },
+      {
+        "field": "program_id",
+        "before": "prog_49327a9ed3",
+        "after": "prog_2e94847aae"
+      },
+      {
+        "field": "experience_requirement",
+        "before": "No experience required for new grad RNs; at least 1 year RN experience for experienced RNs.",
+        "after": "No experience required for new grad RNs."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Phenom jobDetail reports reqId 274634 atsStatus Open and postingStatus Open in live search-results?keywords=New%20Grad on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Duke University Health System - Duke University Hospital seeks to hire a New Graduate or Experienced Registered Nurse... No experience required for new grad RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0002",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "unit",
+        "before": "7700 Cardiothoracic Stepdown Unit",
+        "after": "7700 Cardiology Stepdown Unit"
+      },
+      {
+        "field": "program_id",
+        "before": "prog_49327a9ed3",
+        "after": "prog_2e94847aae"
+      },
+      {
+        "field": "experience_requirement",
+        "before": "No experience required for new grad RNs; at least 1 year RN experience for experienced RNs.",
+        "after": "No experience required for new grad RNs."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Phenom jobDetail reports reqId 274634 atsStatus Open and postingStatus Open in live search-results?keywords=New%20Grad on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Duke University Health System - Duke University Hospital seeks to hire a New Graduate or Experienced Registered Nurse... No experience required for new grad RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0003",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "unit",
+        "before": "Intermediate / Med-Surg Stepdown Float Pool",
+        "after": "Float Pool"
+      },
+      {
+        "field": "program_id",
+        "before": "prog_49327a9ed3",
+        "after": "prog_2e94847aae"
+      },
+      {
+        "field": "experience_requirement",
+        "before": "Open to December, January, and February New Grads; average 14 weeks paid orientation for New Grads.",
+        "after": "Open to December, January and February New Grads; average 14 weeks for New Grads of paid orientation."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Phenom jobDetail reports reqId 276002 atsStatus Open and postingStatus Open in live search-results?keywords=New%20Grad on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad RN)-Open to December, January and February New Grads. Paid Training: On average 4 weeks for Experienced RN; on average 14 weeks for New Grads of paid orientation.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0004",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "unit",
+        "before": "Intermediate / Med-Surg Stepdown Float Pool",
+        "after": "Float Pool"
+      },
+      {
+        "field": "program_id",
+        "before": "prog_49327a9ed3",
+        "after": "prog_2e94847aae"
+      },
+      {
+        "field": "experience_requirement",
+        "before": "Open to December, January, and February New Grads; average 14 weeks paid orientation for New Grads.",
+        "after": "Open to December, January and February New Grads; average 14 weeks for New Grads of paid orientation."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Phenom jobDetail reports reqId 276002 atsStatus Open and postingStatus Open in live search-results?keywords=New%20Grad on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "Registered Nurse (New Grad RN)-Open to December, January and February New Grads. Paid Training: On average 4 weeks for Experienced RN; on average 14 weeks for New Grads of paid orientation.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0005",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "NEW",
+    "opportunity_id": "opp_d8ca9236f9",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276754/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort",
+        "excerpt": "Phenom jobDetail reports reqId 276754 postingStatus Open and postedDate 2026-12-07T21:24:30.000+0000.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276754/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort",
+        "excerpt": "New Grad RN Welcome - Clinical Nurse I - Emergency Department (February Cohort). Knowledge, Skills, Education, and Experience Required: A minimum of 100 hrs of ED Capstone or ED setting work experience.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0006",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_6aaf25acc2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/100396/new-grad-rn-inpatient-psych-psych-ed-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - Inpatient Psych & Psych ED previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0007",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_6aaf25acc2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/100396/new-grad-rn-inpatient-psych-psych-ed-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - Inpatient Psych & Psych ED previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0008",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_eeb933a8b9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - Heme Malignancy & Bone Marrow Transplant previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0009",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_eeb933a8b9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103755/new-grad-rn-heme-malignancy-bone-marrow-transplant-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - Heme Malignancy & Bone Marrow Transplant previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0010",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_f048d6f136",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - PCCU previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0011",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_f048d6f136",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104925/new-grad-rn-pccu-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - PCCU previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0012",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_b035adc253",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105017/new-grad-rn-ed-rotating-shift-nursing-new-grad-rn-us-dc-washington-sibley-memorial-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - ED (Rotating Shift) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0013",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b035adc253",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105017/new-grad-rn-ed-rotating-shift-nursing-new-grad-rn-us-dc-washington-sibley-memorial-hospital/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - ED (Rotating Shift) previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0014",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_b64b419821",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105061/new-grad-rn-m-s-to-icu-float-pool-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - M/S to ICU Float Pool previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0015",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b64b419821",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-08T13:13:13.001Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105061/new-grad-rn-m-s-to-icu-float-pool-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Direct job URL returned HTTP 410 Gone and requisition is absent from complete 13-job enumeration on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ on 2026-12-08.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Nursing New Grad RN job New Grad RN - M/S to ICU Float Pool previously verified eligible for new graduate RNs.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0016",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_b8d7708d79",
+    "changes": [
+      {
+        "field": "position_title",
+        "before": "New Grad RN - Emergency Department, 12 hr Nights (Bayview) November 30 Start date",
+        "after": "New Grad RN - Emergency Department, 12 hr Nights (Bayview)"
+      },
+      {
+        "field": "specialties",
+        "before": [
+          "Multiple Specialties",
+          "Med-Surg"
+        ],
+        "after": [
+          "Emergency Department"
+        ]
+      },
+      {
+        "field": "rn_license_requirement",
+        "before": "Maryland RN license or compact state license required upon hire.",
+        "after": "RN - Registered Nurse License (Required)."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "New graduate registered nurse opportunity.",
+        "after": "Prior work experience not required."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "JobPosting JSON-LD reports New Grad RN - Emergency Department, 12 hr Nights (Bayview) live HTTP 200 with datePosted 2026-12-08 and listed in jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "New Grad RN - Emergency Department, 12 hr Nights (Bayview). Prior work experience not required.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0017",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b8d7708d79",
+    "changes": [
+      {
+        "field": "position_title",
+        "before": "New Grad RN - Emergency Department, 12 hr Nights (Bayview) November 30 Start date",
+        "after": "New Grad RN - Emergency Department, 12 hr Nights (Bayview)"
+      },
+      {
+        "field": "specialties",
+        "before": [
+          "Multiple Specialties",
+          "Med-Surg"
+        ],
+        "after": [
+          "Emergency Department"
+        ]
+      },
+      {
+        "field": "rn_license_requirement",
+        "before": "Maryland RN license or compact state license required upon hire.",
+        "after": "RN - Registered Nurse License (Required)."
+      },
+      {
+        "field": "experience_requirement",
+        "before": "New graduate registered nurse opportunity.",
+        "after": "Prior work experience not required."
+      },
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "JobPosting JSON-LD reports New Grad RN - Emergency Department, 12 hr Nights (Bayview) live HTTP 200 with datePosted 2026-12-08 and listed in jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "New Grad RN - Emergency Department, 12 hr Nights (Bayview). Prior work experience not required.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0018",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "NEW",
+    "opportunity_id": "opp_b8a3c6f480",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76862",
+        "excerpt": "Oracle Cloud ecvz req 76862 verified live on 2026-12-08 with ExternalPostedStartDate 2026-12-07T21:04:59+00:00 and ExternalPostedEndDate 2026-12-09T21:04:00+00:00.",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "Adventist Health Nurse Residency Program: Becoming a new graduate nurse... Less than six months direct patient care experience (Bakersfield RN Resident program).",
+        "retrieved_at": "2026-12-08T13:12:58.660Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-08-daily_0019",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_68b0b8d170",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-08-daily_0020",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_ad1fb6abbb",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-08-daily_0021",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_b51f1a5f30",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-08-daily_0022",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_b29fc64c37",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-08-daily_0023",
+    "run_id": "2026-12-08-daily",
+    "at": "2026-12-08T13:13:13.001Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_5459b34090",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]

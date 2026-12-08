@@ -20354,5 +20354,796 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_001",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027",
+        "opportunity_id": "opp_b4a5537b8b"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP)",
+        "locations": [
+          {
+            "city": "San Francisco",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "Applicants must also have an active CA RN license four weeks prior to the start of the program.",
+        "license_required_by": "start",
+        "experience_requirement": "Candidates selected for the NNRTP will be classified as a Clinical Nurse 1 and must have less than six months of RN employment experience at the time of the program start date.",
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_url": "https://www.ucsfhealth.org/careers"
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree. Candidates selected for the NNRTP will be classified as a Clinical Nurse 1 and must have less than six months of RN employment experience at the time of the program start date.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The application period is Jan. 11-18",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "opening_date"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "start_date"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_002",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684139",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - ICU Float Pool (JHH)",
+        "unit": "ICU Float Pool",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "ICU",
+          "Critical Care",
+          "Float Pool"
+        ],
+        "source_posted_at": "2026-12-04T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105171/new-grad-rn-icu-float-pool-jhh-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/105171/new-grad-rn-icu-float-pool-jhh-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "program_start": {
+          "kind": "text",
+          "value": "February/March 2027"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105171/new-grad-rn-icu-float-pool-jhh-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 684139 (New Grad RN - ICU Float Pool (JHH)), posted 2026-12-04.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105171/new-grad-rn-icu-float-pool-jhh-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+          "excerpt": "The JHH ICU new grad RN is in orientation 24 weeks... Associate degree in Nursing required and nursing students and new grad nurses should apply if able to start in February or March.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_003",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "682699",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - General Surgery - Marburg 2",
+        "unit": "Marburg 2 - Medical / Surgical",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-11-18T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 682699 (New Grad RN - General Surgery - Marburg 2), posted 2026-11-18.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Nursing New Grad RN Job: New Grad RN - General Surgery - Marburg 2 at Johns Hopkins Medicine.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_004",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684050",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg Oncology to ED",
+        "unit": "Med/Surg Oncology to ED Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Emergency Department",
+          "Oncology",
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 684050 (New Grad RN - Bridge Program Med/Surg Oncology to ED), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_005",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "683344",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg Ortho to ICU",
+        "unit": "Med/Surg Ortho to ICU Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "ICU",
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 683344 (New Grad RN - Bridge Program Med/Surg Ortho to ICU), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104618/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_006",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "685260",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg to ICU",
+        "unit": "Med/Surg to ICU Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "ICU",
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 685260 (New Grad RN - Bridge Program Med/Surg to ICU), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_007",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "685261",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg to Labor and Delivery",
+        "unit": "Med/Surg to L&D Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "L&D",
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 685261 (New Grad RN - Bridge Program Med/Surg to Labor and Delivery), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_008",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684818",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Telemetry to ICU FT Nights",
+        "unit": "Telemetry to ICU Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "ICU",
+          "Telemetry"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 684818 (New Grad RN - Bridge Program Telemetry to ICU FT Nights), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_009",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684275",
+        "ats_provider": "talemetry",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg to ED",
+        "unit": "Med/Surg to ED Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Emergency Department",
+          "Med-Surg"
+        ],
+        "source_posted_at": "2026-12-07T00:00:00.000Z",
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland or Compact RN license required.",
+        "license_required_by": "start",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "program_start": {
+          "kind": "date",
+          "value": "2027-02-08"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Live HTTP 200 on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ for req 684275 (New Grad RN - Bridge Program Med/Surg to ED), posted 2026-12-07.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway to expand their nursing knowledge.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_010",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health Clear Lake; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health Clear Lake",
+        "hospital_id": "hosp_adv_clearlake"
+      },
+      "identifiers": {
+        "requisition_id": "76214",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Title is RN, Float, Full Time, Resident without explicit new-grad/residency language in the description."
+      },
+      "facts": {
+        "position_title": "RN, Float, Full Time, Resident",
+        "unit": "Float Pool",
+        "locations": [
+          {
+            "city": "Clearlake",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Float Pool"
+        ],
+        "source_posted_at": "2026-12-07T22:05:02+00:00",
+        "bsn_required": false,
+        "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required.",
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76214",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76214"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76214",
+          "excerpt": "Oracle Cloud ecvz req 76214 (RN, Float, Full Time, Resident) live on 2026-12-08 for Clearlake, CA.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76214",
+          "excerpt": "RN, Float (Resident) (AHCL) job description lists RN licensure required without explicit new graduate residency eligibility text.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Oracle req 76214 uses title \"RN, Float, Full Time, Resident\" without explicit new-grad Nurse Residency language; confirm whether it is a new-graduate residency opening."
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_011",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health Clear Lake; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health Clear Lake",
+        "hospital_id": "hosp_adv_clearlake"
+      },
+      "identifiers": {
+        "requisition_id": "76215",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "UNCERTAIN",
+        "note": "Title is RN, Float, Full Time, Resident without explicit new-grad/residency language in the description."
+      },
+      "facts": {
+        "position_title": "RN, Float, Full Time, Resident",
+        "unit": "Float Pool",
+        "locations": [
+          {
+            "city": "Clearlake",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Float Pool"
+        ],
+        "source_posted_at": "2026-12-07T22:11:59+00:00",
+        "bsn_required": false,
+        "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required.",
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76215",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76215"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76215",
+          "excerpt": "Oracle Cloud ecvz req 76215 (RN, Float, Full Time, Resident) live on 2026-12-08 for Clearlake, CA.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76215",
+          "excerpt": "RN, Float (Resident) (AHCL) job description lists RN licensure required without explicit new graduate residency eligibility text.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Oracle req 76215 uses title \"RN, Float, Full Time, Resident\" without explicit new-grad Nurse Residency language; confirm whether it is a new-graduate residency opening."
+      ]
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-08-daily_012",
+    "run_id": "2026-12-08-daily",
+    "created_at": "2026-12-08T13:13:13.001Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Loma Linda University Health",
+        "hospital_id": "hosp_lluh"
+      },
+      "identifiers": {
+        "program": "Loma Linda University Children's Health RN Residency",
+        "cohort": "57th Cohort",
+        "requisition_id": "LLUCH-57",
+        "ats_provider": "lluh",
+        "ats_tenant": "lluch",
+        "opportunity_id": null
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Loma Linda University Children's Health RN Residency - 57th Cohort",
+        "locations": [
+          {
+            "city": "Loma Linda",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Pediatrics",
+          "NICU",
+          "PICU"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2027-05-24T08:00:00-07:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2027-05-28T00:01:00-07:00"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-10-04"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Last day for CA RN license to be posted on BRN website: September 13, 2027.",
+        "license_required_by": "start",
+        "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply#cohort-57",
+        "application_url": "https://jobs.lluh.org/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://lluch.org/health-professionals/residency/rn-residency/how-apply",
+          "excerpt": "57th Cohort Hiring Timeline: Application Opens Monday, May 24, 2027, at 0800; Application Closes Friday, May 28, 2027, at 0001; Program Start Date October 4-8, 2027.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://lluch.org/health-professionals/residency/rn-residency",
+          "excerpt": "The LLU Children's Hospital RN Residency is designed for the new graduate nurse who wants to develop and build a strong foundation in clinical practice.",
+          "retrieved_at": "2026-12-08T13:12:58.660Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]
