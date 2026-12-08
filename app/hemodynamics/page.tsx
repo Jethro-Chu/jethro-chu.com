@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Tracing, Practice } from "./lessons";
 import styles from "./guide.module.css";
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function Hemodynamics() {
   return <main id="main" className={styles.page}><div className={styles.wrap}>
-    <header className={styles.header}><a href="/">Jethro Chu</a><nav aria-label="Guide sections"><a href="#waveforms">Waveforms</a><a href="#numbers">Numbers</a><a href="#practice">Practice</a></nav></header>
+    <header className={styles.header}><Link href="/">Jethro Chu</Link><nav aria-label="Guide sections"><a href="#waveforms">Waveforms</a><a href="#numbers">Numbers</a><a href="#practice">Practice</a></nav></header>
     <section className={styles.intro}><p className={styles.label}>Pulmonary artery catheterization</p><h1>Hemodynamics</h1><p>Follow a Swan-Ganz catheter through the right heart. Read the pressure at each stop, then put the numbers together.</p></section>
     <section id="waveforms"><h2>Read the waveform</h2><p className={styles.prompt}>Select a tracing to follow the catheter from the right atrium to the pulmonary artery. The final tracing shows the wedge measurement from a branch of that artery.</p><Tracing /></section>
     <section id="numbers" className={styles.section}><h2>Put the numbers together</h2><p>Start with filling pressure. Then ask how much blood moves forward and how much resistance it meets.</p>
