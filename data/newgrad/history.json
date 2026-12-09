@@ -26385,5 +26385,837 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-09-daily_0001",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_b8a3c6f480",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276862%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76862\" returned empty items and requisition 76862 is absent from complete CX_1 RN Resident search (16 of 16).",
+        "retrieved_at": "2026-12-09T15:16:55.375Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-09T13:36:21.917Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0002",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b8a3c6f480",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276862%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76862\" returned empty items and requisition 76862 is absent from complete CX_1 RN Resident search (16 of 16).",
+        "retrieved_at": "2026-12-09T15:16:55.375Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-09T13:36:21.917Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0003",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_e0e1e93065",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "Starting August 2026 applications will be open the 1 - 8 of each month (December 1-8, 2026 window passed on 2026-12-09 UTC; Oracle Mayo-US ById 396457 returned empty).",
+        "retrieved_at": "2026-12-09T13:36:19.533Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "The Rochester, Minnesota Nurse Residency Program: New graduate RNs are automatically enrolled in the Nurse Residency Program upon accepting a nursing position.",
+        "retrieved_at": "2026-12-09T13:36:19.533Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0004",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_e0e1e93065",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "Starting August 2026 applications will be open the 1 - 8 of each month (December 1-8, 2026 window passed on 2026-12-09 UTC; Oracle Mayo-US ById 396457 returned empty).",
+        "retrieved_at": "2026-12-09T13:36:19.533Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.mayoclinic.org/nurseresidencyprograms",
+        "excerpt": "The Rochester, Minnesota Nurse Residency Program: New graduate RNs are automatically enrolled in the Nurse Residency Program upon accepting a nursing position.",
+        "retrieved_at": "2026-12-09T13:36:19.533Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0005",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_d2d5ed5c2a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/new-graduate-nurse-residency-cardiology-klarman-9-boston-ma-jr108247/",
+        "excerpt": "The job you were looking for (ID JR108247) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0006",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_d2d5ed5c2a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/new-graduate-nurse-residency-cardiology-klarman-9-boston-ma-jr108247/",
+        "excerpt": "The job you were looking for (ID JR108247) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0007",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_ad1fb6abbb",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/nurse-residency-farr-9-medicine-telemetry-36hr-rotating-boston-ma-jr107354/",
+        "excerpt": "The job you were looking for (ID JR107354) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0008",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_ad1fb6abbb",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/nurse-residency-farr-9-medicine-telemetry-36hr-rotating-boston-ma-jr107354/",
+        "excerpt": "The job you were looking for (ID JR107354) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0009",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_7a58003b8c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/nurse-resident-rosenberg-7-neurosciences-36hr-rotating-boston-ma-jr108339/",
+        "excerpt": "The job you were looking for (ID JR108339) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0010",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_7a58003b8c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.bilh.org/jobs/nurse-resident-rosenberg-7-neurosciences-36hr-rotating-boston-ma-jr108339/",
+        "excerpt": "The job you were looking for (ID JR108339) is no longer available.",
+        "retrieved_at": "2026-12-09T15:39:05.000Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/",
+        "excerpt": "Beth Israel Deaconess Medical Center New Graduate Nurse Residency (newly licensed RN transition to practice).",
+        "retrieved_at": "2026-12-09T13:36:23.196Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0011",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Direct requisition URL returned HTTP 410 Gone on 2026-12-09.",
+        "retrieved_at": "2026-12-09T15:17:32.826Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0012",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5e1f79f537",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "excerpt": "Direct requisition URL returned HTTP 410 Gone on 2026-12-09.",
+        "retrieved_at": "2026-12-09T15:17:32.826Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0013",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_d8ca9236f9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276754/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-09T15:17:33.819Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0014",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_d8ca9236f9",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276754/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-09T15:17:33.819Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0015",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-09T15:17:33.710Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0016",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_fe27c601b2",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/job/276002/registered-nurse-new-grad-intermediate-med-surg-stepdown-units-float-pool",
+        "excerpt": "We're sorry… the job you are trying to apply for has been filled.",
+        "retrieved_at": "2026-12-09T15:17:33.710Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://careers.dukehealth.org/us/en/new-graduate-nurse-programs",
+        "excerpt": "Starting your journey as a new graduate nurse? Every new graduate nurse who joins us is automatically enrolled in the 12-month paid Nurse Residency Program.",
+        "retrieved_at": "2026-12-09T13:36:24.326Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0017",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_da8fc4bb99",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers/job/James-Cancer-Hospital-and-Solove-Research-Institute/Staff-Nurse--RN---Critical-Care-Oncology-New-Grad-Nurse-Residency-Program--The-James_R153527-1",
+        "excerpt": "Requisition R153527 absent from complete OSUCareers enumeration (74 of 74) and direct Workday requisition endpoint returned HTTP 403.",
+        "retrieved_at": "2026-12-09T15:40:46.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers/jobs",
+        "excerpt": "Staff Nurse (RN)- Critical Care Oncology New Grad Nurse Residency Program- The James (new grad residency).",
+        "retrieved_at": "2026-12-09T14:35:29.014Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0018",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_da8fc4bb99",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-09T17:28:53.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers/job/James-Cancer-Hospital-and-Solove-Research-Institute/Staff-Nurse--RN---Critical-Care-Oncology-New-Grad-Nurse-Residency-Program--The-James_R153527-1",
+        "excerpt": "Requisition R153527 absent from complete OSUCareers enumeration (74 of 74) and direct Workday requisition endpoint returned HTTP 403.",
+        "retrieved_at": "2026-12-09T15:40:46.000Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers/jobs",
+        "excerpt": "Staff Nurse (RN)- Critical Care Oncology New Grad Nurse Residency Program- The James (new grad residency).",
+        "retrieved_at": "2026-12-09T14:35:29.014Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0019",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_cbeaa5165d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 684275).",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "The Bridge Program provides new RN graduates with a structured pathway... New Grad RN - Bridge Program Med/Surg to ED.",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0020",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_cbeaa5165d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 684275).",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "The Bridge Program provides new RN graduates with a structured pathway... New Grad RN - Bridge Program Med/Surg to ED.",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0021",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 684818).",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "The Bridge Program provides new RN graduates with a structured pathway... New Grad RN - Bridge Program Telemetry to ICU FT Nights.",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0022",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 684818).",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "The Bridge Program provides new RN graduates with a structured pathway... New Grad RN - Bridge Program Telemetry to ICU FT Nights.",
+        "retrieved_at": "2026-12-09T15:17:31.735Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0023",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "REOPENED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Re-verified as OPEN.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 683972).",
+        "retrieved_at": "2026-12-09T15:17:33.032Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "We offer comprehensive training and orientation to help new grads learn oncology nursing. New Grad RN - Solid Tumor Oncology Unit.",
+        "retrieved_at": "2026-12-09T15:17:33.032Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0024",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "CLOSED",
+        "after": "OPEN"
+      }
+    ],
+    "reason": "Updated from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Re-verified live on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 683972).",
+        "retrieved_at": "2026-12-09T15:17:33.032Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "We offer comprehensive training and orientation to help new grads learn oncology nursing. New Grad RN - Solid Tumor Oncology Unit.",
+        "retrieved_at": "2026-12-09T15:17:33.032Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0025",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "NEW",
+    "opportunity_id": "opp_780d2df171",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Nurse Resident positions will be posted beginning December 1, 2026. Workday palomarhealth PH/jobs verified JR100867 (Nurse Resident - Surgery) active; Nurse Resident cohort will start February 22, 2027. Posting Date: 12/08/2026. Internal Closing Date: 12/14/2026.",
+        "retrieved_at": "2026-12-09T13:36:13.429Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs who have graduated from an accredited nursing program within the past 12 months and have less than 6 months of experience working as an RN.",
+        "retrieved_at": "2026-12-09T13:36:19.277Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-09-daily_0026",
+    "run_id": "2026-12-09-daily",
+    "at": "2026-12-09T17:28:53.855Z",
+    "type": "NEW",
+    "opportunity_id": "opp_0133102da7",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Nurse Resident positions will be posted beginning December 1, 2026. Workday palomarhealth PH/jobs verified JR100796 (Nurse Resident - Med Surg Tele OBS) active; Nurse Resident cohort will start February 22, 2027. Posting Date: 12/01/2026. Minimum Experience: 0 - 6 months in similar work.",
+        "retrieved_at": "2026-12-09T13:36:13.429Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs who have graduated from an accredited nursing program within the past 12 months and have less than 6 months of experience working as an RN.",
+        "retrieved_at": "2026-12-09T13:36:19.277Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]

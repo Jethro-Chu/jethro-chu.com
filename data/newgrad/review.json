@@ -21145,5 +21145,611 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_001",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health Glendale; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health Glendale",
+        "hospital_id": "hosp_adv_glendale"
+      },
+      "identifiers": {
+        "program": "Adventist Health Nurse Residency Program",
+        "requisition_id": "77099",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "RN Resident - Multiple Specialties",
+        "unit": "Multiple Specialties",
+        "locations": [
+          {
+            "city": "Glendale",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2026-12-08T22:40:15+00:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-11T22:45:00+00:00"
+        },
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77099",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77099"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277099%22,siteNumber=CX_1",
+          "excerpt": "Oracle CX_1 requisition 77099 (RN Resident - Multiple Specialties) active in Glendale, CA; ExternalPostedStartDate=2026-12-08T22:40:15+00:00, ExternalPostedEndDate=2026-12-11T22:45:00+00:00.",
+          "retrieved_at": "2026-12-09T15:16:55.398Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+          "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+          "retrieved_at": "2026-12-09T13:36:21.917Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_002",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health White Memorial; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health White Memorial",
+        "hospital_id": "hosp_adv_whitemem"
+      },
+      "identifiers": {
+        "program": "Adventist Health Nurse Residency Program",
+        "requisition_id": "77121",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "RN Resident - Multiple Specialties",
+        "unit": "Multiple Specialties",
+        "locations": [
+          {
+            "city": "Los Angeles",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties",
+          "Oncology",
+          "Telemetry",
+          "NICU",
+          "L&D",
+          "Emergency Department",
+          "Psychiatry"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2026-12-08T22:29:18+00:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-11T22:30:00+00:00"
+        },
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77121",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77121"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277121%22,siteNumber=CX_1",
+          "excerpt": "Oracle CX_1 requisition 77121 (RN Resident - Multiple Specialties) active in Los Angeles, CA; ExternalPostedStartDate=2026-12-08T22:29:18+00:00, ExternalPostedEndDate=2026-12-11T22:30:00+00:00.",
+          "retrieved_at": "2026-12-09T15:16:55.323Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+          "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+          "retrieved_at": "2026-12-09T13:36:21.917Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_003",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health White Memorial Montebello; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health White Memorial Montebello",
+        "hospital_id": "hosp_adv_montebello"
+      },
+      "identifiers": {
+        "program": "Adventist Health Nurse Residency Program",
+        "requisition_id": "77116",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "RN Resident - Telemetry",
+        "unit": "Telemetry",
+        "locations": [
+          {
+            "city": "Montebello",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Telemetry"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2026-12-09T01:09:30+00:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-14T01:15:00+00:00"
+        },
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77116",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77116"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277116%22,siteNumber=CX_1",
+          "excerpt": "Oracle CX_1 requisition 77116 (RN Resident - Telemetry) active in Montebello, CA; ExternalPostedStartDate=2026-12-09T01:09:30+00:00, ExternalPostedEndDate=2026-12-14T01:15:00+00:00.",
+          "retrieved_at": "2026-12-09T15:16:55.374Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+          "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+          "retrieved_at": "2026-12-09T13:36:21.917Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_004",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health White Memorial Montebello; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health White Memorial Montebello",
+        "hospital_id": "hosp_adv_montebello"
+      },
+      "identifiers": {
+        "program": "Adventist Health Nurse Residency Program",
+        "requisition_id": "77117",
+        "ats_provider": "oracle",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "RN Resident - Telemetry",
+        "unit": "Telemetry",
+        "locations": [
+          {
+            "city": "Montebello",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Telemetry"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2026-12-09T01:09:56+00:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-14T01:15:00+00:00"
+        },
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77117",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77117"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277117%22,siteNumber=CX_1",
+          "excerpt": "Oracle CX_1 requisition 77117 (RN Resident - Telemetry) active in Montebello, CA; ExternalPostedStartDate=2026-12-09T01:09:56+00:00, ExternalPostedEndDate=2026-12-14T01:15:00+00:00.",
+          "retrieved_at": "2026-12-09T15:16:55.347Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+          "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+          "retrieved_at": "2026-12-09T13:36:21.917Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_005",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Boston Medical Center",
+        "hospital_id": "hosp_bmc"
+      },
+      "identifiers": {
+        "program": "New Graduate RN Residency",
+        "requisition_id": "52192",
+        "ats_provider": "workday",
+        "ats_tenant": "bmc",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights)",
+        "unit": "5W Teaching & Innovation Unit",
+        "locations": [
+          {
+            "city": "Boston",
+            "state": "MA"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "application_open": {
+          "kind": "date",
+          "value": "2026-11-25"
+        },
+        "bsn_required": false,
+        "source_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+        "application_url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192"
+      },
+      "evidence": [
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "Workday BMC verified requisition 52192 (New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights)) active with startDate=2026-11-25.",
+          "retrieved_at": "2026-12-09T15:17:09.214Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-Registered-Nurse--5W-Teaching---Innovation-Unit--36-Hours--Nights-_52192",
+          "excerpt": "New Graduate Registered Nurse, 5W Teaching & Innovation Unit, 36 Hours (Nights) — Graduate of an accredited school of nursing with an Associate's degree or Baccalaureate degree in nursing (BSN).",
+          "retrieved_at": "2026-12-09T15:17:09.214Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_006",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "684050",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg Oncology to ED",
+        "unit": "Howard County Medical Center Med/Surg Oncology to ED Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Oncology",
+          "Emergency Department",
+          "Med-Surg"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/apply/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Listed on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 684050, Job ID 104675).",
+          "retrieved_at": "2026-12-09T15:17:31.735Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104675/new-grad-rn-bridge-program-med-surg-oncology-to-ed-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway...",
+          "retrieved_at": "2026-12-09T15:17:31.735Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_007",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "685260",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Bridge Program Med/Surg to ICU",
+        "unit": "Howard County Medical Center Med/Surg to ICU Bridge",
+        "locations": [
+          {
+            "city": "Columbia",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "ICU",
+          "Med-Surg"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/apply/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "Listed on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 685260, Job ID 105026).",
+          "retrieved_at": "2026-12-09T15:17:31.834Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/105026/new-grad-rn-bridge-program-med-surg-to-icu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+          "excerpt": "New Grad Residency Program Start Dates: February 8th & March 8th... The Bridge Program provides new RN graduates with a structured pathway...",
+          "retrieved_at": "2026-12-09T15:17:31.834Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_008",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "682699",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - General Surgery - Marburg 2",
+        "unit": "Marburg 2 General Surgery",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/apply/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Listed on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 682699, Job ID 104596).",
+          "retrieved_at": "2026-12-09T15:17:32.581Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/104596/new-grad-rn-general-surgery-marburg-2-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "New Grad RN - General Surgery - Marburg 2 — Applicants with an Associate's degree in nursing from an accredited nursing program may be considered.",
+          "retrieved_at": "2026-12-09T15:17:32.581Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_009",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "requisition_id": "673303",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Neuroscience",
+        "unit": "Neuroscience Unit (NSU) Neuro ICU Bridge",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Neuro ICU",
+          "Med-Surg"
+        ],
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "application_url": "https://jobs.hopkinsmedicine.org/apply/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "excerpt": "Listed on jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ with HTTP 200 and active Apply link (Requisition #: 673303, Job ID 103106).",
+          "retrieved_at": "2026-12-09T15:17:32.840Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103106/rn-ii-neurosciences-nursing-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "excerpt": "As a new graduate RN, you can start your training in our NSU unit with a pathway to get to the NCCU. New Grad RN - Neuroscience.",
+          "retrieved_at": "2026-12-09T15:17:32.840Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-09-daily_010",
+    "run_id": "2026-12-09-daily",
+    "created_at": "2026-12-09T17:28:53.855Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "opportunity_id": "opp_b4a5537b8b",
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP)",
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-12-09T13:36:20.548Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree and less than six months of RN employment experience.",
+          "retrieved_at": "2026-12-09T13:36:20.548Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]

@@ -922,5 +922,14 @@
     "program_id": "prog_2e94847aae",
     "label": "February Cohort",
     "program_start": null
+  },
+  {
+    "id": "cohort_524208cce2",
+    "program_id": "prog_3ffafd825b",
+    "label": "February 2027",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-02-22"
+    }
   }
 ]

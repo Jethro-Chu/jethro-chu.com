@@ -13077,5 +13077,228 @@
         "error": "Cloudflare JS challenge (\"Just a moment...\")"
       }
     ]
+  },
+  {
+    "run_id": "2026-12-09-daily",
+    "research_started_at": "2026-12-09T13:35:39.600Z",
+    "research_completed_at": "2026-12-09T15:17:33.819Z",
+    "ingested_at": "2026-12-09T17:28:53.855Z",
+    "sources_checked": 295,
+    "sources_ok": 272,
+    "findings_received": 79,
+    "published": 2,
+    "updated": 12,
+    "closed": 9,
+    "pending_review": 10,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_vanderbilt",
+        "url": "https://vumc.wd1.myworkdayjobs.com/wday/cxs/vumc/vumccareers/jobs",
+        "attempted_at": "2026-12-09T15:00:59.031Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Nurse Residency@0: HTTP 429; New Grad@0: HTTP 429"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/nurseresidency-ncal",
+        "attempted_at": "2026-12-09T13:36:18.514Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/nurseresidency-scal",
+        "attempted_at": "2026-12-09T13:36:18.514Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/nurse-residency-career",
+        "attempted_at": "2026-12-09T13:36:18.514Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/search-jobs/New%20Grad/California/641/3/6252001-5332921/37x25022/-119x75126/50/2",
+        "attempted_at": "2026-12-09T13:36:18.514Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance"
+      },
+      {
+        "source_id": "src_ucla",
+        "url": "https://uclahealth.avature.net/careers/SearchJobs?keyword=New+Grad",
+        "attempted_at": "2026-12-09T13:36:19.859Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1129)>"
+      },
+      {
+        "source_id": "src_ucla",
+        "url": "https://uclahealth.avature.net/careers/SearchJobs?keyword=Nurse+Residency",
+        "attempted_at": "2026-12-09T13:36:19.878Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1129)>"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/jobs/nursing/residency",
+        "attempted_at": "2026-12-09T13:36:20.001Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-12-09T13:36:20.008Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
+        "attempted_at": "2026-12-09T13:36:20.410Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.huntingtonhealth.org/education/residency-programs/nursing-residency/",
+        "attempted_at": "2026-12-09T13:36:20.645Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-12-09T13:36:20.689Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-12-09T13:36:20.797Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260",
+        "attempted_at": "2026-12-09T13:36:21.909Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://scvmc.scvh.org/careers/nursing/nurse-current-openings",
+        "attempted_at": "2026-12-09T13:36:21.917Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_regional_sj",
+        "url": "https://rmc.scvh.org/careers/nursing",
+        "attempted_at": "2026-12-09T13:36:22.081Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_alameda",
+        "url": "https://alameda-health-system-careers.hctsportals.com/search/nursing/jobs",
+        "attempted_at": "2026-12-09T13:36:22.258Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-12-09T13:36:22.367Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_enloe",
+        "url": "https://www.enloe.org/careers/",
+        "attempted_at": "2026-12-09T13:36:22.414Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-12-09T13:36:24.057Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/105027/new-grad-rn-bridge-program-med-surg-to-mcu-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "attempted_at": "2026-12-09T15:17:30.701Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 410"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/105171/new-grad-rn-icu-float-pool-jhh-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "attempted_at": "2026-12-09T15:17:31.917Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 410"
+      },
+      {
+        "source_id": "src_duke",
+        "url": "https://careers.dukehealth.org/us/en/job/274634/new-grad-or-experienced-registered-nurse-rn-cardiology-stepdown-7700",
+        "attempted_at": "2026-12-09T15:17:32.826Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": false,
+        "error": "HTTP 410"
+      }
+    ]
   }
 ]

@@ -1,16 +1,16 @@
 {
   "contract_version": "1.0.0",
-  "generated_at": "2026-12-08T13:13:13.001Z",
-  "last_research_attempt_at": "2026-12-08T13:12:58.660Z",
-  "last_successful_verification_at": "2026-12-08T13:13:13.001Z",
-  "last_published_at": "2026-12-08T13:13:24.197Z",
+  "generated_at": "2026-12-09T17:28:53.855Z",
+  "last_research_attempt_at": "2026-12-09T15:17:33.819Z",
+  "last_successful_verification_at": "2026-12-09T17:28:53.855Z",
+  "last_published_at": "2026-12-09T17:47:33.311Z",
   "counts": {
-    "opportunities": 138,
-    "open": 45,
+    "opportunities": 140,
+    "open": 41,
     "closing_soon": 0,
-    "pending_review": 315,
+    "pending_review": 325,
     "sources_active": 47,
     "sources_candidate": 39
   },
-  "coverage_note": "194 of 229 checked sources verified successfully in run 2026-12-08-daily."
+  "coverage_note": "272 of 295 checked sources verified successfully in run 2026-12-09-daily."
 }
