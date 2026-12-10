@@ -21751,5 +21751,191 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-10-daily_001",
+    "run_id": "2026-12-10-daily",
+    "created_at": "2026-12-10T19:01:14.855Z",
+    "state": "PENDING",
+    "reason": "Possible duplicate of an existing record (closely matching title); held for human decision instead of auto-creating.",
+    "finding": {
+      "employer": {
+        "name": "Johns Hopkins Medicine",
+        "hospital_id": "hosp_hopkins"
+      },
+      "identifiers": {
+        "program": "Johns Hopkins Nurse Residency Program",
+        "cohort": null,
+        "requisition_id": "674030",
+        "ats_provider": "jhmi",
+        "ats_tenant": "hopkins",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "New Grad RN - Neurosurgical IMC & Brain Rescue",
+        "unit": "Zayed 12 West",
+        "locations": [
+          {
+            "city": "Baltimore",
+            "state": "MD"
+          }
+        ],
+        "specialties": [
+          "Critical Care",
+          "Neuro ICU"
+        ],
+        "bsn_required": false,
+        "rn_license_requirement": "Active Maryland RN license is required; BLS certification required.",
+        "license_required_by": "hire",
+        "experience_requirement": "1 year of RN work experience preferred; ADN required (must enroll in BSN/MSN within 1 year of hire).",
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103482/rn-ii-neurosurgical-imc-brain-rescue-nursing-us-md-baltimore-johns-hopkins-hospital/",
+        "application_url": "https://jobs.hopkinsmedicine.org/job/103482/rn-ii-neurosurgical-imc-brain-rescue-nursing-us-md-baltimore-johns-hopkins-hospital/"
+      },
+      "evidence": [
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103482/rn-ii-neurosurgical-imc-brain-rescue-nursing-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Requisition #: 674030 Location: Johns Hopkins Hospital, Baltimore, MD 21287 Category: Nursing New Grad RN Schedule: Night Shift.",
+          "retrieved_at": "2026-12-10T17:48:36.468Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://jobs.hopkinsmedicine.org/job/103482/rn-ii-neurosurgical-imc-brain-rescue-nursing-us-md-baltimore-johns-hopkins-hospital/",
+          "excerpt": "Category: Nursing New Grad RN — New Grad RN - Neurosurgical IMC & Brain Rescue (1 year of RN work experience preferred).",
+          "retrieved_at": "2026-12-10T17:48:36.468Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-10-daily_002",
+    "run_id": "2026-12-10-daily",
+    "created_at": "2026-12-10T19:01:14.855Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Adventist Health Simi Valley; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Adventist Health Simi Valley",
+        "hospital_id": "hosp_adv_simivalley"
+      },
+      "identifiers": {
+        "program": "Adventist Health Nurse Residency Program",
+        "cohort": null,
+        "requisition_id": "76544",
+        "ats_provider": "oraclecloud",
+        "ats_tenant": "ecvz",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "RN Resident, Telemetry - Full Time, Night Shift",
+        "locations": [
+          {
+            "city": "Simi Valley",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Telemetry"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2026-12-10T01:14:18+00:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2026-12-13T01:15:00+00:00"
+        },
+        "bsn_required": false,
+        "rn_license_requirement": "Registered Nurse (RN) licensure in the state of practice: Required; AHA-ACLS, AHA-BLS, NIHSS required.",
+        "license_required_by": "hire",
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76544",
+        "application_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76544"
+      },
+      "evidence": [
+        {
+          "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276544%22,siteNumber=CX_1",
+          "excerpt": "Oracle CX_1 requisition 76544 (RN Resident, Telemetry - Full Time, Night Shift) in Simi Valley, CA active; ExternalPostedStartDate=2026-12-10T01:14:18+00:00, ExternalPostedEndDate=2026-12-13T01:15:00+00:00.",
+          "retrieved_at": "2026-12-10T17:48:26.077Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+          "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+          "retrieved_at": "2026-12-10T15:32:53.514Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-10-daily_003",
+    "run_id": "2026-12-10-daily",
+    "created_at": "2026-12-10T19:01:14.855Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "UCSF Health",
+        "hospital_id": "hosp_ucsf"
+      },
+      "identifiers": {
+        "opportunity_id": "opp_b4a5537b8b",
+        "program": "New Nurse Residency Training Program (NNRTP)",
+        "cohort": "Spring 2027"
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Official UCSF page uses phrasing 'newly and soon to be graduated RNs' with less than six months of RN employment experience."
+      },
+      "facts": {
+        "position_title": "New Nurse Residency Training Program (NNRTP)",
+        "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+        "application_open": {
+          "kind": "date",
+          "value": "2027-01-11"
+        },
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-18"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-04-12"
+        }
+      },
+      "evidence": [
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "UCSF will be offering a Spring 2027 Cohort that will commence on April 12. The application period is Jan. 11-18 and a virtual information session is scheduled for Dec. 8.",
+          "retrieved_at": "2026-12-10T15:32:48.422Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://hr.ucsf.edu/learning/career-professional-development/registered-nurse-training-programs",
+          "excerpt": "The New Nurse Residency Training Program (NNRTP) is designed for newly and soon to be graduated RNs with an ASN, BSN or MSN degree and less than six months of RN employment experience at the time of the program start date.",
+          "retrieved_at": "2026-12-10T15:32:48.422Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "UCSF official page states 'newly and soon to be graduated RNs' rather than literal 'new grad' keyword; human review needed to reopen opp_b4a5537b8b for Spring 2027."
+      ]
+    },
+    "decision": null
   }
 ]

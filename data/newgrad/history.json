@@ -27217,5 +27217,879 @@
         "claim": "eligibility"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0001",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_8471d40c17",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76571\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76571 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:17.971Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0002",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_8471d40c17",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276571%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76571\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76571 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:17.971Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0003",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_076844f71d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276566%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76566\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76566 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:19.631Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0004",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_076844f71d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276566%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76566\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76566 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:19.631Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0005",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_1a72f22e65",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276573%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76573\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76573 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:19.911Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0006",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_1a72f22e65",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276573%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76573\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76573 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:19.911Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0007",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_c3d5d7900a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276574%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76574\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76574 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.120Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0008",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_c3d5d7900a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276574%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76574\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76574 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.120Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0009",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_77170ad97a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276686%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76686\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76686 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.373Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0010",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_77170ad97a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276686%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76686\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76686 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.373Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0011",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_008c0fa6c0",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276576%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76576\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76576 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.613Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0012",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_008c0fa6c0",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276576%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76576\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76576 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.613Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0013",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_ed3416f776",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276572%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76572\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76572 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.910Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0014",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_ed3416f776",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276572%22,siteNumber=CX_1",
+        "excerpt": "Oracle Recruiting ById;Id=\"76572\" returned empty items, ExternalPostedEndDate 2026-12-10T00:00:00+00:00 elapsed, and requisition 76572 is absent from complete CX_1 RN Resident search (85 of 85).",
+        "retrieved_at": "2026-12-10T16:29:20.910Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0015",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/104342/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Solid Tumor Oncology Unit in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0016",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_0ba8fa103d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/104342/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Solid Tumor Oncology Unit in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0017",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_cbeaa5165d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/104486/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Bridge Program Med/Surg to ED in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0018",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_cbeaa5165d",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/104486/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Bridge Program Med/Surg to ED in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0019",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/105057/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Bridge Program Telemetry to ICU FT Nights in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0020",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_18e6fa4451",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Direct job URL /job/105057/ returned HTTP 410 Gone and posting is absent from complete jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/ listing (pages 1 and 2).",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "New Grad RN - Bridge Program Telemetry to ICU FT Nights in Johns Hopkins Nursing New Grad RN program for new graduate RNs.",
+        "retrieved_at": "2026-12-10T15:32:54.367Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0021",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_68b0b8d170",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Southern California Cohort 1 External Applications: December 7th, 2026 – December 9th, 2026 (Applications close at 8:59 PM PT); published deadline has elapsed.",
+        "retrieved_at": "2026-12-10T15:32:51.108Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Kaiser Permanente National RN Residency at Southern California and Hawaii program for newly licensed / new graduate registered nurses.",
+        "retrieved_at": "2026-12-10T15:32:51.108Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0022",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_68b0b8d170",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-10T19:01:14.855Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Southern California Cohort 1 External Applications: December 7th, 2026 – December 9th, 2026 (Applications close at 8:59 PM PT); published deadline has elapsed.",
+        "retrieved_at": "2026-12-10T15:32:51.108Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Kaiser Permanente National RN Residency at Southern California and Hawaii program for newly licensed / new graduate registered nurses.",
+        "retrieved_at": "2026-12-10T15:32:51.108Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0023",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_27f523fd47",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-10-daily_0024",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_b29fc64c37",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-10-daily_0025",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_9230a83b45",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-10-daily_0026",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_4dbe7c89e1",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-10-daily_0027",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_746f786f0e",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-10-daily_0028",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "NEW",
+    "opportunity_id": "opp_782552a96c",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://www.commonspirit.careers/job/red-bluff/national-resident-rn/35300/104407783616",
+        "excerpt": "National Resident RN Red Bluff, California St Elizabeth Community Hospital. Employment Type: Full Time Department: Medical Acute Requisition ID: 2026-513715 Category: New Grad Nursing Shift: Night.",
+        "retrieved_at": "2026-12-10T17:48:24.990Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.commonspirit.careers/job/red-bluff/national-resident-rn/35300/104407783616",
+        "excerpt": "Category: New Grad Nursing. Required Associates Of Science Nursing and 0-12 months of professional nursing (RN) experience, upon hire and Registered Nurse: CA, upon hire.",
+        "retrieved_at": "2026-12-10T17:48:24.990Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-10-daily_0029",
+    "run_id": "2026-12-10-daily",
+    "at": "2026-12-10T19:01:14.855Z",
+    "type": "NEW",
+    "opportunity_id": "opp_ff003be4c6",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277092%22,siteNumber=CX_1",
+        "excerpt": "Oracle CX_1 requisition 77092 (RN Resident Med Surg 3 East - Full Time, Night Shift) in Marysville, CA active; ExternalPostedStartDate=2026-12-09T18:32:09+00:00, ExternalPostedEndDate=2026-12-16T18:32:00+00:00.",
+        "retrieved_at": "2026-12-10T17:48:25.577Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-10T15:32:53.514Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]
