@@ -724,5 +724,11 @@
     "hospital_id": "hosp_adv_bakersfield",
     "name": "Adventist Health Nurse Residency Program",
     "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76862"
+  },
+  {
+    "id": "prog_f947d86350",
+    "hospital_id": "hosp_hopkins",
+    "name": "Johns Hopkins New Grad RN",
+    "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/"
   }
 ]

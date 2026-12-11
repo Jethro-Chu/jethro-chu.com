@@ -28091,5 +28091,235 @@
         "claim": "eligibility"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0001",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_8cfdc7fc5c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-11T16:26:38.631Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276687%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76687 returned empty items [] after its published deadline 2026-12-11T14:10:00+00:00 elapsed.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76687 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0002",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_8cfdc7fc5c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-11T16:26:38.631Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276687%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76687 returned empty items [] after its published deadline 2026-12-11T14:10:00+00:00 elapsed.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76687 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0003",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_79d9672e6a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-11T16:26:38.631Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276679%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76679 returned empty items [] after its published deadline 2026-12-11T14:13:00+00:00 elapsed.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76679 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0004",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_79d9672e6a",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-11T16:26:38.631Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276679%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76679 returned empty items [] after its published deadline 2026-12-11T14:13:00+00:00 elapsed.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76679 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0005",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "NEW",
+    "opportunity_id": "opp_7fd1e64d7f",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276885%22,siteNumber=CX_1",
+        "excerpt": "Oracle CX_1 requisition 76885 active: RN Resident ED, February 2027 Cohort, Sonora, CA, ExternalPostedStartDate 2026-12-10T16:57:23+00:00.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is a structured orientation and professional development program designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276885%22,siteNumber=CX_1",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "education"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276885%22,siteNumber=CX_1",
+        "excerpt": "Registered Nurse (RN) licensure in the state of practice: Required; Basic Life Support (BLS), AHA-ACLS or ARC-ALS, and AHA-PALS or ARC-PALS: Required.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "license"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-11-daily_0006",
+    "run_id": "2026-12-11-daily",
+    "at": "2026-12-11T16:26:38.631Z",
+    "type": "NEW",
+    "opportunity_id": "opp_5ca62d7377",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "New Grad RN - Critical Care, 12 hour nights (HCMC), Requisition #: 663580, Johns Hopkins Howard County Medical Center, Columbia, MD 21044 — Apply active.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Category: Nursing New Grad RN. Qualifications: Associate's degree in nursing (ADN) (Required), Bachelor of Science in nursing (BSN) (Preferred)... Prior work experience not required.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Prior work experience not required; Experience working in a Hospital setting as an LPN, or a PCT.",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "experience"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "RN - Registered Nurse License Upon Hire (Required); CPR - Basic CPR (Required).",
+        "retrieved_at": "2026-12-11T16:26:19.037Z",
+        "claim": "license"
+      }
+    ]
   }
 ]

@@ -13622,5 +13622,246 @@
         "error": "HTTP 410"
       }
     ]
+  },
+  {
+    "run_id": "2026-12-11-daily",
+    "research_started_at": "2026-12-11T14:45:47.521Z",
+    "research_completed_at": "2026-12-11T16:26:19.037Z",
+    "ingested_at": "2026-12-11T16:26:38.631Z",
+    "sources_checked": 242,
+    "sources_ok": 217,
+    "findings_received": 53,
+    "published": 2,
+    "updated": 2,
+    "closed": 2,
+    "pending_review": 0,
+    "rejected": 0,
+    "failed_checks": [
+      {
+        "source_id": "src_vanderbilt",
+        "url": "https://vumc.wd1.myworkdayjobs.com/wday/cxs/vumc/vumccareers/jobs",
+        "attempted_at": "2026-12-11T14:48:57.603Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Nurse Residency@0: HTTP 429; New Grad@0: HTTP 429"
+      },
+      {
+        "source_id": "src_marinhealth",
+        "url": "https://mymarinhealth.wd5.myworkdayjobs.com/wday/cxs/mymarinhealth/MHCareers/jobs",
+        "attempted_at": "2026-12-11T14:50:58.444Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Nurse Residency@0: HTTP 429; New Grad@0: HTTP 429"
+      },
+      {
+        "source_id": "src_ucla",
+        "url": "https://uclahealth.avature.net/careers/SearchJobs?keyword=New+Grad",
+        "attempted_at": "2026-12-11T14:45:47.524Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "curl: (35) LibreSSL/3.3.6: error:1401E438:SSL routines:CONNECT_CR_FINISHED:tlsv1 alert internal error"
+      },
+      {
+        "source_id": "src_ucla",
+        "url": "https://uclahealth.avature.net/careers/SearchJobs?keyword=Nurse+Residency",
+        "attempted_at": "2026-12-11T14:45:47.526Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "curl: (35) LibreSSL/3.3.6: error:1401E438:SSL routines:CONNECT_CR_FINISHED:tlsv1 alert internal error"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/nurseresidency-ncal",
+        "attempted_at": "2026-12-11T14:45:47.537Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance (0 search results displayed)"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/nurseresidency-scal",
+        "attempted_at": "2026-12-11T14:45:47.542Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance (0 search results displayed)"
+      },
+      {
+        "source_id": "src_kaiser",
+        "url": "https://www.kaiserpermanentejobs.org/search-jobs/New%20Grad/California/641/3/6252001-5332921/37x25022/-119x75126/50/2",
+        "attempted_at": "2026-12-11T14:45:47.679Z",
+        "retrieved_at": null,
+        "outcome": "temporarily_unavailable",
+        "coverage_complete": false,
+        "error": "Careers site undergoing maintenance (0 search results displayed)"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/jobs/nursing/residency",
+        "attempted_at": "2026-12-11T14:45:47.904Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_ucdavis",
+        "url": "https://hr.ucdavis.edu/departments/hr/nurse-recruitment/nurse-residency-program",
+        "attempted_at": "2026-12-11T14:45:47.920Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_cityofhope",
+        "url": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/nursing/alan-marlene-norton",
+        "attempted_at": "2026-12-11T14:45:48.325Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_huntington",
+        "url": "https://www.huntingtonhealth.org/education/residency-programs/nursing-residency/",
+        "attempted_at": "2026-12-11T14:45:48.540Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://www.chla.org/rn-residency-pediatrics",
+        "attempted_at": "2026-12-11T14:45:48.572Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_chla",
+        "url": "https://jobs.chla.org/",
+        "attempted_at": "2026-12-11T14:45:48.679Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_penn",
+        "url": "https://careers.pennmedicine.org/pages/nursing",
+        "attempted_at": "2026-12-11T14:45:51.835Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_goodsam_sj",
+        "url": "https://careers.hcahealthcare.com/pages/good-samaritan-hospital?bid=5260",
+        "attempted_at": "2026-12-11T14:45:53.004Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_scvmc",
+        "url": "https://scvmc.scvh.org/careers/nursing/nurse-current-openings",
+        "attempted_at": "2026-12-11T14:45:53.099Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_regional_sj",
+        "url": "https://rmc.scvh.org/careers/nursing",
+        "attempted_at": "2026-12-11T14:45:53.200Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_alameda",
+        "url": "https://alameda-health-system-careers.hctsportals.com/search/nursing/jobs",
+        "attempted_at": "2026-12-11T14:45:53.247Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_barton",
+        "url": "https://www.bartonhealth.org/careers/",
+        "attempted_at": "2026-12-11T14:45:53.365Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_enloe",
+        "url": "https://www.enloe.org/careers/",
+        "attempted_at": "2026-12-11T14:45:53.397Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403"
+      },
+      {
+        "source_id": "src_bmc",
+        "url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Graduate-RN-Residency--Cardiac--Medical-IMCU--Day--Nights---March-2027-_51757",
+        "attempted_at": "2026-12-11T16:26:19.037Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 S22 permission denied"
+      },
+      {
+        "source_id": "src_bmc",
+        "url": "https://bmc.wd1.myworkdayjobs.com/wday/cxs/bmc/BMC/job/Boston/New-Grad-RN-Residency--5W-Teaching-and-Innovation-Unit--36-Hours--Day--Night--Every-Third-Weekend-_52194",
+        "attempted_at": "2026-12-11T16:26:19.037Z",
+        "retrieved_at": null,
+        "outcome": "blocked",
+        "coverage_complete": false,
+        "error": "HTTP 403 S22 permission denied"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/104342/new-grad-rn-solid-tumor-oncology-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "attempted_at": "2026-12-11T16:26:19.037Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 This job is no longer available"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/104486/rn-med-surg-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "attempted_at": "2026-12-11T16:26:19.037Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 This job is no longer available"
+      },
+      {
+        "source_id": "src_hopkins",
+        "url": "https://jobs.hopkinsmedicine.org/job/105057/new-grad-rn-bridge-program-telemetry-to-icu-ft-nights-nursing-new-grad-rn-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "attempted_at": "2026-12-11T16:26:19.037Z",
+        "retrieved_at": null,
+        "outcome": "not_found",
+        "coverage_complete": true,
+        "error": "HTTP 410 This job is no longer available"
+      }
+    ]
   }
 ]
