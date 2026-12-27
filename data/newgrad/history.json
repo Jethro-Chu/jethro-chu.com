@@ -29206,5 +29206,99 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-26-cycle2_0001",
+    "run_id": "2026-12-26-cycle2",
+    "at": "2026-12-27T00:05:46.357Z",
+    "type": "NEW",
+    "opportunity_id": "opp_9af6c08b00",
+    "changes": null,
+    "reason": "First published from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/wp-content/uploads/sites/3487/2026/08/Calendar-2027-program-dates-for-Careers-Site-Home-Page-Link_Final_8.2026.pdf",
+        "excerpt": "2027 New Graduate RN Residency Program Dates: Program Start 2027-08-09, Application Dates All others: 2027-04-18 at 12 p.m. PST - 2027-04-20 at 11:59 p.m. PST.",
+        "retrieved_at": "2026-12-26T23:52:16.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps system-wide New Graduate RN Training Program is a 40-week training and development program for recent RN graduates with six months or less of RN experience.",
+        "retrieved_at": "2026-12-26T23:49:22.810Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-cycle2_0002",
+    "run_id": "2026-12-26-cycle2",
+    "at": "2026-12-27T00:05:46.357Z",
+    "type": "NEW",
+    "opportunity_id": "opp_86c720fa7e",
+    "changes": null,
+    "reason": "First published from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://careers.scripps.org/wp-content/uploads/sites/3487/2026/08/Calendar-2027-program-dates-for-Careers-Site-Home-Page-Link_Final_8.2026.pdf",
+        "excerpt": "2027 New Graduate RN Residency Program Dates: Program Start 2027-10-18, Application Dates All others: 2027-06-20 at 12 p.m. PST - 2027-06-22 at 11:59 p.m. PST.",
+        "retrieved_at": "2026-12-26T23:52:16.000Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://careers.scripps.org/training-programs/new-grads-rn/",
+        "excerpt": "Scripps system-wide New Graduate RN Training Program is a 40-week training and development program for recent RN graduates with six months or less of RN experience.",
+        "retrieved_at": "2026-12-26T23:49:22.810Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-cycle2_0003",
+    "run_id": "2026-12-26-cycle2",
+    "at": "2026-12-27T00:05:46.357Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_bc9f9dd408",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-26-cycle2_0004",
+    "run_id": "2026-12-26-cycle2",
+    "at": "2026-12-27T00:05:46.357Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_f8be7c648c",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-26-cycle2_0005",
+    "run_id": "2026-12-26-cycle2",
+    "at": "2026-12-27T00:05:46.357Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_d7bd57d3e1",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]
