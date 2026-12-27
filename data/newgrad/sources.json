@@ -343,11 +343,12 @@
     "label": "Mount Sinai Health System careers",
     "urls": [
       "https://careers.mountsinai.org/",
-      "https://www.mountsinai.org/about/careers"
+      "https://www.mountsinai.org/about/careers",
+      "https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/"
     ],
     "status": "active",
     "shared_board": null,
-    "notes": "Verified official Mount Sinai Nurse Residency and New Graduate RN Fellowships portals."
+    "notes": "Verified official Mount Sinai Nurse Residency, New Graduate RN Fellowships, and Oracle Cloud HCM (ejis) ATS portals."
   },
   {
     "id": "src_northwell",

@@ -29300,5 +29300,37 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-27-daily_0001",
+    "run_id": "2026-12-27-daily",
+    "at": "2026-12-27T14:26:54.745Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_5459b34090",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-27-daily_0002",
+    "run_id": "2026-12-27-daily",
+    "at": "2026-12-27T14:26:54.745Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_0dfd7b3e34",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]

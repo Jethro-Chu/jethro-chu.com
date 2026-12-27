@@ -22423,5 +22423,240 @@
       "uncertainties": null
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-27-daily_001",
+    "run_id": "2026-12-27-daily",
+    "created_at": "2026-12-27T14:26:54.745Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Intermountain Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Intermountain Health",
+        "hospital_id": "hosp_intermountain"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "cohort": "Spring 2027",
+        "requisition_id": "R189796-1",
+        "ats_provider": "workday",
+        "ats_tenant": "imh",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Candidate source pending activation."
+      },
+      "facts": {
+        "position_title": "New Graduate Nurse Residency Spring Cohort Med Surg ICU Hybrid",
+        "locations": [
+          {
+            "city": "Miles City",
+            "state": "MT"
+          }
+        ],
+        "specialties": [
+          "Med-Surg",
+          "ICU"
+        ],
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-27"
+        },
+        "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Holy-Rosary-Hospital/New-Graduate-Nurse-Residency-Spring-Cohort_R189796-1"
+      },
+      "evidence": [
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Holy-Rosary-Hospital/New-Graduate-Nurse-Residency-Spring-Cohort_R189796-1",
+          "excerpt": "Workday posting R189796-1 at Holy Rosary Hospital verified open 2026-12-27, posted 6 Days Ago, endDate 2027-01-27.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Holy-Rosary-Hospital/New-Graduate-Nurse-Residency-Spring-Cohort_R189796-1",
+          "excerpt": "An RN with more than one year of nursing experience is not required to attend the nurse residency program and should apply to Experienced RN positions only. #newgradRN",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-27-daily_002",
+    "run_id": "2026-12-27-daily",
+    "created_at": "2026-12-27T14:26:54.745Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Intermountain Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Intermountain Health",
+        "hospital_id": "hosp_intermountain"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "cohort": null,
+        "requisition_id": "R192716",
+        "ats_provider": "workday",
+        "ats_tenant": "imh",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Candidate source pending activation."
+      },
+      "facts": {
+        "position_title": "New Grad RN Acuity Adaptable",
+        "locations": [
+          {
+            "city": "Wheat Ridge",
+            "state": "CO"
+          }
+        ],
+        "specialties": [
+          "Telemetry"
+        ],
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-27"
+        },
+        "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716"
+      },
+      "evidence": [
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716",
+          "excerpt": "Workday posting R192716 at Intermountain Health Lutheran Hospital verified open 2026-12-27, posted 12 Days Ago, endDate 2027-01-27.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716",
+          "excerpt": "New graduate nurses hired into this position are automatically enrolled in Intermountain Health's one-year Nurse Residency Program.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-27-daily_003",
+    "run_id": "2026-12-27-daily",
+    "created_at": "2026-12-27T14:26:54.745Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Intermountain Health; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Intermountain Health",
+        "hospital_id": "hosp_intermountain"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "cohort": null,
+        "requisition_id": "R189679",
+        "ats_provider": "workday",
+        "ats_tenant": "imh",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Candidate source pending activation."
+      },
+      "facts": {
+        "position_title": "New Graduate RN Surgical",
+        "locations": [
+          {
+            "city": "Grand Junction",
+            "state": "CO"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "application_close": {
+          "kind": "date",
+          "value": "2027-01-31"
+        },
+        "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/New-Graduate-RN-Surgical_R189679"
+      },
+      "evidence": [
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/New-Graduate-RN-Surgical_R189679",
+          "excerpt": "Workday posting R189679 at St Mary's Regional Hospital verified open 2026-12-27, posted 6 Days Ago, endDate 2027-01-31.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/New-Graduate-RN-Surgical_R189679",
+          "excerpt": "New Graduate RN Surgical position at Intermountain Health St Mary's Regional Hospital.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-27-daily_004",
+    "run_id": "2026-12-27-daily",
+    "created_at": "2026-12-27T14:26:54.745Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Houston Methodist; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Houston Methodist",
+        "hospital_id": "hosp_houstonmethodist"
+      },
+      "identifiers": {
+        "program": "Nurse Residency Program",
+        "cohort": null,
+        "requisition_id": "JR-20294",
+        "ats_provider": "workday",
+        "ats_tenant": "houstonmethodist",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Candidate source pending activation."
+      },
+      "facts": {
+        "position_title": "Registered Nurse I Graduate Nurse (ADN) 2 East",
+        "locations": [
+          {
+            "city": "Baytown",
+            "state": "TX"
+          }
+        ],
+        "specialties": [
+          "Med-Surg"
+        ],
+        "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Baytown---Main-Hospital/Registered-Nurse-I-Graduate-Nurse--ADN--2-East_JR-20294"
+      },
+      "evidence": [
+        {
+          "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Baytown---Main-Hospital/Registered-Nurse-I-Graduate-Nurse--ADN--2-East_JR-20294",
+          "excerpt": "Workday posting JR-20294 at HM Baytown - Main Hospital verified open 2026-12-27, posted 10 Days Ago.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Baytown---Main-Hospital/Registered-Nurse-I-Graduate-Nurse--ADN--2-East_JR-20294",
+          "excerpt": "Registered Nurse I (RN) position is a licensed staff nurse, may be an entry level nurse, functions at the Novice to Advanced Beginner stage.",
+          "retrieved_at": "2026-12-27T13:09:08.976Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": [
+        "Eligibility text states 'may be an entry level nurse' without using explicit 'new grad' phrase; candidate source pending activation."
+      ]
+    },
+    "decision": null
   }
 ]
