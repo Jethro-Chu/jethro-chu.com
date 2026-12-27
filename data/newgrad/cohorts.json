@@ -937,5 +937,14 @@
     "program_id": "prog_95a75b4a60",
     "label": "February 2027",
     "program_start": null
+  },
+  {
+    "id": "cohort_929e7625cd",
+    "program_id": "prog_628f601042",
+    "label": "Spring 2027",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-04-05"
+    }
   }
 ]

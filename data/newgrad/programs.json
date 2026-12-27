@@ -730,5 +730,11 @@
     "hospital_id": "hosp_hopkins",
     "name": "Johns Hopkins New Grad RN",
     "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/"
+  },
+  {
+    "id": "prog_628f601042",
+    "hospital_id": "hosp_keck",
+    "name": "Versant RN Residency",
+    "source_url": "https://www.keckmedicine.org/careers/"
   }
 ]

@@ -28321,5 +28321,890 @@
         "claim": "license"
       }
     ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0001",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "NEW",
+    "opportunity_id": "opp_eaebe9ca5f",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277656%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById confirmed RN Resident, Pediatrics, Full Time, Night (77656) active in San Luis Obispo, CA; ExternalPostedStartDate=2026-12-22T01:04:23+00:00, ExternalPostedEndDate=2026-12-29T01:04:00+00:00.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277656%22,siteNumber=CX_1",
+        "excerpt": "ExternalPostedEndDate=2026-12-29T01:04:00+00:00",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "deadline"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277656%22,siteNumber=CX_1",
+        "excerpt": "Bachelor's Degree in Nursing (BSN): Preferred; Registered Nurse (RN) licensure in the state of practice: Required.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "education"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0002",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "NEW",
+    "opportunity_id": "opp_2b4be3e35e",
+    "changes": null,
+    "reason": "First published from run evidence (OPEN).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105637/new-grad-rn-med-tele-hospitalist-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "New Grad RN - Med Tele Hospitalist Unit, Requisition #: 684131, Johns Hopkins Hospital, Baltimore, MD 21287 — Apply active.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105637/new-grad-rn-med-tele-hospitalist-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Category: Nursing New Grad RN. Requirements: New grad RN's should apply. Baccalaureate degree, in nursing from an accredited School of Nursing, preferred. Applicants with an Associate Degree in nursing will be considered.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105637/new-grad-rn-med-tele-hospitalist-unit-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-hospital/",
+        "excerpt": "Active Maryland RN or Compact License at time of hire; Active BLS via AHA, American Red Cross or Military Training Network at time of hire.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "license"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0003",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_746f786f0e",
+    "changes": [
+      {
+        "field": "application_open",
+        "before": null,
+        "after": {
+          "kind": "date",
+          "value": "2027-01-04"
+        }
+      },
+      {
+        "field": "application_close",
+        "before": null,
+        "after": {
+          "kind": "date",
+          "value": "2027-01-10"
+        }
+      },
+      {
+        "field": "program_start",
+        "before": null,
+        "after": {
+          "kind": "date",
+          "value": "2027-04-05"
+        }
+      },
+      {
+        "field": "program_id",
+        "before": "prog_31c63d8104",
+        "after": "prog_628f601042"
+      },
+      {
+        "field": "cohort_id",
+        "before": null,
+        "after": "cohort_929e7625cd"
+      },
+      {
+        "field": "application_status",
+        "before": "EXPECTED",
+        "after": "OPENING_SOON"
+      }
+    ],
+    "reason": "Updated from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://www.keckmedicine.org/nurses/",
+        "excerpt": "Residency Training Program – Keck Medicine of USC: Spring Residency application will open January 4th – January 10th, 2027. The program will begin on April 5, 2027.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/nurses/",
+        "excerpt": "Spring Residency application will open January 4th – January 10th, 2027.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "opening_date"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/nurses/",
+        "excerpt": "Spring Residency application will open January 4th – January 10th, 2027.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "deadline"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/nurses/",
+        "excerpt": "The program will begin on April 5, 2027.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "start_date"
+      },
+      {
+        "source_url": "https://www.keckmedicine.org/nurses/",
+        "excerpt": "Why is the Residency Program at Keck Medical Center of USC Right for You? Designed for New Graduate Nurses.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0004",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_dc14bde4b5",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://evac.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=50,offset=0,keyword=RN%20Resident",
+        "excerpt": "Complete Providence evac CX_1 Oracle search (coverage_complete=true) after December 14, 2026 opening returned 0 active California RN Resident postings.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "February 2027 California RN Resident requisitions are absent from complete Providence evac CX_1 search on 2026-12-26.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://providence.jobs/rn-residency-faq/",
+        "excerpt": "Do you offer new grads outside of the hospital setting? Yes. Opportunities for new grad nurses are sometimes available in clinics, home health, hospice, long term care, and skilled nursing facilities.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0005",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_dc14bde4b5",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPENING_SOON",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://evac.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=50,offset=0,keyword=RN%20Resident",
+        "excerpt": "Complete Providence evac CX_1 Oracle search (coverage_complete=true) after December 14, 2026 opening returned 0 active California RN Resident postings.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "February 2027 California RN Resident requisitions are absent from complete Providence evac CX_1 search on 2026-12-26.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://providence.jobs/rn-residency-faq/",
+        "excerpt": "Do you offer new grads outside of the hospital setting? Yes. Opportunities for new grad nurses are sometimes available in clinics, home health, hospice, long term care, and skilled nursing facilities.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0006",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_5b5f7bfb5c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276681%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76681: deadline 2026-12-11T19:25:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76681 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0007",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5b5f7bfb5c",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276681%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76681: deadline 2026-12-11T19:25:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76681 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0008",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_406d4211ed",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276680%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76680: deadline 2026-12-11T17:56:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76680 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0009",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_406d4211ed",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276680%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76680: deadline 2026-12-11T17:56:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76680 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0010",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_ff003be4c6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277092%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 77092: deadline 2026-12-16T18:32:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 77092 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0011",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_ff003be4c6",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2277092%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 77092: deadline 2026-12-16T18:32:00+00:00 elapsed and ById returned [].",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 77092 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0012",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_7fd1e64d7f",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276885%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76885: ById returned [] and absent from complete Adventist CX_1 search.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76885 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0013",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_7fd1e64d7f",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2276885%22,siteNumber=CX_1",
+        "excerpt": "Oracle recruitingCEJobRequisitionDetails ById for requisition 76885: ById returned [] and absent from complete Adventist CX_1 search.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+        "excerpt": "Requisition 76885 is absent from complete Adventist Health CX_1 Oracle search (coverage_complete=true).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://www.adventisthealth.org/careers/more-opportunities/nursing-careers/nurse-residency-program/",
+        "excerpt": "The Adventist Health Nurse Residency Program is designed to ease your transition from new graduate to professional nurse.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0014",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_b8d7708d79",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0015",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_b8d7708d79",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/103102/new-grad-rn-emergency-department-12-hr-nights-bayview-november-30-start-date-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0016",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_938ede14c8",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105070/new-grad-rn-med-surg-float-pool-johns-hopkins-hospital-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0017",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_938ede14c8",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/105070/new-grad-rn-med-surg-float-pool-johns-hopkins-hospital-nursing-new-grad-rn-us-md-baltimore-johns-hopkins-health-system/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0018",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "VERIFIED_REMOVED",
+    "opportunity_id": "opp_5ca62d7377",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official requisition removal verified with complete enumeration.",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0019",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_5ca62d7377",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/job/98613/rn-scu-7p-to-7a-nursing-us-md-columbia-johns-hopkins-howard-county-medical-center/",
+        "excerpt": "Official Johns Hopkins job URL returned HTTP 410 Gone (This job is no longer available).",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Requisition absent from complete Nursing New Grad RN category listing on jobs.hopkinsmedicine.org.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "removal"
+      },
+      {
+        "source_url": "https://jobs.hopkinsmedicine.org/jobs/nursing-new-grad-rn/",
+        "excerpt": "Johns Hopkins Medicine Nursing New Grad RN postings are for new graduate RNs.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0020",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "CLOSED",
+    "opportunity_id": "opp_77f78a99db",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Official evidence verified closure.",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Health Nurse Residency Program Spring 2027 cohort page active (200 OK); Workday PH complete search (22 Nurse Resident postings) confirms Cardiovascular Acute JR100789 is no longer posted and direct CXS returns HTTP 403 S22.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs who have graduated from an accredited nursing program within the past 12 months and have less than 6 months of experience working as an RN.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0021",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "UPDATED",
+    "opportunity_id": "opp_77f78a99db",
+    "changes": [
+      {
+        "field": "application_status",
+        "before": "OPEN",
+        "after": "CLOSED"
+      },
+      {
+        "field": "closed_at",
+        "before": null,
+        "after": "2026-12-27T00:00:42.875Z"
+      }
+    ],
+    "reason": "Updated from run evidence (CLOSED).",
+    "evidence": [
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/",
+        "excerpt": "Palomar Health Nurse Residency Program Spring 2027 cohort page active (200 OK); Workday PH complete search (22 Nurse Resident postings) confirms Cardiovascular Acute JR100789 is no longer posted and direct CXS returns HTTP 403 S22.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "closure"
+      },
+      {
+        "source_url": "https://palomarucsdhealth.org/careers/nurse-residency/faq/",
+        "excerpt": "New graduate RNs who have graduated from an accredited nursing program within the past 12 months and have less than 6 months of experience working as an RN.",
+        "retrieved_at": "2026-12-27T00:00:31.583Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-26-daily_0022",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_b51f1a5f30",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-26-daily_0023",
+    "run_id": "2026-12-26-daily",
+    "at": "2026-12-27T00:00:42.875Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_782552a96c",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
   }
 ]
