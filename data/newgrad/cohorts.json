@@ -964,5 +964,23 @@
       "kind": "date",
       "value": "2027-10-18"
     }
+  },
+  {
+    "id": "cohort_661b4bb9de",
+    "program_id": "prog_f490d31800",
+    "label": "SCAL Cohort 2 (Summer 2027)",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-07-19"
+    }
+  },
+  {
+    "id": "cohort_80ba0df7ee",
+    "program_id": "prog_f490d31800",
+    "label": "SCAL Cohort 3 (Fall 2027)",
+    "program_start": {
+      "kind": "date",
+      "value": "2027-10-25"
+    }
   }
 ]

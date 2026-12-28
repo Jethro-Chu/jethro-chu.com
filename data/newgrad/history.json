@@ -29332,5 +29332,83 @@
     ],
     "reason": "Retrieval failed; last-known facts preserved.",
     "evidence": []
+  },
+  {
+    "id": "hist_2026-12-28-daily_0001",
+    "run_id": "2026-12-28-daily",
+    "at": "2026-12-28T18:10:52.787Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_780d2df171",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-28-daily_0002",
+    "run_id": "2026-12-28-daily",
+    "at": "2026-12-28T18:10:52.787Z",
+    "type": "SOURCE_UNAVAILABLE",
+    "opportunity_id": "opp_0133102da7",
+    "changes": [
+      {
+        "field": "verification_health",
+        "before": "VERIFIED",
+        "after": "TEMPORARY_FAILURE"
+      }
+    ],
+    "reason": "Retrieval failed; last-known facts preserved.",
+    "evidence": []
+  },
+  {
+    "id": "hist_2026-12-28-daily_0003",
+    "run_id": "2026-12-28-daily",
+    "at": "2026-12-28T18:10:52.787Z",
+    "type": "NEW",
+    "opportunity_id": "opp_138588062e",
+    "changes": null,
+    "reason": "First published from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Southern California Cohort 2 Application Dates: (Applications close at 8:59 PM PT) External Applications: April 9, 2027 - April 11, 2027. California RN License Deadline: June 28th, 2027. Start Date: July 19, 2027.",
+        "retrieved_at": "2026-12-28T16:26:39.061Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "This program was designed to support newly licensed Registered Nurses (RNs) as they embark on their professional journey with Kaiser Permanente.",
+        "retrieved_at": "2026-12-28T16:26:39.061Z",
+        "claim": "eligibility"
+      }
+    ]
+  },
+  {
+    "id": "hist_2026-12-28-daily_0004",
+    "run_id": "2026-12-28-daily",
+    "at": "2026-12-28T18:10:52.787Z",
+    "type": "NEW",
+    "opportunity_id": "opp_f7f41b9c05",
+    "changes": null,
+    "reason": "First published from run evidence (OPENING_SOON).",
+    "evidence": [
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "Southern California Cohort 3 Application Dates: (Applications close at 8:59 PM PT) External Applications: July 13, 2027 - July 15, 2027. California RN License Deadline: October 4th, 2027. Start Date: October 25, 2027.",
+        "retrieved_at": "2026-12-28T16:26:39.061Z",
+        "claim": "status"
+      },
+      {
+        "source_url": "https://nursescholars.kp.org/residency",
+        "excerpt": "This program was designed to support newly licensed Registered Nurses (RNs) as they embark on their professional journey with Kaiser Permanente.",
+        "retrieved_at": "2026-12-28T16:26:39.061Z",
+        "claim": "eligibility"
+      }
+    ]
   }
 ]

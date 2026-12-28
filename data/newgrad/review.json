@@ -22658,5 +22658,212 @@
       ]
     },
     "decision": null
+  },
+  {
+    "id": "rev_2026-12-28-daily_001",
+    "run_id": "2026-12-28-daily",
+    "created_at": "2026-12-28T18:10:52.787Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "Loma Linda University Health",
+        "hospital_id": "hosp_lluh"
+      },
+      "identifiers": {
+        "program": "Adult RN Residency Program",
+        "cohort": "June 2027 Cohort",
+        "requisition_id": "lluh-adult-2027-06",
+        "ats_provider": "oraclecloud",
+        "ats_tenant": "egln",
+        "opportunity_id": null
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Requires less than 12 months of RN work experience by program start."
+      },
+      "facts": {
+        "position_title": "LLUMC Adult RN Residency - June 2027 Cohort",
+        "locations": [
+          {
+            "city": "Loma Linda",
+            "state": "CA"
+          },
+          {
+            "city": "Murrieta",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2027-02-15T08:00:00-08:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2027-02-26T23:59:00-08:00"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-06-07"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Current, unencumbered California Registered Nurse (RN) license",
+        "license_required_by": "2027-05-21",
+        "experience_requirement": "Less than 12 months of RN work experience by the start of the program",
+        "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply"
+      },
+      "evidence": [
+        {
+          "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply",
+          "excerpt": "June 2027 Cohort: Application Opens: Monday, February 15th, 2027 at 8:00 a.m. Application Closes: Friday, February 26th, 2027 at 11:59 p.m. Program Start Date: Monday, June 7th, 2027.",
+          "retrieved_at": "2026-12-28T16:26:26.652Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply",
+          "excerpt": "Must have less than 12 months of RN work experience by the start of the program. Must have a completed bachelor’s degree in nursing (BSN) by the program start date.",
+          "retrieved_at": "2026-12-28T16:26:26.652Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-28-daily_002",
+    "run_id": "2026-12-28-daily",
+    "created_at": "2026-12-28T18:10:52.787Z",
+    "state": "PENDING",
+    "reason": "Eligibility evidence lacks explicit new-grad acceptance language; held for human review.",
+    "finding": {
+      "employer": {
+        "name": "Loma Linda University Health",
+        "hospital_id": "hosp_lluh"
+      },
+      "identifiers": {
+        "program": "Adult RN Residency Program",
+        "cohort": "September 2027 Cohort",
+        "requisition_id": "lluh-adult-2027-09",
+        "ats_provider": "oraclecloud",
+        "ats_tenant": "egln",
+        "opportunity_id": null
+      },
+      "observed_state": "OPENING_SOON",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": "Requires less than 12 months of RN work experience by program start."
+      },
+      "facts": {
+        "position_title": "LLUMC Adult RN Residency - September 2027 Cohort",
+        "locations": [
+          {
+            "city": "Loma Linda",
+            "state": "CA"
+          },
+          {
+            "city": "Murrieta",
+            "state": "CA"
+          }
+        ],
+        "specialties": [
+          "Multiple Specialties"
+        ],
+        "application_open": {
+          "kind": "datetime",
+          "value": "2027-05-24T08:00:00-07:00"
+        },
+        "application_close": {
+          "kind": "datetime",
+          "value": "2027-06-04T23:59:00-07:00"
+        },
+        "program_start": {
+          "kind": "date",
+          "value": "2027-09-13"
+        },
+        "bsn_required": true,
+        "rn_license_requirement": "Current, unencumbered California Registered Nurse (RN) license",
+        "license_required_by": "2027-08-27",
+        "experience_requirement": "Less than 12 months of RN work experience by the start of the program",
+        "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply"
+      },
+      "evidence": [
+        {
+          "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply",
+          "excerpt": "September 2027 Cohort: Application Opens: Monday, May 24th, 2027 at 8:00 a.m. Application Closes: Friday, June 4th, 2027 at 11:59 p.m. Program Start Date: Monday, September 13th, 2027.",
+          "retrieved_at": "2026-12-28T16:26:26.652Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://lluh.org/health-professionals/adult-rn-residency-program/how-apply",
+          "excerpt": "Must have less than 12 months of RN work experience by the start of the program. Must have a completed bachelor’s degree in nursing (BSN) by the program start date.",
+          "retrieved_at": "2026-12-28T16:26:26.652Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
+  },
+  {
+    "id": "rev_2026-12-28-daily_003",
+    "run_id": "2026-12-28-daily",
+    "created_at": "2026-12-28T18:10:52.787Z",
+    "state": "PENDING",
+    "reason": "No active official sources on file for Houston Methodist; finding held for review until sources are verified.",
+    "finding": {
+      "employer": {
+        "name": "Houston Methodist",
+        "hospital_id": "hosp_houstonmethodist"
+      },
+      "identifiers": {
+        "program": "Graduate Nurse Residency",
+        "requisition_id": "JR-18076",
+        "ats_provider": "workday",
+        "ats_tenant": "houstonmethodist",
+        "opportunity_id": null
+      },
+      "observed_state": "OPEN",
+      "eligibility": {
+        "assessment": "ELIGIBLE",
+        "note": null
+      },
+      "facts": {
+        "position_title": "Graduate Nurse - HM Texas Medical Center Dunn Tower",
+        "locations": [
+          {
+            "city": "Houston",
+            "state": "TX"
+          }
+        ],
+        "specialties": [
+          "Unknown"
+        ],
+        "bsn_required": false,
+        "rn_license_requirement": "Graduate Nurse Temporary - State Licensure - Texas Department of Licensing and Regulation_PSV and BLS",
+        "experience_requirement": "Zero years of experience",
+        "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Graduate-Nurse_JR-18076"
+      },
+      "evidence": [
+        {
+          "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Graduate-Nurse_JR-18076",
+          "excerpt": "Workday GTI requisition JR-18076 posted 2026-12-28 at HM Texas Medical Center - Dunn Tower.",
+          "retrieved_at": "2026-12-28T16:26:42.805Z",
+          "claim": "status"
+        },
+        {
+          "source_url": "https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Graduate-Nurse_JR-18076",
+          "excerpt": "The Graduate Nurse (GN) position is an entry level nurse. EXPERIENCE: Zero years of experience.",
+          "retrieved_at": "2026-12-28T16:26:42.805Z",
+          "claim": "eligibility"
+        }
+      ],
+      "uncertainties": null
+    },
+    "decision": null
   }
 ]
